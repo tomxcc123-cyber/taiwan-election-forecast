@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "Polymarket Gamma public read-only API",
-  "checked_at": "2026-11-28T10:57:11+00:00",
-  "status": "ok",
+  "checked_at": "2026-11-28T20:00:11+00:00",
+  "status": "degraded",
   "registry_count": 19,
   "events": [
     {
@@ -13,7 +13,7 @@
       "source_url": "https://polymarket.com/event/taichung-mayor-election-winner-20260813125857400",
       "quote_as_of": "2026-11-28T10:51:37.120848Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 841401.5256830001,
       "volume24h_usd": 532640.467128,
       "liquidity_usd": 197485.84017,
@@ -60,7 +60,7 @@
       "source_url": "https://polymarket.com/event/taipei-mayor-election-winner-20260813125857100",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 13776516.974013,
       "volume24h_usd": 4388708.296152001,
       "liquidity_usd": 772328.6544,
@@ -107,7 +107,7 @@
       "source_url": "https://polymarket.com/event/taitung-county-magistrate-election-winner-202608131357161300",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 67636.372502,
       "volume24h_usd": 29094.785165,
       "liquidity_usd": 104608.60781,
@@ -154,7 +154,7 @@
       "source_url": "https://polymarket.com/event/chiayi-city-mayor-election-winner-202608131357161000",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 55754.196824,
       "volume24h_usd": 3995.774375,
       "liquidity_usd": 66775.49963,
@@ -231,7 +231,7 @@
       "source_url": "https://polymarket.com/event/chiayi-county-magistrate-election-winner-20260813135716900",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 15296.150006,
       "volume24h_usd": 436.026271,
       "liquidity_usd": 36416.07117,
@@ -278,7 +278,7 @@
       "source_url": "https://polymarket.com/event/keelung-mayor-election-winner-20260813135716100",
       "quote_as_of": "2026-11-28T10:53:35.964224Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 98379.095616,
       "volume24h_usd": 47049.65116000001,
       "liquidity_usd": 68264.54088,
@@ -315,7 +315,7 @@
       "source_url": "https://polymarket.com/event/yilan-county-magistrate-election-winner-20260813135716200",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 25208.012541999997,
       "volume24h_usd": 1979.588549,
       "liquidity_usd": 30720.12351,
@@ -372,7 +372,7 @@
       "source_url": "https://polymarket.com/event/pingtung-county-magistrate-election-winner-202608131357161100",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 15632.729284000001,
       "volume24h_usd": 662.049716,
       "liquidity_usd": 40386.38509,
@@ -409,7 +409,7 @@
       "source_url": "https://polymarket.com/event/changhua-county-magistrate-election-winner-20260813135716600",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 22447.538258,
       "volume24h_usd": 714.1741219999999,
       "liquidity_usd": 56131.03675,
@@ -486,7 +486,7 @@
       "source_url": "https://polymarket.com/event/new-taipei-mayor-election-winner-20260813125857200",
       "quote_as_of": "2026-11-28T10:51:37.120848Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 2036020.1096660001,
       "volume24h_usd": 985063.10571,
       "liquidity_usd": 322716.63957,
@@ -533,7 +533,7 @@
       "source_url": "https://polymarket.com/event/hsinchu-city-mayor-election-winner-20260813135716400",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 149447.3277,
       "volume24h_usd": 21811.177862,
       "liquidity_usd": 146459.35377,
@@ -580,7 +580,7 @@
       "source_url": "https://polymarket.com/event/hsinchu-county-magistrate-election-winner-20260813135716300",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 126004.69501700002,
       "volume24h_usd": 55079.824837,
       "liquidity_usd": 149108.85843,
@@ -637,7 +637,7 @@
       "source_url": "https://polymarket.com/event/taoyuan-mayor-election-winner-20260813125857300",
       "quote_as_of": "2026-11-28T10:51:37.120848Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 659576.801038,
       "volume24h_usd": 310495.09405,
       "liquidity_usd": 205350.86752,
@@ -684,7 +684,7 @@
       "source_url": "https://polymarket.com/event/penghu-county-magistrate-election-winner-202608131357161400",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 18889.993524999998,
       "volume24h_usd": 522.015109,
       "liquidity_usd": 43863.64762,
@@ -759,52 +759,42 @@
       "event_id": "848480",
       "title": "Hualien County Magistrate Election Winner",
       "source_url": "https://polymarket.com/event/hualien-county-magistrate-election-winner-202608131357161200",
-      "quote_as_of": "2026-11-28T10:55:37.712272Z",
-      "retrieved_at": "2026-11-28T10:57:11+00:00",
+      "quote_as_of": "2026-11-28T19:59:34.221777Z",
+      "retrieved_at": "2026-11-28T20:00:11+00:00",
       "stale": false,
-      "volume_usd": 33955.460181,
-      "volume24h_usd": 6495.858422,
-      "liquidity_usd": 37809.8265,
+      "volume_usd": 41298.090641999996,
+      "volume24h_usd": 13520.760554,
+      "liquidity_usd": 32221.24862,
       "outcomes": [
         {
           "name": "Yu Shu-chen",
           "market_id": "3581952",
-          "probability": 0.7195,
-          "best_bid": 0.56,
-          "best_ask": 0.879,
-          "spread": 0.319,
-          "volume_usd": 16208.835374000002,
-          "liquidity_usd": 797.11814
+          "probability": 0.964,
+          "best_bid": 0.939,
+          "best_ask": 0.989,
+          "spread": 0.05,
+          "volume_usd": 20595.733260999998,
+          "liquidity_usd": 6070.422
         },
         {
           "name": "Chang Chun",
           "market_id": "3581954",
-          "probability": 0.2435,
-          "best_bid": 0.052,
-          "best_ask": 0.435,
-          "spread": 0.383,
-          "volume_usd": 7562.989414,
-          "liquidity_usd": 1388.94847
+          "probability": 0.036,
+          "best_bid": 0.01,
+          "best_ask": 0.062,
+          "spread": 0.052,
+          "volume_usd": 10055.901988,
+          "liquidity_usd": 1621.46311
         },
         {
           "name": "Wei Chia-hsien",
           "market_id": "3581953",
-          "probability": 0.0035,
+          "probability": 0.0005,
           "best_bid": null,
-          "best_ask": 0.007,
+          "best_ask": 0.001,
           "spread": null,
-          "volume_usd": 5048.389616,
-          "liquidity_usd": 12246.84655
-        },
-        {
-          "name": "Yeh Yao-hui",
-          "market_id": "3581956",
-          "probability": 0.002,
-          "best_bid": null,
-          "best_ask": 0.004,
-          "spread": null,
-          "volume_usd": 3029.871277,
-          "liquidity_usd": 11579.3271
+          "volume_usd": 5511.209616,
+          "liquidity_usd": 8863.7563
         },
         {
           "name": "Lo Pei-chin",
@@ -814,7 +804,17 @@
           "best_ask": 0.001,
           "spread": null,
           "volume_usd": 2105.3745,
-          "liquidity_usd": 11845.74425
+          "liquidity_usd": 7965.58831
+        },
+        {
+          "name": "Yeh Yao-hui",
+          "market_id": "3581956",
+          "probability": 0.0005,
+          "best_bid": null,
+          "best_ask": 0.001,
+          "spread": null,
+          "volume_usd": 3029.871277,
+          "liquidity_usd": 7552.95413
         }
       ],
       "data_quality": "unverified_market_price",
@@ -828,7 +828,7 @@
       "source_url": "https://polymarket.com/event/miaoli-county-magistrate-election-winner-20260813135716500",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 45761.47177899999,
       "volume24h_usd": 4477.582399,
       "liquidity_usd": 16934.41353,
@@ -865,7 +865,7 @@
       "source_url": "https://polymarket.com/event/lienchiang-county-magistrate-election-winner-202608131357161600",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 23699.298283,
       "volume24h_usd": 1999.437532,
       "liquidity_usd": 29952.26883,
@@ -912,7 +912,7 @@
       "source_url": "https://polymarket.com/event/kinmen-county-magistrate-election-winner-202608131357161500",
       "quote_as_of": "2026-11-28T10:55:37.712272Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 17335.197418,
       "volume24h_usd": 1077.043666,
       "liquidity_usd": 37309.57163,
@@ -969,7 +969,7 @@
       "source_url": "https://polymarket.com/event/kaohsiung-mayor-election-winner-20260813125857600",
       "quote_as_of": "2026-11-28T10:53:35.964224Z",
       "retrieved_at": "2026-11-28T10:57:11+00:00",
-      "stale": false,
+      "stale": true,
       "volume_usd": 741416.746308,
       "volume24h_usd": 246434.80295100002,
       "liquidity_usd": 386888.81067,
@@ -1039,7 +1039,98 @@
       "caution": "Market Yes share price is not a calibrated election probability or polling share."
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "slug": "taipei-mayor-election-winner-20260813125857100",
+      "county": "台北市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "new-taipei-mayor-election-winner-20260813125857200",
+      "county": "新北市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "taoyuan-mayor-election-winner-20260813125857300",
+      "county": "桃園市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "taichung-mayor-election-winner-20260813125857400",
+      "county": "台中市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "kaohsiung-mayor-election-winner-20260813125857600",
+      "county": "高雄市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "hsinchu-city-mayor-election-winner-20260813135716400",
+      "county": "新竹市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "hsinchu-county-magistrate-election-winner-20260813135716300",
+      "county": "新竹縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "keelung-mayor-election-winner-20260813135716100",
+      "county": "基隆市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "yilan-county-magistrate-election-winner-20260813135716200",
+      "county": "宜蘭縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "miaoli-county-magistrate-election-winner-20260813135716500",
+      "county": "苗栗縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "changhua-county-magistrate-election-winner-20260813135716600",
+      "county": "彰化縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "chiayi-county-magistrate-election-winner-20260813135716900",
+      "county": "嘉義縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "chiayi-city-mayor-election-winner-202608131357161000",
+      "county": "嘉義市",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "pingtung-county-magistrate-election-winner-202608131357161100",
+      "county": "屏東縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "taitung-county-magistrate-election-winner-202608131357161300",
+      "county": "台東縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "penghu-county-magistrate-election-winner-202608131357161400",
+      "county": "澎湖縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "kinmen-county-magistrate-election-winner-202608131357161500",
+      "county": "金門縣",
+      "reason": "Event inactive or closed"
+    },
+    {
+      "slug": "lienchiang-county-magistrate-election-winner-202608131357161600",
+      "county": "連江縣",
+      "reason": "Event inactive or closed"
+    }
+  ],
   "history": [
     {
       "key": "changhua-county-magistrate-election-winner-20260813135716600|3581723",
@@ -1216,46 +1307,6 @@
       "name": "Chen Chien-hsien",
       "checked_at": "2026-10-28T09:26:49+00:00",
       "probability": 0.0005
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581952",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Yu Shu-chen",
-      "checked_at": "2026-10-28T09:26:49+00:00",
-      "probability": 0.815
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581953",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Wei Chia-hsien",
-      "checked_at": "2026-10-28T09:26:49+00:00",
-      "probability": 0.095
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581954",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Chang Chun",
-      "checked_at": "2026-10-28T09:26:49+00:00",
-      "probability": 0.0905
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581955",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Lo Pei-chin",
-      "checked_at": "2026-10-28T09:26:49+00:00",
-      "probability": 0.005
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581956",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Yeh Yao-hui",
-      "checked_at": "2026-10-28T09:26:49+00:00",
-      "probability": 0.0325
     },
     {
       "key": "kaohsiung-mayor-election-winner-20260813125857600|3581449",
@@ -52159,6 +52210,46 @@
       "county": "宜蘭縣",
       "name": "Chang Sheng-te",
       "checked_at": "2026-11-28T10:57:11+00:00",
+      "probability": 0.0005
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581952",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Yu Shu-chen",
+      "checked_at": "2026-11-28T20:00:11+00:00",
+      "probability": 0.964
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581953",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Wei Chia-hsien",
+      "checked_at": "2026-11-28T20:00:11+00:00",
+      "probability": 0.0005
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581954",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Chang Chun",
+      "checked_at": "2026-11-28T20:00:11+00:00",
+      "probability": 0.036
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581955",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Lo Pei-chin",
+      "checked_at": "2026-11-28T20:00:11+00:00",
+      "probability": 0.0005
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581956",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Yeh Yao-hui",
+      "checked_at": "2026-11-28T20:00:11+00:00",
       "probability": 0.0005
     }
   ],
