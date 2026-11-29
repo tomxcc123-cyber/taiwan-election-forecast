@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-29T07:23:42+00:00",
+  "checked_at": "2026-11-29T20:29:27+00:00",
   "last_success_at": null,
   "index_checked_at": "2026-11-17T07:52:48+00:00",
-  "updated_at": "2026-11-29T07:23:42+00:00",
+  "updated_at": "2026-11-29T20:29:27+00:00",
   "latest_fieldwork_date": "2026-11-15",
   "status": "degraded",
   "baseline_cutoff": "2026-06-27",
@@ -56,7 +56,7 @@
       "note": "一方站點已自動掃描；新頁面先進入待核驗佇列，完整方法學與回應品質校驗通過前不自動入模。",
       "auto_discovery": true,
       "auto_discovery_status": "checked",
-      "auto_discovery_checked_at": "2026-11-29T07:24:12+00:00",
+      "auto_discovery_checked_at": "2026-11-29T20:30:17+00:00",
       "auto_discovered": 6,
       "auto_known": 2,
       "auto_pending": 4,
@@ -74,7 +74,7 @@
       "note": "一方站點已自動掃描；新頁面先進入待核驗佇列，完整方法學與回應品質校驗通過前不自動入模。",
       "auto_discovery": true,
       "auto_discovery_status": "checked",
-      "auto_discovery_checked_at": "2026-11-29T07:24:12+00:00",
+      "auto_discovery_checked_at": "2026-11-29T20:30:17+00:00",
       "auto_discovered": 2,
       "auto_known": 2,
       "auto_pending": 0,
@@ -92,7 +92,7 @@
       "note": "本輪一方站點自動發現受限；保留既有核驗資料，不把抓取失敗當成無新民調。",
       "auto_discovery": true,
       "auto_discovery_status": "degraded",
-      "auto_discovery_checked_at": "2026-11-29T07:24:12+00:00",
+      "auto_discovery_checked_at": "2026-11-29T20:30:17+00:00",
       "auto_discovered": 0,
       "auto_known": 0,
       "auto_pending": 0,
@@ -157,9 +157,9 @@
   "discovery_queue": [
     {
       "source": "ETtoday",
-      "title": "何欣純爆冷勝江啟臣！她揭「台中人1特質」：不買理所當然的帳",
-      "county": "台中市",
-      "url": "https://www.ettoday.net/news/20261129/3280516.htm",
+      "title": "戴立安封關民調被轟　信民協會曝光「選前內參民調」",
+      "county": "台北市",
+      "url": "https://www.ettoday.net/news/20261129/3280643.htm",
       "status": "discovered_unverified",
       "reason": "Missing ETtoday fieldwork dates"
     },
@@ -172,10 +172,10 @@
       "url": "https://www.zmedia.com.tw/Document/Detail/44350",
       "status": "discovered_unverified",
       "reason": "一方站點自動發現；尚未通過完整訪期、樣本、方法、回應品質與候選人題目校驗，因此不入模。",
-      "discovered_at": "2026-11-29T07:24:12+00:00",
-      "last_seen_at": "2026-11-29T07:24:12+00:00",
+      "discovered_at": "2026-11-29T20:30:17+00:00",
+      "last_seen_at": "2026-11-29T20:30:17+00:00",
       "last_validation_error": "Article is not a general vote-intention poll",
-      "last_validation_at": "2026-11-29T07:24:19+00:00"
+      "last_validation_at": "2026-11-29T20:30:25+00:00"
     },
     {
       "pollster_id": "shanshui",
@@ -186,10 +186,10 @@
       "url": "https://www.zmedia.com.tw/Document/Detail/44790",
       "status": "discovered_unverified",
       "reason": "一方站點自動發現；尚未通過完整訪期、樣本、方法、回應品質與候選人題目校驗，因此不入模。",
-      "discovered_at": "2026-11-29T07:24:12+00:00",
-      "last_seen_at": "2026-11-29T07:24:12+00:00",
+      "discovered_at": "2026-11-29T20:30:17+00:00",
+      "last_seen_at": "2026-11-29T20:30:17+00:00",
       "last_validation_error": "Article is not a general vote-intention poll",
-      "last_validation_at": "2026-11-29T07:24:19+00:00"
+      "last_validation_at": "2026-11-29T20:30:25+00:00"
     },
     {
       "pollster_id": "shanshui",
@@ -200,10 +200,10 @@
       "url": "https://www.zmedia.com.tw/Document/Detail/44792",
       "status": "discovered_unverified",
       "reason": "一方站點自動發現；尚未通過完整訪期、樣本、方法、回應品質與候選人題目校驗，因此不入模。",
-      "discovered_at": "2026-11-29T07:24:12+00:00",
-      "last_seen_at": "2026-11-29T07:24:12+00:00",
+      "discovered_at": "2026-11-29T20:30:17+00:00",
+      "last_seen_at": "2026-11-29T20:30:17+00:00",
       "last_validation_error": "Article is not a general vote-intention poll",
-      "last_validation_at": "2026-11-29T07:24:19+00:00"
+      "last_validation_at": "2026-11-29T20:30:25+00:00"
     },
     {
       "pollster_id": "shanshui",
@@ -214,10 +214,10 @@
       "url": "https://www.zmedia.com.tw/Document/Detail/44349",
       "status": "discovered_unverified",
       "reason": "一方站點自動發現；尚未通過完整訪期、樣本、方法、回應品質與候選人題目校驗，因此不入模。",
-      "discovered_at": "2026-11-29T07:24:12+00:00",
-      "last_seen_at": "2026-11-29T07:24:12+00:00",
+      "discovered_at": "2026-11-29T20:30:17+00:00",
+      "last_seen_at": "2026-11-29T20:30:17+00:00",
       "last_validation_error": "Article is not a general vote-intention poll",
-      "last_validation_at": "2026-11-29T07:24:19+00:00"
+      "last_validation_at": "2026-11-29T20:30:25+00:00"
     }
   ],
   "records": [
@@ -1757,8 +1757,8 @@
       "undecided": 19.6,
       "nonvote": 10.3,
       "multiple_matchups": false,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "dc836d3fa0b9c5a7f9557f5835f6d31b72cf85ff4398ed8d632e76481c4705cc",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "29d46534fcbd7af4e36ea58307117bdee31ca093ce8073adfae633d4e4b4458a",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -1800,8 +1800,8 @@
       "undecided": 12.1,
       "nonvote": 16.2,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "c34ea638daa597c7bffc2ab0c32a18fda98171c8c4c054d9967118d687937ed3",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "f99b98a3ce9916c0245467c3718fa8c33332cd42a50339c1aa097e55afa49a5a",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -1843,8 +1843,8 @@
       "undecided": 14.1,
       "nonvote": 15.0,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "c34ea638daa597c7bffc2ab0c32a18fda98171c8c4c054d9967118d687937ed3",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "f99b98a3ce9916c0245467c3718fa8c33332cd42a50339c1aa097e55afa49a5a",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -1891,8 +1891,8 @@
       "undecided": 23.8,
       "nonvote": 7.6,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "02c1ed25cc6e96a97d4b0e55f976d0a16f9754b451832c997b23f6979e9f97c7",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "75a2953da885ebcb0f5d6109957c40549403ebbffc9d35d1de8d1403314b564f",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -1934,8 +1934,8 @@
       "undecided": 21.6,
       "nonvote": 12.2,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "02c1ed25cc6e96a97d4b0e55f976d0a16f9754b451832c997b23f6979e9f97c7",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "75a2953da885ebcb0f5d6109957c40549403ebbffc9d35d1de8d1403314b564f",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -1977,8 +1977,8 @@
       "undecided": 16.3,
       "nonvote": 11.3,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "02c1ed25cc6e96a97d4b0e55f976d0a16f9754b451832c997b23f6979e9f97c7",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "75a2953da885ebcb0f5d6109957c40549403ebbffc9d35d1de8d1403314b564f",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2110,8 +2110,8 @@
       "undecided": 25.0,
       "nonvote": 7.5,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "25098291c3082f3294fc57d7297c8d6d2cd84acf49061a996f0f37acbd1575a4",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "258dedd8728af8460b1f319bde3268f8c097684c6b3a1320ceab6d922dcbcb25",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2153,8 +2153,8 @@
       "undecided": 23.5,
       "nonvote": 7.7,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "25098291c3082f3294fc57d7297c8d6d2cd84acf49061a996f0f37acbd1575a4",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "258dedd8728af8460b1f319bde3268f8c097684c6b3a1320ceab6d922dcbcb25",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2196,8 +2196,8 @@
       "undecided": 25.9,
       "nonvote": 11.5,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "25098291c3082f3294fc57d7297c8d6d2cd84acf49061a996f0f37acbd1575a4",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "258dedd8728af8460b1f319bde3268f8c097684c6b3a1320ceab6d922dcbcb25",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2279,8 +2279,8 @@
       "undecided": 14.8,
       "nonvote": 12.8,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "ad2c5b3fba511d496a6e6360fab4573a09beb09968ff1d388ebf3174d0446afe",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "bc9d603ace96c04b40542b4ea2cf3fa5305e679fcd38d4e85412c4dd0a02313e",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2322,8 +2322,8 @@
       "undecided": 15.3,
       "nonvote": 7.6,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "ad2c5b3fba511d496a6e6360fab4573a09beb09968ff1d388ebf3174d0446afe",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "bc9d603ace96c04b40542b4ea2cf3fa5305e679fcd38d4e85412c4dd0a02313e",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2370,8 +2370,8 @@
       "undecided": 15.5,
       "nonvote": 7.0,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "ad2c5b3fba511d496a6e6360fab4573a09beb09968ff1d388ebf3174d0446afe",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "bc9d603ace96c04b40542b4ea2cf3fa5305e679fcd38d4e85412c4dd0a02313e",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2413,8 +2413,8 @@
       "undecided": 13.9,
       "nonvote": 10.3,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "a23108d358ee9b4a3ceea22287c36ab1ba1b184ca69edfb927e27d54ace42e8d",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "3e67964495aea5326ad160b560eb109a1145544c763e8b123ecf9cab37fa6d7c",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2456,8 +2456,8 @@
       "undecided": 17.2,
       "nonvote": 12.0,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "a23108d358ee9b4a3ceea22287c36ab1ba1b184ca69edfb927e27d54ace42e8d",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "3e67964495aea5326ad160b560eb109a1145544c763e8b123ecf9cab37fa6d7c",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2584,8 +2584,8 @@
       "undecided": 20.3,
       "nonvote": 6.4,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "6ebaea7e0afa629eec97d3a89ea0dd5a8d662d4433c5cea1ea5a8e9b68628b50",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "ee710f232355aec42bf7f609e2859f607cf08e7a8cc307d53fcf6e1471000d44",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2627,8 +2627,8 @@
       "undecided": 22.3,
       "nonvote": 11.3,
       "multiple_matchups": true,
-      "retrieved_at": "2026-11-29T07:23:42+00:00",
-      "report_sha256": "6ebaea7e0afa629eec97d3a89ea0dd5a8d662d4433c5cea1ea5a8e9b68628b50",
+      "retrieved_at": "2026-11-29T20:29:27+00:00",
+      "report_sha256": "ee710f232355aec42bf7f609e2859f607cf08e7a8cc307d53fcf6e1471000d44",
       "ingestion": "automatic_original_html",
       "model_eligible": false,
       "exclusion_reason": "舊版三方模型不支援獨立不投票類別；候選人模型另行檢查"
@@ -2719,7 +2719,7 @@
     },
     {
       "source": "ETtoday",
-      "url": "https://www.ettoday.net/news/20261129/3280516.htm",
+      "url": "https://www.ettoday.net/news/20261129/3280643.htm",
       "message": "Missing ETtoday fieldwork dates"
     },
     {
@@ -2765,50 +2765,116 @@
       "checked_at": "2026-11-05T08:53:54+00:00"
     },
     "https://my-formosa.com.tw/DOC_224921.htm": {
-      "sha256": "dc836d3fa0b9c5a7f9557f5835f6d31b72cf85ff4398ed8d632e76481c4705cc",
+      "sha256": "29d46534fcbd7af4e36ea58307117bdee31ca093ce8073adfae633d4e4b4458a",
       "parser_version": 2,
       "status": "valid",
-      "checked_at": "2026-11-29T07:23:42+00:00"
+      "checked_at": "2026-11-29T20:29:27+00:00"
     },
     "https://my-formosa.com.tw/DOC_224420.htm": {
-      "sha256": "25098291c3082f3294fc57d7297c8d6d2cd84acf49061a996f0f37acbd1575a4",
+      "sha256": "258dedd8728af8460b1f319bde3268f8c097684c6b3a1320ceab6d922dcbcb25",
       "parser_version": 2,
       "status": "valid",
-      "checked_at": "2026-11-29T07:23:42+00:00"
+      "checked_at": "2026-11-29T20:29:27+00:00"
     },
     "https://my-formosa.com.tw/DOC_224580.htm": {
-      "sha256": "c34ea638daa597c7bffc2ab0c32a18fda98171c8c4c054d9967118d687937ed3",
+      "sha256": "f99b98a3ce9916c0245467c3718fa8c33332cd42a50339c1aa097e55afa49a5a",
       "parser_version": 2,
       "status": "valid",
-      "checked_at": "2026-11-29T07:23:42+00:00"
+      "checked_at": "2026-11-29T20:29:27+00:00"
     },
     "https://my-formosa.com.tw/DOC_223267.htm": {
-      "sha256": "6ebaea7e0afa629eec97d3a89ea0dd5a8d662d4433c5cea1ea5a8e9b68628b50",
+      "sha256": "ee710f232355aec42bf7f609e2859f607cf08e7a8cc307d53fcf6e1471000d44",
       "parser_version": 2,
       "status": "valid",
-      "checked_at": "2026-11-29T07:23:42+00:00"
+      "checked_at": "2026-11-29T20:29:27+00:00"
     },
     "https://my-formosa.com.tw/DOC_224538.htm": {
-      "sha256": "02c1ed25cc6e96a97d4b0e55f976d0a16f9754b451832c997b23f6979e9f97c7",
+      "sha256": "75a2953da885ebcb0f5d6109957c40549403ebbffc9d35d1de8d1403314b564f",
       "parser_version": 2,
       "status": "valid",
-      "checked_at": "2026-11-29T07:23:42+00:00"
+      "checked_at": "2026-11-29T20:29:27+00:00"
     },
     "https://my-formosa.com.tw/DOC_224233.htm": {
-      "sha256": "ad2c5b3fba511d496a6e6360fab4573a09beb09968ff1d388ebf3174d0446afe",
+      "sha256": "bc9d603ace96c04b40542b4ea2cf3fa5305e679fcd38d4e85412c4dd0a02313e",
       "parser_version": 2,
       "status": "valid",
-      "checked_at": "2026-11-29T07:23:42+00:00"
+      "checked_at": "2026-11-29T20:29:27+00:00"
     },
     "https://my-formosa.com.tw/DOC_224158.htm": {
-      "sha256": "a23108d358ee9b4a3ceea22287c36ab1ba1b184ca69edfb927e27d54ace42e8d",
+      "sha256": "3e67964495aea5326ad160b560eb109a1145544c763e8b123ecf9cab37fa6d7c",
       "parser_version": 2,
       "status": "valid",
-      "checked_at": "2026-11-29T07:23:42+00:00"
+      "checked_at": "2026-11-29T20:29:27+00:00"
     }
   },
   "history": [
     {
+      "date": "2026-11-29T20:30:17+00:00",
+      "county": "新北市",
+      "source_url": "https://www.zmedia.com.tw/Document/Detail/44349",
+      "kind": "poll_source_discovered_unverified"
+    },
+    {
+      "date": "2026-11-29T20:30:17+00:00",
+      "county": "台北市",
+      "source_url": "https://www.zmedia.com.tw/Document/Detail/44350",
+      "kind": "poll_source_discovered_unverified"
+    },
+    {
+      "date": "2026-11-29T20:30:17+00:00",
+      "county": "台北市",
+      "source_url": "https://www.zmedia.com.tw/Document/Detail/44790",
+      "kind": "poll_source_discovered_unverified"
+    },
+    {
+      "date": "2026-11-29T20:30:17+00:00",
+      "county": "台北市",
+      "source_url": "https://www.zmedia.com.tw/Document/Detail/44792",
+      "kind": "poll_source_discovered_unverified"
+    },
+    {
+      "date": "2026-11-29T20:29:27+00:00",
+      "county": "新北市",
+      "source_url": "https://my-formosa.com.tw/DOC_224921.htm",
+      "kind": "report_updated"
+    },
+    {
+      "date": "2026-11-29T20:29:27+00:00",
+      "county": "宜蘭縣",
+      "source_url": "https://my-formosa.com.tw/DOC_224420.htm",
+      "kind": "report_updated"
+    },
+    {
+      "date": "2026-11-29T20:29:27+00:00",
+      "county": "新竹縣",
+      "source_url": "https://my-formosa.com.tw/DOC_224580.htm",
+      "kind": "report_updated"
+    },
+    {
+      "date": "2026-11-29T20:29:27+00:00",
+      "county": "台中市",
+      "source_url": "https://my-formosa.com.tw/DOC_223267.htm",
+      "kind": "report_updated"
+    },
+    {
+      "date": "2026-11-29T20:29:27+00:00",
+      "county": "花蓮縣",
+      "source_url": "https://my-formosa.com.tw/DOC_224538.htm",
+      "kind": "report_updated"
+    },
+    {
+      "date": "2026-11-29T20:29:27+00:00",
+      "county": "新北市",
+      "source_url": "https://my-formosa.com.tw/DOC_224233.htm",
+      "kind": "report_updated"
+    },
+    {
+      "date": "2026-11-29T20:29:27+00:00",
+      "county": "新竹縣",
+      "source_url": "https://my-formosa.com.tw/DOC_224158.htm",
+      "kind": "report_updated"
+    },
+    {
       "date": "2026-11-29T07:24:12+00:00",
       "county": "新北市",
       "source_url": "https://www.zmedia.com.tw/Document/Detail/44349",
@@ -3338,72 +3404,6 @@
     },
     {
       "date": "2026-11-25T21:40:02+00:00",
-      "county": "新北市",
-      "source_url": "https://www.zmedia.com.tw/Document/Detail/44349",
-      "kind": "poll_source_discovered_unverified"
-    },
-    {
-      "date": "2026-11-25T21:40:02+00:00",
-      "county": "台北市",
-      "source_url": "https://www.zmedia.com.tw/Document/Detail/44350",
-      "kind": "poll_source_discovered_unverified"
-    },
-    {
-      "date": "2026-11-25T21:40:02+00:00",
-      "county": "台北市",
-      "source_url": "https://www.zmedia.com.tw/Document/Detail/44790",
-      "kind": "poll_source_discovered_unverified"
-    },
-    {
-      "date": "2026-11-25T21:40:02+00:00",
-      "county": "台北市",
-      "source_url": "https://www.zmedia.com.tw/Document/Detail/44792",
-      "kind": "poll_source_discovered_unverified"
-    },
-    {
-      "date": "2026-11-25T21:39:49+00:00",
-      "county": "新北市",
-      "source_url": "https://my-formosa.com.tw/DOC_224921.htm",
-      "kind": "report_updated"
-    },
-    {
-      "date": "2026-11-25T21:39:49+00:00",
-      "county": "宜蘭縣",
-      "source_url": "https://my-formosa.com.tw/DOC_224420.htm",
-      "kind": "report_updated"
-    },
-    {
-      "date": "2026-11-25T21:39:49+00:00",
-      "county": "新竹縣",
-      "source_url": "https://my-formosa.com.tw/DOC_224580.htm",
-      "kind": "report_updated"
-    },
-    {
-      "date": "2026-11-25T21:39:49+00:00",
-      "county": "台中市",
-      "source_url": "https://my-formosa.com.tw/DOC_223267.htm",
-      "kind": "report_updated"
-    },
-    {
-      "date": "2026-11-25T21:39:49+00:00",
-      "county": "花蓮縣",
-      "source_url": "https://my-formosa.com.tw/DOC_224538.htm",
-      "kind": "report_updated"
-    },
-    {
-      "date": "2026-11-25T21:39:49+00:00",
-      "county": "新北市",
-      "source_url": "https://my-formosa.com.tw/DOC_224233.htm",
-      "kind": "report_updated"
-    },
-    {
-      "date": "2026-11-25T21:39:49+00:00",
-      "county": "新竹縣",
-      "source_url": "https://my-formosa.com.tw/DOC_224158.htm",
-      "kind": "report_updated"
-    },
-    {
-      "date": "2026-11-25T08:30:43+00:00",
       "county": "新北市",
       "source_url": "https://www.zmedia.com.tw/Document/Detail/44349",
       "kind": "poll_source_discovered_unverified"
@@ -3411,7 +3411,7 @@
   ],
   "coverage_note": "來源包括TVBS、美麗島與ETtoday民調雲。自動來源失敗時保留最後核對資料；ETtoday新文章若尚未通過完整方法與候選人解析，會列為已發現／待核驗，而不是靜默遺漏。 另含核實的聯合報系民意調查中心原創台北／高雄民調與趨勢、山水、皮爾森來源；同份調查轉載不重複計權；未公開回應類別保持未分類。 山水與皮爾森一方索引已加入自動發現；新文章先列待核驗佇列，未通過完整校驗前不入模。",
   "last_roundup_note": "2026-11-17已補中時／艾普羅新北封關調查：中國時報台北與新北、ETtoday台北與高雄均已核對。現有11月中旬資料尚非全台所有封關民調；未見完整問卷的15.0pp新北剩餘回答分類仍依未公開質量加寬誤差，不可憑空分配。",
-  "discovery_checked_at": "2026-11-29T07:24:12+00:00",
+  "discovery_checked_at": "2026-11-29T20:30:17+00:00",
   "pollster_registry": {
     "schema_version": 1,
     "updated_at": "2026-11-05T09:00:00+00:00",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Polymarket Gamma public read-only API",
-  "checked_at": "2026-11-29T07:24:40+00:00",
+  "checked_at": "2026-11-29T20:30:32+00:00",
   "status": "degraded",
   "registry_count": 19,
   "events": [
@@ -759,32 +759,32 @@
       "event_id": "848480",
       "title": "Hualien County Magistrate Election Winner",
       "source_url": "https://polymarket.com/event/hualien-county-magistrate-election-winner-202608131357161200",
-      "quote_as_of": "2026-11-29T07:23:32.415282Z",
-      "retrieved_at": "2026-11-29T07:24:40+00:00",
+      "quote_as_of": "2026-11-29T20:27:32.533056Z",
+      "retrieved_at": "2026-11-29T20:30:32+00:00",
       "stale": false,
-      "volume_usd": 43385.808697,
-      "volume24h_usd": 15104.724566,
-      "liquidity_usd": 36986.69147,
+      "volume_usd": 45622.757556,
+      "volume24h_usd": 4324.666913999999,
+      "liquidity_usd": 47283.08375,
       "outcomes": [
         {
           "name": "Yu Shu-chen",
           "market_id": "3581952",
-          "probability": 0.9005,
-          "best_bid": 0.853,
-          "best_ask": 0.948,
-          "spread": 0.095,
-          "volume_usd": 20899.751538,
-          "liquidity_usd": 889.89376
+          "probability": 0.9505,
+          "best_bid": 0.95,
+          "best_ask": 0.951,
+          "spread": 0.001,
+          "volume_usd": 21391.271582999998,
+          "liquidity_usd": 7429.97698
         },
         {
           "name": "Chang Chun",
           "market_id": "3581954",
-          "probability": 0.0315,
-          "best_bid": 0.018,
-          "best_ask": 0.045,
-          "spread": 0.027,
-          "volume_usd": 10233.611766,
-          "liquidity_usd": 14076.77515
+          "probability": 0.036,
+          "best_bid": 0.019,
+          "best_ask": 0.053,
+          "spread": 0.034,
+          "volume_usd": 11108.08058,
+          "liquidity_usd": 15416.42488
         },
         {
           "name": "Wei Chia-hsien",
@@ -793,8 +793,8 @@
           "best_bid": 0.001,
           "best_ask": 0.003,
           "spread": 0.002,
-          "volume_usd": 5642.289616,
-          "liquidity_usd": 7007.35909
+          "volume_usd": 6145.089616,
+          "liquidity_usd": 8010.31083
         },
         {
           "name": "Lo Pei-chin",
@@ -803,8 +803,8 @@
           "best_bid": 0.001,
           "best_ask": 0.002,
           "spread": 0.001,
-          "volume_usd": 2953.4145,
-          "liquidity_usd": 7477.57819
+          "volume_usd": 3137.4945,
+          "liquidity_usd": 8523.25171
         },
         {
           "name": "Yeh Yao-hui",
@@ -813,8 +813,8 @@
           "best_bid": 0.001,
           "best_ask": 0.002,
           "spread": 0.001,
-          "volume_usd": 3656.7412770000005,
-          "liquidity_usd": 6991.09646
+          "volume_usd": 3840.8212770000005,
+          "liquidity_usd": 7815.99656
         }
       ],
       "data_quality": "unverified_market_price",
@@ -2363,46 +2363,6 @@
       "name": "Chen Chien-hsien",
       "checked_at": "2026-10-28T10:21:04+00:00",
       "probability": 0.0005
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581952",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Yu Shu-chen",
-      "checked_at": "2026-10-28T10:21:04+00:00",
-      "probability": 0.815
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581953",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Wei Chia-hsien",
-      "checked_at": "2026-10-28T10:21:04+00:00",
-      "probability": 0.095
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581954",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Chang Chun",
-      "checked_at": "2026-10-28T10:21:04+00:00",
-      "probability": 0.0905
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581955",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Lo Pei-chin",
-      "checked_at": "2026-10-28T10:21:04+00:00",
-      "probability": 0.005
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581956",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Yeh Yao-hui",
-      "checked_at": "2026-10-28T10:21:04+00:00",
-      "probability": 0.035
     },
     {
       "key": "kaohsiung-mayor-election-winner-20260813125857600|3581449",
@@ -52250,6 +52210,46 @@
       "county": "花蓮縣",
       "name": "Yeh Yao-hui",
       "checked_at": "2026-11-29T07:24:40+00:00",
+      "probability": 0.0015
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581952",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Yu Shu-chen",
+      "checked_at": "2026-11-29T20:30:32+00:00",
+      "probability": 0.9505
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581953",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Wei Chia-hsien",
+      "checked_at": "2026-11-29T20:30:32+00:00",
+      "probability": 0.002
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581954",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Chang Chun",
+      "checked_at": "2026-11-29T20:30:32+00:00",
+      "probability": 0.036
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581955",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Lo Pei-chin",
+      "checked_at": "2026-11-29T20:30:32+00:00",
+      "probability": 0.0015
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581956",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Yeh Yao-hui",
+      "checked_at": "2026-11-29T20:30:32+00:00",
       "probability": 0.0015
     }
   ],
