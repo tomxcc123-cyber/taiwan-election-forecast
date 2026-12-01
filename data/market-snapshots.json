@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "Polymarket Gamma public read-only API",
-  "checked_at": "2026-11-30T08:17:43+00:00",
+  "checked_at": "2026-12-01T01:59:25+00:00",
   "status": "degraded",
   "registry_count": 19,
   "events": [
@@ -759,32 +759,32 @@
       "event_id": "848480",
       "title": "Hualien County Magistrate Election Winner",
       "source_url": "https://polymarket.com/event/hualien-county-magistrate-election-winner-202608131357161200",
-      "quote_as_of": "2026-11-30T08:15:30.084972Z",
-      "retrieved_at": "2026-11-30T08:17:43+00:00",
+      "quote_as_of": "2026-12-01T01:57:12.285342Z",
+      "retrieved_at": "2026-12-01T01:59:25+00:00",
       "stale": false,
-      "volume_usd": 46273.451995999996,
-      "volume24h_usd": 2887.643299,
-      "liquidity_usd": 43135.27673,
+      "volume_usd": 46478.736906,
+      "volume24h_usd": 527.7551,
+      "liquidity_usd": 40001.61441,
       "outcomes": [
         {
           "name": "Yu Shu-chen",
           "market_id": "3581952",
-          "probability": 0.9645,
+          "probability": 0.9615,
           "best_bid": 0.95,
-          "best_ask": 0.979,
-          "spread": 0.029,
-          "volume_usd": 21732.166022999998,
-          "liquidity_usd": 5585.79912
+          "best_ask": 0.973,
+          "spread": 0.023,
+          "volume_usd": 21892.770933,
+          "liquidity_usd": 5503.18115
         },
         {
           "name": "Chang Chun",
           "market_id": "3581954",
-          "probability": 0.0315,
+          "probability": 0.0295,
           "best_bid": 0.021,
-          "best_ask": 0.042,
-          "spread": 0.021,
-          "volume_usd": 11417.88058,
-          "liquidity_usd": 15040.58365
+          "best_ask": 0.038,
+          "spread": 0.017,
+          "volume_usd": 11462.560579999998,
+          "liquidity_usd": 16362.84326
         },
         {
           "name": "Wei Chia-hsien",
@@ -794,7 +794,7 @@
           "best_ask": 0.002,
           "spread": 0.001,
           "volume_usd": 6145.089616,
-          "liquidity_usd": 7519.48045
+          "liquidity_usd": 7014.51854
         },
         {
           "name": "Lo Pei-chin",
@@ -804,7 +804,7 @@
           "best_ask": 0.002,
           "spread": 0.001,
           "volume_usd": 3137.4945,
-          "liquidity_usd": 7636.53012
+          "liquidity_usd": 7243.40463
         },
         {
           "name": "Yeh Yao-hui",
@@ -814,7 +814,7 @@
           "best_ask": 0.002,
           "spread": 0.001,
           "volume_usd": 3840.8212770000005,
-          "liquidity_usd": 7352.88339
+          "liquidity_usd": 6753.93163
         }
       ],
       "data_quality": "unverified_market_price",
@@ -3419,46 +3419,6 @@
       "name": "Chen Chien-hsien",
       "checked_at": "2026-10-28T10:45:04+00:00",
       "probability": 0.0005
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581952",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Yu Shu-chen",
-      "checked_at": "2026-10-28T10:45:04+00:00",
-      "probability": 0.815
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581953",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Wei Chia-hsien",
-      "checked_at": "2026-10-28T10:45:04+00:00",
-      "probability": 0.095
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581954",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Chang Chun",
-      "checked_at": "2026-10-28T10:45:04+00:00",
-      "probability": 0.0905
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581955",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Lo Pei-chin",
-      "checked_at": "2026-10-28T10:45:04+00:00",
-      "probability": 0.005
-    },
-    {
-      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581956",
-      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
-      "county": "花蓮縣",
-      "name": "Yeh Yao-hui",
-      "checked_at": "2026-10-28T10:45:04+00:00",
-      "probability": 0.0325
     },
     {
       "key": "kaohsiung-mayor-election-winner-20260813125857600|3581449",
@@ -52250,6 +52210,46 @@
       "county": "花蓮縣",
       "name": "Yeh Yao-hui",
       "checked_at": "2026-11-30T08:17:43+00:00",
+      "probability": 0.0015
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581952",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Yu Shu-chen",
+      "checked_at": "2026-12-01T01:59:25+00:00",
+      "probability": 0.9615
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581953",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Wei Chia-hsien",
+      "checked_at": "2026-12-01T01:59:25+00:00",
+      "probability": 0.0015
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581954",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Chang Chun",
+      "checked_at": "2026-12-01T01:59:25+00:00",
+      "probability": 0.0295
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581955",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Lo Pei-chin",
+      "checked_at": "2026-12-01T01:59:25+00:00",
+      "probability": 0.0015
+    },
+    {
+      "key": "hualien-county-magistrate-election-winner-202608131357161200|3581956",
+      "slug": "hualien-county-magistrate-election-winner-202608131357161200",
+      "county": "花蓮縣",
+      "name": "Yeh Yao-hui",
+      "checked_at": "2026-12-01T01:59:25+00:00",
       "probability": 0.0015
     }
   ],
