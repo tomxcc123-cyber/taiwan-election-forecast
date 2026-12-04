@@ -1,0 +1,912 @@
+{
+  "schema_version": 1,
+  "kind": "historical_archive_evaluation_not_new_forecast",
+  "snapshot": {
+    "generated_at": "2026-11-17T07:53:36.430119+00:00",
+    "fingerprint": "8e9bdbc372b48867adceb31683fd4d42ea48f315720d7d1bd6bd8cf430cf1a43",
+    "model_version": "2026.09-HB-TLEF-v5.0-public-beta.1"
+  },
+  "source_date": "2026-12-03",
+  "summary": {
+    "counties": 22,
+    "candidates": 81,
+    "top_matches": 18,
+    "top_comparable": 22,
+    "mae": 6.764278740828351,
+    "rmse": 10.00170569450634,
+    "county_macro_mae": 7.305928721850992,
+    "poll_ids": 28,
+    "poll_ids_matched": 28,
+    "independent_profiles": 2
+  },
+  "groups": [
+    {
+      "name": "with_included_poll_questions",
+      "count": 5,
+      "county_mae": 3.156420595821224
+    },
+    {
+      "name": "without_included_poll_questions",
+      "count": 17,
+      "county_mae": 8.526372288330338
+    }
+  ],
+  "counties": [
+    {
+      "county": "彰化縣",
+      "race_id": "local-executive-2026-county-1175fce2e312",
+      "verification": "candidate_page_only",
+      "candidate_count": 4,
+      "mae": 5.663330891572989,
+      "rmse": 6.823225264570349,
+      "max_abs": 9.883726013009557,
+      "actual_leader_error": -2.323504928112193,
+      "top_match": false,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "邱建富",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-0a7d93fe7356",
+          "archived": 2.6177965999999997,
+          "actual": 11.62095345503378,
+          "error": -9.00315685503378
+        },
+        {
+          "name": "陳素月",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-47a11665179b",
+          "archived": 43.914009150000005,
+          "actual": 46.2375140781122,
+          "error": -2.323504928112193
+        },
+        {
+          "name": "魏平政",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-72a9b68eef22",
+          "archived": 50.67544985,
+          "actual": 40.79172383699044,
+          "error": 9.883726013009557
+        },
+        {
+          "name": "陳重嘉",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-efb616afc0d6",
+          "archived": 2.7927444,
+          "actual": 1.3498086298635747,
+          "error": 1.4429357701364254
+        }
+      ]
+    },
+    {
+      "county": "澎湖縣",
+      "race_id": "local-executive-2026-county-1fa460ca48ae",
+      "verification": "candidate_page_only",
+      "candidate_count": 6,
+      "mae": 6.89417748789661,
+      "rmse": 7.271185658559267,
+      "max_abs": 9.815947346494347,
+      "actual_leader_error": -9.815947346494347,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "葉竹林",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-56ab43cc01f5",
+          "archived": 12.00630285,
+          "actual": 19.952406748181396,
+          "error": -7.946103898181395
+        },
+        {
+          "name": "周倪安",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-83305dbf1f1b",
+          "archived": 9.8721945,
+          "actual": 1.5284011762885001,
+          "error": 8.3437933237115
+        },
+        {
+          "name": "許智富",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-8cd11bd148a4",
+          "archived": 8.929069799999999,
+          "actual": 4.0744466800804835,
+          "error": 4.854623119919515
+        },
+        {
+          "name": "陳振中",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-9e833bd007ab",
+          "archived": 32.4220963,
+          "actual": 42.23804364649435,
+          "error": -9.815947346494347
+        },
+        {
+          "name": "陳盡川",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-a4d8b291921c",
+          "archived": 8.352789600000001,
+          "actual": 0.8686735799411855,
+          "error": 7.484116020058815
+        },
+        {
+          "name": "吳淑瑾",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-f0d9ec59c4a9",
+          "archived": 28.41754695,
+          "actual": 31.338028169014088,
+          "error": -2.920481219014089
+        }
+      ]
+    },
+    {
+      "county": "臺南市",
+      "race_id": "local-executive-2026-county-2555d8a05557",
+      "verification": "candidate_page_only",
+      "candidate_count": 4,
+      "mae": 5.157964186532141,
+      "rmse": 6.388354769533091,
+      "max_abs": 10.315928373064281,
+      "actual_leader_error": 7.066194398192849,
+      "top_match": true,
+      "poll_questions": 1,
+      "rows": [
+        {
+          "name": "葉人文",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-1286e52d3321",
+          "archived": 3.0077763,
+          "actual": 2.2813634629535122,
+          "error": 0.726412837046488
+        },
+        {
+          "name": "謝龍介",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-163dd006b2cc",
+          "archived": 34.38707865,
+          "actual": 44.70300702306428,
+          "error": -10.315928373064281
+        },
+        {
+          "name": "蕭燐洪",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-2ba20da8f45a",
+          "archived": 3.0527939500000003,
+          "actual": 0.5294728121750563,
+          "error": 2.523321137824944
+        },
+        {
+          "name": "陳亭妃",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-30a29a04ffa2",
+          "archived": 59.5523511,
+          "actual": 52.486156701807154,
+          "error": 7.066194398192849
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "race_id": "local-executive-2026-county-2a330ebd3aa7",
+      "verification": "candidate_page_only",
+      "candidate_count": 2,
+      "mae": 32.42358540811162,
+      "rmse": 32.42358540811162,
+      "max_abs": 32.42358540811162,
+      "actual_leader_error": 32.42358540811161,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "曹爾元",
+          "candidate_id": "local-executive-2026-county-2a330ebd3aa7-8baaaaf44f6c",
+          "archived": 9.2506521,
+          "actual": 41.67423750811162,
+          "error": -32.42358540811162
+        },
+        {
+          "name": "王忠銘",
+          "candidate_id": "local-executive-2026-county-2a330ebd3aa7-ba1dbc86840d",
+          "archived": 90.7493479,
+          "actual": 58.32576249188839,
+          "error": 32.42358540811161
+        }
+      ]
+    },
+    {
+      "county": "臺東縣",
+      "race_id": "local-executive-2026-county-2f29ef121b19",
+      "verification": "candidate_page_only",
+      "candidate_count": 4,
+      "mae": 3.641330278433203,
+      "rmse": 4.445411338649191,
+      "max_abs": 7.282660556866404,
+      "actual_leader_error": -7.282660556866404,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "王志偉",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-022779e0be44",
+          "archived": 2.3297436,
+          "actual": 1.0355306426171655,
+          "error": 1.2942129573828345
+        },
+        {
+          "name": "李吳穎智",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-42991359b007",
+          "archived": 2.4292894,
+          "actual": 1.2244570593425006,
+          "error": 1.2048323406574994
+        },
+        {
+          "name": "吳秀華",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-7e3623349d97",
+          "archived": 54.06941095,
+          "actual": 61.3520715068664,
+          "error": -7.282660556866404
+        },
+        {
+          "name": "陳瑩",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-891718390bff",
+          "archived": 41.17155605,
+          "actual": 36.387940791173925,
+          "error": 4.7836152588260745
+        }
+      ]
+    },
+    {
+      "county": "宜蘭縣",
+      "race_id": "local-executive-2026-county-2f3ede12c290",
+      "verification": "candidate_page_only",
+      "candidate_count": 5,
+      "mae": 4.583548566001761,
+      "rmse": 5.772146441586804,
+      "max_abs": 11.069138818391444,
+      "actual_leader_error": -11.069138818391444,
+      "top_match": false,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "林國漳",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-1ff92d0a72c3",
+          "archived": 42.6750313,
+          "actual": 53.744170118391445,
+          "error": -11.069138818391444
+        },
+        {
+          "name": "陳宏毅",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-23c0abd4f62f",
+          "archived": 4.590033,
+          "actual": 0.6400639248556799,
+          "error": 3.9499690751443204
+        },
+        {
+          "name": "劉燦輝",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-266e2ed43df2",
+          "archived": 4.3534276,
+          "actual": 0.35753889305632564,
+          "error": 3.995888706943674
+        },
+        {
+          "name": "吳宗憲",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-43a8b54a44a8",
+          "archived": 43.93979025,
+          "actual": 44.32952284661296,
+          "error": -0.38973259661295856
+        },
+        {
+          "name": "楊鉯婷",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-a90bb51c9d4f",
+          "archived": 4.441717850000001,
+          "actual": 0.9287042170835915,
+          "error": 3.513013632916409
+        }
+      ]
+    },
+    {
+      "county": "雲林縣",
+      "race_id": "local-executive-2026-county-343b71f65d13",
+      "verification": "candidate_page_only",
+      "candidate_count": 4,
+      "mae": 2.7263272066020066,
+      "rmse": 3.2851677409672213,
+      "max_abs": 5.318408310191373,
+      "actual_leader_error": -0.13424610301263584,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "張嘉郡",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-80e022db8994",
+          "archived": 43.83946,
+          "actual": 49.157868310191375,
+          "error": -5.318408310191373
+        },
+        {
+          "name": "林佳瑜",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-b0eff00fe1ce",
+          "archived": 3.49975285,
+          "actual": 0.7804719248054338,
+          "error": 2.719280925194566
+        },
+        {
+          "name": "吳炳輝",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-b7b92d7ed7e6",
+          "archived": 3.58943725,
+          "actual": 0.8560637619905482,
+          "error": 2.733373488009452
+        },
+        {
+          "name": "劉建國",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-bc433f857a19",
+          "archived": 49.0713499,
+          "actual": 49.20559600301264,
+          "error": -0.13424610301263584
+        }
+      ]
+    },
+    {
+      "county": "嘉義縣",
+      "race_id": "local-executive-2026-county-364b2e14f33d",
+      "verification": "candidate_page_only",
+      "candidate_count": 2,
+      "mae": 3.4089685695147374,
+      "rmse": 3.4089685695147374,
+      "max_abs": 3.408968569514741,
+      "actual_leader_error": -3.408968569514734,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "蔡易餘",
+          "candidate_id": "local-executive-2026-county-364b2e14f33d-78474da6567a",
+          "archived": 52.45666005,
+          "actual": 55.86562861951474,
+          "error": -3.408968569514734
+        },
+        {
+          "name": "吳品叡",
+          "candidate_id": "local-executive-2026-county-364b2e14f33d-845cc0568433",
+          "archived": 47.543339950000004,
+          "actual": 44.13437138048526,
+          "error": 3.408968569514741
+        }
+      ]
+    },
+    {
+      "county": "臺中市",
+      "race_id": "local-executive-2026-county-39a14e2e8228",
+      "verification": "candidate_page_only",
+      "candidate_count": 3,
+      "mae": 0.19576723704653173,
+      "rmse": 0.20863981279748903,
+      "max_abs": 0.2936508555698012,
+      "actual_leader_error": -0.2936508555698012,
+      "top_match": true,
+      "poll_questions": 2,
+      "rows": [
+        {
+          "name": "何欣純",
+          "candidate_id": "local-executive-2026-county-39a14e2e8228-02a166b318bf",
+          "archived": 50.390772649999995,
+          "actual": 50.6844235055698,
+          "error": -0.2936508555698012
+        },
+        {
+          "name": "江啟臣",
+          "candidate_id": "local-executive-2026-county-39a14e2e8228-3b97875b6e91",
+          "archived": 48.56593445,
+          "actual": 48.39415429333257,
+          "error": 0.17178015666743107
+        },
+        {
+          "name": "洪麗華",
+          "candidate_id": "local-executive-2026-county-39a14e2e8228-fac31af01abf",
+          "archived": 1.0432929,
+          "actual": 0.9214222010976371,
+          "error": 0.1218706989023629
+        }
+      ]
+    },
+    {
+      "county": "新竹市",
+      "race_id": "local-executive-2026-county-3bbf653c4d64",
+      "verification": "candidate_page_only",
+      "candidate_count": 3,
+      "mae": 4.47689072744653,
+      "rmse": 4.859424667606409,
+      "max_abs": 6.715336091169789,
+      "actual_leader_error": -6.715336091169789,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "高虹安",
+          "candidate_id": "local-executive-2026-county-3bbf653c4d64-7c24e9a21682",
+          "archived": 50.72900260000001,
+          "actual": 57.4443386911698,
+          "error": -6.715336091169789
+        },
+        {
+          "name": "何志勇",
+          "candidate_id": "local-executive-2026-county-3bbf653c4d64-d433115ad2ef",
+          "archived": 4.949298,
+          "actual": 2.8562279289456596,
+          "error": 2.09307007105434
+        },
+        {
+          "name": "莊競程",
+          "candidate_id": "local-executive-2026-county-3bbf653c4d64-e8b9ec93af1d",
+          "archived": 44.3216994,
+          "actual": 39.69943337988454,
+          "error": 4.622266020115461
+        }
+      ]
+    },
+    {
+      "county": "新竹縣",
+      "race_id": "local-executive-2026-county-3db00425a6dd",
+      "verification": "candidate_page_only",
+      "candidate_count": 3,
+      "mae": 10.49352964595136,
+      "rmse": 12.495893797181594,
+      "max_abs": 15.74029446892704,
+      "actual_leader_error": -15.74029446892704,
+      "top_match": false,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "徐欣瑩",
+          "candidate_id": "local-executive-2026-county-3db00425a6dd-59629a87b724",
+          "archived": 55.2096327,
+          "actual": 40.38223096327334,
+          "error": 14.827401736726664
+        },
+        {
+          "name": "鄭朝方",
+          "candidate_id": "local-executive-2026-county-3db00425a6dd-af0e2074c510",
+          "archived": 41.61210985,
+          "actual": 57.35240431892704,
+          "error": -15.74029446892704
+        },
+        {
+          "name": "朱定瑀",
+          "candidate_id": "local-executive-2026-county-3db00425a6dd-f2450d9e759e",
+          "archived": 3.1782574499999994,
+          "actual": 2.2653647177996232,
+          "error": 0.9128927322003761
+        }
+      ]
+    },
+    {
+      "county": "金門縣",
+      "race_id": "local-executive-2026-county-70749066df2a",
+      "verification": "candidate_page_only",
+      "candidate_count": 7,
+      "mae": 7.163229311525879,
+      "rmse": 9.825618950299527,
+      "max_abs": 23.32950916141308,
+      "actual_leader_error": -1.741793428927501,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "洪和成",
+          "candidate_id": "local-executive-2026-county-70749066df2a-26f942154c74",
+          "archived": 6.020643049999999,
+          "actual": 1.3384278993749585,
+          "error": 4.682215150625041
+        },
+        {
+          "name": "張火木",
+          "candidate_id": "local-executive-2026-county-70749066df2a-2e82b67d55e1",
+          "archived": 6.7208209000000005,
+          "actual": 0.32025090001546036,
+          "error": 6.4005699999845405
+        },
+        {
+          "name": "梁文韜",
+          "candidate_id": "local-executive-2026-county-70749066df2a-67e374cd75a9",
+          "archived": 6.6995188,
+          "actual": 1.6851823221503193,
+          "error": 5.014336477849681
+        },
+        {
+          "name": "陳玉珍",
+          "candidate_id": "local-executive-2026-county-70749066df2a-779476ab4faf",
+          "archived": 61.75622985,
+          "actual": 63.4980232789275,
+          "error": -1.741793428927501
+        },
+        {
+          "name": "黃世團",
+          "candidate_id": "local-executive-2026-county-70749066df2a-96b5c4de5cb1",
+          "archived": 6.39170995,
+          "actual": 1.5902113655940102,
+          "error": 4.80149858440599
+        },
+        {
+          "name": "李文良",
+          "candidate_id": "local-executive-2026-county-70749066df2a-c593b95319ff",
+          "archived": 5.9414231,
+          "actual": 29.27093226141308,
+          "error": -23.32950916141308
+        },
+        {
+          "name": "張國威",
+          "candidate_id": "local-executive-2026-county-70749066df2a-e9f0a3debc75",
+          "archived": 6.469654350000001,
+          "actual": 2.2969719725246813,
+          "error": 4.1726823774753194
+        }
+      ]
+    },
+    {
+      "county": "屏東縣",
+      "race_id": "local-executive-2026-county-780b480cd047",
+      "verification": "candidate_page_only",
+      "candidate_count": 2,
+      "mae": 9.032922593348783,
+      "rmse": 9.032922593348783,
+      "max_abs": 9.032922593348786,
+      "actual_leader_error": -9.032922593348786,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "周春米",
+          "candidate_id": "local-executive-2026-county-780b480cd047-bb05d969b43a",
+          "archived": 52.42653515,
+          "actual": 61.459457743348786,
+          "error": -9.032922593348786
+        },
+        {
+          "name": "蘇清泉",
+          "candidate_id": "local-executive-2026-county-780b480cd047-d1510250d9e2",
+          "archived": 47.57346484999999,
+          "actual": 38.540542256651214,
+          "error": 9.03292259334878
+        }
+      ]
+    },
+    {
+      "county": "高雄市",
+      "race_id": "local-executive-2026-county-800c9be4cf11",
+      "verification": "candidate_page_and_profile",
+      "candidate_count": 5,
+      "mae": 2.2165482172928135,
+      "rmse": 2.377241733660441,
+      "max_abs": 3.919522913074424,
+      "actual_leader_error": -3.919522913074424,
+      "top_match": true,
+      "poll_questions": 6,
+      "rows": [
+        {
+          "name": "賴瑞隆",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-1884678de531",
+          "archived": 48.97810425,
+          "actual": 52.897627163074425,
+          "error": -3.919522913074424
+        },
+        {
+          "name": "張靜",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-2fa3845a4348",
+          "archived": 2.22914125,
+          "actual": 0.494582799441043,
+          "error": 1.734558450558957
+        },
+        {
+          "name": "洪方隆",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-aa5e68a3f8b2",
+          "archived": 2.2777502,
+          "actual": 0.44044833981968384,
+          "error": 1.837301860180316
+        },
+        {
+          "name": "柯志恩",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-c4e92f0c5443",
+          "archived": 44.165665399999995,
+          "actual": 45.787513030157605,
+          "error": -1.6218476301576104
+        },
+        {
+          "name": "王肇民",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-d513b132c083",
+          "archived": 2.3493389,
+          "actual": 0.37982866750724126,
+          "error": 1.9695102324927585
+        }
+      ]
+    },
+    {
+      "county": "花蓮縣",
+      "race_id": "local-executive-2026-county-a0b9b4804c8c",
+      "verification": "candidate_page_only",
+      "candidate_count": 4,
+      "mae": 22.968504850336522,
+      "rmse": 25.66215077700633,
+      "max_abs": 37.94482152180488,
+      "actual_leader_error": 37.94482152180488,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "游淑貞",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-54479edf99c3",
+          "archived": 75.60904550000001,
+          "actual": 37.664223978195125,
+          "error": 37.94482152180488
+        },
+        {
+          "name": "魏嘉賢",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-689b349dd52b",
+          "archived": 7.6856732999999995,
+          "actual": 24.514351292871574,
+          "error": -16.828677992871576
+        },
+        {
+          "name": "張峻",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-816878d1e7af",
+          "archived": 8.3425057,
+          "actual": 37.450837407801465,
+          "error": -29.108331707801465
+        },
+        {
+          "name": "羅佩秦",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-f4c9cb165326",
+          "archived": 8.362775500000001,
+          "actual": 0.37058732113184545,
+          "error": 7.992188178868156
+        }
+      ]
+    },
+    {
+      "county": "新北市",
+      "race_id": "local-executive-2026-county-a46602cecd9b",
+      "verification": "two_table",
+      "candidate_count": 3,
+      "mae": 1.585576788240591,
+      "rmse": 1.8439496576841425,
+      "max_abs": 2.3783651823608807,
+      "actual_leader_error": -2.3783651823608807,
+      "top_match": true,
+      "poll_questions": 9,
+      "rows": [
+        {
+          "name": "蘇巧慧",
+          "candidate_id": "local-executive-2026-county-a46602cecd9b-20752e861ed1",
+          "archived": 48.50897615,
+          "actual": 48.24594678837194,
+          "error": 0.2630293616280639
+        },
+        {
+          "name": "李四川",
+          "candidate_id": "local-executive-2026-county-a46602cecd9b-67b53281668a",
+          "archived": 48.83487895,
+          "actual": 51.21324413236088,
+          "error": -2.3783651823608807
+        },
+        {
+          "name": "蘇輝湟",
+          "candidate_id": "local-executive-2026-county-a46602cecd9b-e2d59a338d7d",
+          "archived": 2.6561449000000006,
+          "actual": 0.5408090792671725,
+          "error": 2.1153358207328283
+        }
+      ]
+    },
+    {
+      "county": "基隆市",
+      "race_id": "local-executive-2026-county-b1067dd41531",
+      "verification": "candidate_page_only",
+      "candidate_count": 3,
+      "mae": 3.0097092217045938,
+      "rmse": 3.579282305517967,
+      "max_abs": 4.514563832556888,
+      "actual_leader_error": 0.2746251670608828,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "童子瑋",
+          "candidate_id": "local-executive-2026-county-b1067dd41531-337153b61229",
+          "archived": 43.0932451,
+          "actual": 47.607808932556885,
+          "error": -4.514563832556888
+        },
+        {
+          "name": "謝國樑",
+          "candidate_id": "local-executive-2026-county-b1067dd41531-687221ab6c9c",
+          "archived": 51.53806120000001,
+          "actual": 51.263436032939126,
+          "error": 0.2746251670608828
+        },
+        {
+          "name": "魏造文",
+          "candidate_id": "local-executive-2026-county-b1067dd41531-fdaf50e19722",
+          "archived": 5.3686937,
+          "actual": 1.1287550345039892,
+          "error": 4.239938665496011
+        }
+      ]
+    },
+    {
+      "county": "嘉義市",
+      "race_id": "local-executive-2026-county-c7cf2c480cf8",
+      "verification": "candidate_page_only",
+      "candidate_count": 5,
+      "mae": 5.357064246411161,
+      "rmse": 6.911333302841893,
+      "max_abs": 13.392660616027896,
+      "actual_leader_error": -13.392660616027896,
+      "top_match": false,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "王義成",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-32042ff4f4e1",
+          "archived": 4.13370265,
+          "actual": 0.3357907108078819,
+          "error": 3.797911939192118
+        },
+        {
+          "name": "王美惠",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-382e00f15b4c",
+          "archived": 39.8874041,
+          "actual": 53.280064716027894,
+          "error": -13.392660616027896
+        },
+        {
+          "name": "黃宏成台灣阿成世界偉人財神總統",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-73d9b7899108",
+          "archived": 3.3452756,
+          "actual": 2.423035242761421,
+          "error": 0.9222403572385791
+        },
+        {
+          "name": "陳愷璜",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-79865f83daa2",
+          "archived": 4.2307384,
+          "actual": 1.7094799822946716,
+          "error": 2.5212584177053285
+        },
+        {
+          "name": "張啓楷",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-ebd3696c0cee",
+          "archived": 48.402879250000005,
+          "actual": 42.251629348108125,
+          "error": 6.15124990189188
+        }
+      ]
+    },
+    {
+      "county": "苗栗縣",
+      "race_id": "local-executive-2026-county-cff72749bf92",
+      "verification": "candidate_page_only",
+      "candidate_count": 2,
+      "mae": 8.656908777049203,
+      "rmse": 8.656908777049203,
+      "max_abs": 8.65690877704921,
+      "actual_leader_error": -8.656908777049196,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "陳品安",
+          "candidate_id": "local-executive-2026-county-cff72749bf92-7e0fa8e5447e",
+          "archived": 46.44499365,
+          "actual": 37.78808487295079,
+          "error": 8.65690877704921
+        },
+        {
+          "name": "鍾東錦",
+          "candidate_id": "local-executive-2026-county-cff72749bf92-c1d69c92176d",
+          "archived": 53.55500635000001,
+          "actual": 62.21191512704921,
+          "error": -8.656908777049196
+        }
+      ]
+    },
+    {
+      "county": "臺北市",
+      "race_id": "local-executive-2026-county-e35db3914937",
+      "verification": "candidate_page_only",
+      "candidate_count": 6,
+      "mae": 6.626246549994042,
+      "rmse": 7.197920186046119,
+      "max_abs": 12.596038009749122,
+      "actual_leader_error": -12.596038009749122,
+      "top_match": true,
+      "poll_questions": 10,
+      "rows": [
+        {
+          "name": "郭璽",
+          "candidate_id": "local-executive-2026-county-e35db3914937-0d7a13741c17",
+          "archived": 5.35061915,
+          "actual": 0.17512279910451536,
+          "error": 5.175496350895485
+        },
+        {
+          "name": "蔣萬安",
+          "candidate_id": "local-executive-2026-county-e35db3914937-18b5923f8040",
+          "archived": 41.1485096,
+          "actual": 53.74454760974912,
+          "error": -12.596038009749122
+        },
+        {
+          "name": "林志成",
+          "candidate_id": "local-executive-2026-county-e35db3914937-2bfabd935a32",
+          "archived": 5.2149047,
+          "actual": 0.07116297490112816,
+          "error": 5.143741725098872
+        },
+        {
+          "name": "沈伯洋",
+          "candidate_id": "local-executive-2026-county-e35db3914937-337abd76cb4e",
+          "archived": 38.411904,
+          "actual": 45.69460564023301,
+          "error": -7.282701640233007
+        },
+        {
+          "name": "蕭文乾",
+          "candidate_id": "local-executive-2026-county-e35db3914937-46ecad4d43bc",
+          "archived": 5.23071525,
+          "actual": 0.11441081182171715,
+          "error": 5.116304438178283
+        },
+        {
+          "name": "唐新民",
+          "candidate_id": "local-executive-2026-county-e35db3914937-683bd7785f85",
+          "archived": 4.643347300000001,
+          "actual": 0.200150164190516,
+          "error": 4.443197135809485
+        }
+      ]
+    },
+    {
+      "county": "桃園市",
+      "race_id": "local-executive-2026-county-eed891611f5f",
+      "verification": "candidate_page_only",
+      "candidate_count": 2,
+      "mae": 4.793013797777334,
+      "rmse": 4.793013797777334,
+      "max_abs": 4.793013797777334,
+      "actual_leader_error": -4.793013797777334,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "黃世杰",
+          "candidate_id": "local-executive-2026-county-eed891611f5f-cc4deca536ba",
+          "archived": 49.11586145,
+          "actual": 44.32284765222266,
+          "error": 4.793013797777334
+        },
+        {
+          "name": "張善政",
+          "candidate_id": "local-executive-2026-county-eed891611f5f-fc2def8006c2",
+          "archived": 50.88413855,
+          "actual": 55.67715234777734,
+          "error": -4.793013797777334
+        }
+      ]
+    },
+    {
+      "county": "南投縣",
+      "race_id": "local-executive-2026-county-f86a4b628d2b",
+      "verification": "candidate_page_only",
+      "candidate_count": 2,
+      "mae": 9.655287321931453,
+      "rmse": 9.655287321931453,
+      "max_abs": 9.655287321931453,
+      "actual_leader_error": -9.655287321931453,
+      "top_match": true,
+      "poll_questions": 0,
+      "rows": [
+        {
+          "name": "温世政",
+          "candidate_id": "local-executive-2026-county-f86a4b628d2b-7520ac07da8a",
+          "archived": 47.15873575,
+          "actual": 37.503448428068545,
+          "error": 9.655287321931453
+        },
+        {
+          "name": "許淑華",
+          "candidate_id": "local-executive-2026-county-f86a4b628d2b-bd7a0fc8fb4b",
+          "archived": 52.841264249999995,
+          "actual": 62.49655157193145,
+          "error": -9.655287321931453
+        }
+      ]
+    }
+  ],
+  "limitations": "計票頁與存檔事後比較；完整概況尚未全部核對。民調題數為存檔入模 ID 對照，非獨立調查數或因果效應。單屆結果不證明機率校準。"
+}

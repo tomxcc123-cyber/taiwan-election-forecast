@@ -30,8 +30,9 @@ function draw(){
   paths=svg.selectAll('path.county');
 }
 function updateLayer(){
-  const l=LAYERS[layer],scale=d3.scaleLinear().domain([0,l.max]).range(['#e1eff2','#176d88']).clamp(true);
-  $('layerNote').textContent=l.description;$('range').textContent='0 — '+l.max+l.unit;
+  const l=LAYERS[layer],signed=l.min<0,scale=d3.scaleLinear().domain(signed?[l.min,0,l.max]:[0,l.max]).range(signed?['#684c93','#f4f3ee','#b67428']:['#e1eff2','#176d88']).clamp(true);
+  $('scale').style.background=signed?'linear-gradient(to right,#684c93,#f4f3ee,#b67428)':'linear-gradient(to right,#e1eff2,#176d88)';
+  $('layerNote').textContent=l.description;$('range').textContent=(signed?l.min:0)+' — '+l.max+l.unit;
   paths.attr('fill',f=>value(f)==null?'#d0d5da':scale(value(f))).attr('aria-label',f=>f.properties.name+' '+l.label+' '+formatValue(value(f),layer));
   paths.select('title').text(f=>f.properties.name+' · '+f.properties.result.leaders.join('、')+' · '+l.label+' '+formatValue(value(f),layer));
 }
@@ -44,12 +45,17 @@ function select(name){
   for(const [label,v] of [['候選人票數合計',r.validVotes.toLocaleString('zh-TW')],['前兩名差距',formatValue(r.margin,'margin')],['投票率',formatValue(r.turnout,'turnout')],['最高得票率',formatValue(r.result,'result')]]){const box=node('div');box.append(node('small',label),node('strong',v));stats.append(box)}
   detail.append(stats,node('h3','候選人實際得票分布'));
   for(const c of r.ranked){const row=node('div',null,'barrow'),label=node('div',null,'bartext'),track=node('div',null,'track'),bar=node('div',null,'bar');label.append(node('span',c.name),node('strong',c.share.toFixed(2)+'%'));bar.style.width=c.share+'%';track.append(bar);row.append(label,track,node('small',c.votes.toLocaleString('zh-TW')+' 票'));detail.append(row)}
+  const h=r.historical;if(h){detail.append(node('h3','歷史存檔誤差'),node('p','MAE '+h.mae.toFixed(2)+' pp · 最大絕對誤差 '+h.max_abs.toFixed(2)+' pp · 入模民調題目 '+(h.poll_questions??'待核'),'detail-meta'));const table=node('table'),head=node('tr');for(const v of ['候選人','實際%','存檔%','誤差pp'])head.append(node('th',v));const thead=node('thead'),body=node('tbody');thead.append(head);for(const row of h.rows){const tr=node('tr');for(const v of [row.name,row.actual.toFixed(2),row.archived.toFixed(2),(row.error>0?'+':'')+row.error.toFixed(2)])tr.append(node('td',v));body.append(tr)}table.append(thead,body);const sc=node('div',null,'scroll');sc.append(table);detail.append(sc)}
   const link=node('a','中選會計票頁 ↗');link.href=r.sourceUrl;link.target='_blank';link.rel='noopener';detail.append(link);
 }
 try{
   if(!d3||!window.topojson)throw Error('GIS 函式庫不可用');
-  const [data,topology]=await Promise.all([read('cec-2026-observed.json'),read('vendor/counties.json')]);
+  const [data,topology,audit]=await Promise.all([read('cec-2026-observed.json'),read('vendor/counties.json'),read('cec-2026-historical-errors.json')]);
   features=observedGeography(data,window.topojson.feature(topology,topology.objects.map).features);byName=new Map(features.map(f=>[f.properties.name,f]));
+  if(audit.kind!=='historical_archive_evaluation_not_new_forecast'||audit.source_date!==data.source_date||audit.counties.length!==22||new Set(audit.counties.map(c=>normalize(c.county))).size!==22)throw Error('歷史誤差資料版本不符');
+  for(const f of features){const c=audit.counties.find(x=>normalize(x.county)===f.properties.name);if(!c||![c.mae,c.max_abs].every(Number.isFinite))throw Error('歷史誤差縣市不符');Object.assign(f.properties.result,{historical_mae:c.mae,historical_max:c.max_abs,historical_signed:c.actual_leader_error,historical:c})}
+  const s=audit.summary;$('historicalSummary').textContent='固定快照 '+new Date(audit.snapshot.generated_at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei'})+' · '+s.candidates+' 人 · MAE '+s.mae.toFixed(2)+' pp · RMSE '+s.rmse.toFixed(2)+' pp · 縣市等權 MAE '+s.county_macro_mae.toFixed(2)+' pp';
+  $('pollSummary').textContent=audit.groups.map(g=>(g.name==='with_included_poll_questions'?'有入模題目':'無入模題目')+'：'+g.count+'縣市，縣市等權 MAE '+(g.county_mae==null?'—':g.county_mae.toFixed(2)+' pp')).join('；')+'。僅描述性分組，不能歸因。';
   $('coverage').textContent=features.length+'/22';$('candidateCount').textContent=String(features.reduce((n,f)=>n+f.properties.result.ranked.length,0));$('profileCount').textContent=features.filter(f=>f.properties.result.turnout!=null).length+'/22';
   for(const c of data.counties){const name=normalize(c.name),r=byName.get(name).properties.result,option=node('option',name);option.value=name;$('county').append(option);const tr=node('tr');tr.dataset.county=name;const cell=node('td'),button=node('button',name);button.type='button';button.addEventListener('click',()=>select(name));cell.append(button);tr.append(cell);for(const v of [r.leaders.join('、'),formatValue(r.result,'result'),formatValue(r.margin,'margin'),formatValue(r.turnout,'turnout'),r.verification==='candidate_page_only'?'計票頁':'概況交叉核對'])tr.append(node('td',v));$('mapRows').append(tr)}
   draw();updateLayer();select(normalize(data.counties[0].name));

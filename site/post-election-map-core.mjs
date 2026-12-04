@@ -4,6 +4,9 @@ export const LAYERS = Object.freeze({
   result:{label:'最高得票率',unit:'%',max:100,description:'各縣市得票最高者的實際得票率。'},
   margin:{label:'前兩名得票差',unit:' pp',max:40,description:'第一名與第二名實際得票率之差，單位為百分點。超過40點採最深色。'},
   runner:{label:'第二名得票率',unit:'%',max:50,description:'各縣市得票第二名者的實際得票率。'},
+  historical_mae:{label:'歷史得票率 MAE',unit:' pp',max:35,description:'固定封關存檔與實際得票的縣市平均絕對誤差。'},
+  historical_max:{label:'最大候選人絕對誤差',unit:' pp',max:40,description:'縣市內最大的單一候選人得票率絕對誤差。'},
+  historical_signed:{label:'實際最高得票者歷史偏差',unit:' pp',min:-40,max:40,description:'存檔得票率減實際得票率；負值為低估，正值為高估。'},
   turnout:{label:'實際投票率',unit:'%',max:100,description:'僅有獨立概況核對的縣市顯示投票率，其餘灰色，不作推算。'}
 });
 const exactInt=n=>Number.isSafeInteger(n)&&n>=0;

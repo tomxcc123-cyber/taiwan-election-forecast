@@ -5,6 +5,9 @@ on:
       - 'site/post-election-audit*'
       - 'site/post-election-map*'
       - 'tests/post-election-map.mjs'
+      - 'tests/historical-election-errors.mjs'
+      - 'scripts/historical-election-errors.mjs'
+      - 'data/cec-2026-historical-errors.json'
       - 'data/cec-2026-observed.json'
       - 'tests/post-election-audit.mjs'
       - 'scripts/build.py'
@@ -23,3 +26,4 @@ jobs:
       - run: python -m py_compile scripts/build.py
       - run: python scripts/audit_cec_2026_roster.py
       - run: node --check site/post-election-map.mjs && node tests/post-election-map.mjs
+      - run: node tests/historical-election-errors.mjs
