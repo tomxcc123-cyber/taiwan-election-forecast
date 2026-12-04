@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'site/post-election-audit*'
+      - 'site/post-election-map*'
+      - 'tests/post-election-map.mjs'
       - 'data/cec-2026-observed.json'
       - 'tests/post-election-audit.mjs'
       - 'scripts/build.py'
@@ -20,3 +22,4 @@ jobs:
       - run: node --check site/post-election-audit.mjs && node tests/post-election-audit.mjs
       - run: python -m py_compile scripts/build.py
       - run: python scripts/audit_cec_2026_roster.py
+      - run: node --check site/post-election-map.mjs && node tests/post-election-map.mjs

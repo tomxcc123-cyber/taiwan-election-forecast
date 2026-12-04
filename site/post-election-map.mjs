@@ -1,0 +1,60 @@
+import {observedGeography,LAYERS,formatValue,normalize} from './post-election-map-core.mjs';
+const $=id=>document.getElementById(id), d3=window.d3;
+const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+const read=async path=>{const r=await fetch(path);if(!r.ok)throw Error(path+' 載入失敗');return r.json()};
+const off=['澎湖縣','金門縣','連江縣'];
+let features=[],byName=new Map(),selected='',layer='result',paths,zoom,svg,zoomGroup;
+const value=f=>f.properties.result[layer];
+function draw(){
+  svg=d3.select('#map');svg.selectAll('*').remove();
+  const mainland=features.filter(f=>!off.includes(f.properties.name));
+  svg.append('defs').append('clipPath').attr('id','mainClip').append('rect').attr('x',8).attr('y',8).attr('width',465).attr('height',684);
+  const main=svg.append('g').attr('clip-path','url(#mainClip)');
+  zoomGroup=main.append('g');
+  const projection=d3.geoMercator().fitExtent([[22,18],[460,682]],{type:'FeatureCollection',features:mainland});
+  function drawPaths(g,fs,proj){
+    const p=g.selectAll('path.county').data(fs).join('path').attr('class','county').attr('d',d3.geoPath(proj)).attr('tabindex',0).attr('role','button').attr('aria-label',f=>f.properties.name);
+    p.on('click',(event,f)=>select(f.properties.name)).on('keydown',(event,f)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();select(f.properties.name)}});
+    p.append('title');return p;
+  }
+  drawPaths(zoomGroup,mainland,projection);
+  off.forEach((name,i)=>{
+    const f=byName.get(name),x=485,y=22+i*220,w=184,h=204;
+    svg.append('rect').attr('class','inset').attr('x',x).attr('y',y).attr('width',w).attr('height',h).attr('rx',8);
+    svg.append('text').attr('class','map-label').attr('x',x+12).attr('y',y+21).text(name+'（放大）');
+    const proj=d3.geoMercator().fitExtent([[x+12,y+30],[x+w-12,y+h-12]],f);
+    drawPaths(svg.append('g'),[f],proj);
+  });
+  zoom=d3.zoom().scaleExtent([1,5]).translateExtent([[8,8],[473,692]]).extent([[8,8],[473,692]]).filter(e=>!e.ctrlKey&&e.type!=='dblclick'&&(e.type==='wheel'||!e.button)).on('zoom',e=>zoomGroup.attr('transform',e.transform));
+  main.call(zoom);$('reset').addEventListener('click',()=>main.call(zoom.transform,d3.zoomIdentity));
+  paths=svg.selectAll('path.county');
+}
+function updateLayer(){
+  const l=LAYERS[layer],scale=d3.scaleLinear().domain([0,l.max]).range(['#e1eff2','#176d88']).clamp(true);
+  $('layerNote').textContent=l.description;$('range').textContent='0 — '+l.max+l.unit;
+  paths.attr('fill',f=>value(f)==null?'#d0d5da':scale(value(f))).attr('aria-label',f=>f.properties.name+' '+l.label+' '+formatValue(value(f),layer));
+  paths.select('title').text(f=>f.properties.name+' · '+f.properties.result.leaders.join('、')+' · '+l.label+' '+formatValue(value(f),layer));
+}
+function select(name){
+  const f=byName.get(name);if(!f)return;selected=name;$('county').value=name;
+  paths.classed('selected',f=>f.properties.name===name).attr('aria-pressed',f=>String(f.properties.name===name));
+  for(const row of $('mapRows').children)row.classList.toggle('selected',row.dataset.county===name);
+  const r=f.properties.result,detail=$('detail');detail.replaceChildren(node('h2',name),node('p',r.verification==='candidate_page_only'?'計票頁資料 · 概況待核':'官方概況已交叉核對','detail-meta'));
+  const stats=node('div',null,'detail-stats');
+  for(const [label,v] of [['候選人票數合計',r.validVotes.toLocaleString('zh-TW')],['前兩名差距',formatValue(r.margin,'margin')],['投票率',formatValue(r.turnout,'turnout')],['最高得票率',formatValue(r.result,'result')]]){const box=node('div');box.append(node('small',label),node('strong',v));stats.append(box)}
+  detail.append(stats,node('h3','候選人實際得票分布'));
+  for(const c of r.ranked){const row=node('div',null,'barrow'),label=node('div',null,'bartext'),track=node('div',null,'track'),bar=node('div',null,'bar');label.append(node('span',c.name),node('strong',c.share.toFixed(2)+'%'));bar.style.width=c.share+'%';track.append(bar);row.append(label,track,node('small',c.votes.toLocaleString('zh-TW')+' 票'));detail.append(row)}
+  const link=node('a','中選會計票頁 ↗');link.href=r.sourceUrl;link.target='_blank';link.rel='noopener';detail.append(link);
+}
+try{
+  if(!d3||!window.topojson)throw Error('GIS 函式庫不可用');
+  const [data,topology]=await Promise.all([read('cec-2026-observed.json'),read('vendor/counties.json')]);
+  features=observedGeography(data,window.topojson.feature(topology,topology.objects.map).features);byName=new Map(features.map(f=>[f.properties.name,f]));
+  $('coverage').textContent=features.length+'/22';$('candidateCount').textContent=String(features.reduce((n,f)=>n+f.properties.result.ranked.length,0));$('profileCount').textContent=features.filter(f=>f.properties.result.turnout!=null).length+'/22';
+  for(const c of data.counties){const name=normalize(c.name),r=byName.get(name).properties.result,option=node('option',name);option.value=name;$('county').append(option);const tr=node('tr');tr.dataset.county=name;const cell=node('td'),button=node('button',name);button.type='button';button.addEventListener('click',()=>select(name));cell.append(button);tr.append(cell);for(const v of [r.leaders.join('、'),formatValue(r.result,'result'),formatValue(r.margin,'margin'),formatValue(r.turnout,'turnout'),r.verification==='candidate_page_only'?'計票頁':'概況交叉核對'])tr.append(node('td',v));$('mapRows').append(tr)}
+  draw();updateLayer();select(normalize(data.counties[0].name));
+  $('layer').addEventListener('change',e=>{if(LAYERS[e.target.value]){layer=e.target.value;updateLayer()}});
+  $('county').addEventListener('change',e=>select(e.target.value));
+  $('mapStatus').textContent='22縣市資料與行政區邊界匹配完成。';
+  document.body.dataset.ready='true';
+}catch(e){$('mapStatus').textContent='地圖載入失敗：'+e.message;$('layer').disabled=true;$('county').disabled=true;$('reset').disabled=true}

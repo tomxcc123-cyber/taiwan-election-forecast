@@ -256,7 +256,7 @@ def build(now=None):
         shutil.copy2(ROOT / 'site' / name, dist / name)
     for name in ('cec-2026-observed.json', 'cec-2026-profile-template.csv', 'cec-2026-source-status.json', 'cec-2026-roster-audit.json'):
         shutil.copy2(ROOT / 'data' / name, dist / name)
-    for name in ('post-election-audit.html', 'post-election-audit.mjs', 'post-election-audit-core.mjs'):
+    for name in ('post-election-audit.html', 'post-election-audit.mjs', 'post-election-audit-core.mjs', 'post-election-map.html', 'post-election-map.css', 'post-election-map.mjs', 'post-election-map-core.mjs'):
         shutil.copy2(ROOT / 'site' / name, dist / name)
     shutil.copytree(ROOT / 'site/gis', dist / 'gis', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'site/vendor', dist / 'vendor', dirs_exist_ok=True)
