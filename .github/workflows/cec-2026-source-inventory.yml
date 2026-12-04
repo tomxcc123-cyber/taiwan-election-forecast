@@ -24,12 +24,21 @@ jobs:
       - name: Fetch original CEC archive
         run: |
           mkdir -p source-audit
-          curl --fail --location --proto '=https' --max-redirs 3 --max-time 360 --max-filesize 500000000 --retry 2 --output source-audit/cec-original.zip 'https://vote.cec.gov.tw/2026-local/assets/all.zip'
+          set +e
+          curl --fail --location --proto '=https' --max-redirs 3 --max-time 360 --max-filesize 500000000 --retry 2 --write-out '%{http_code}' --output source-audit/cec-original.zip 'https://vote.cec.gov.tw/2026-local/assets/all.zip' > source-audit/http-status.txt
+          result=$?
+          set -e
+          printf '%s\n' "$result" > source-audit/curl-exit.txt
+          test "$result" -eq 0
       - name: Inspect original archive without extracting
         run: python scripts/inspect_cec_2026_archive.py source-audit/cec-original.zip --output source-audit/inventory.json
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: cec-2026-source-inventory
-          path: source-audit/inventory.json
+          path: |
+            source-audit/inventory.json
+            source-audit/http-status.txt
+            source-audit/curl-exit.txt
           if-no-files-found: error
           retention-days: 14

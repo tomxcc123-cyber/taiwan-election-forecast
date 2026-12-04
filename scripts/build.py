@@ -254,7 +254,8 @@ def build(now=None):
     shutil.copy2(ROOT/'docs/MODEL_CARD_V4_1_PUBLIC_BETA.md', dist/'MODEL_CARD_V4_1_PUBLIC_BETA.md')
     for name in ('public-polls.js', 'public-polls.css'):
         shutil.copy2(ROOT / 'site' / name, dist / name)
-    shutil.copy2(ROOT / 'data/cec-2026-observed.json', dist / 'cec-2026-observed.json')
+    for name in ('cec-2026-observed.json', 'cec-2026-profile-template.csv', 'cec-2026-source-status.json'):
+        shutil.copy2(ROOT / 'data' / name, dist / name)
     for name in ('post-election-audit.html', 'post-election-audit.mjs', 'post-election-audit-core.mjs'):
         shutil.copy2(ROOT / 'site' / name, dist / name)
     shutil.copytree(ROOT / 'site/gis', dist / 'gis', dirs_exist_ok=True)
