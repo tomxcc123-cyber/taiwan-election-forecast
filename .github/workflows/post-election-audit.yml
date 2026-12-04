@@ -19,3 +19,4 @@ jobs:
           node-version: '22'
       - run: node --check site/post-election-audit.mjs && node tests/post-election-audit.mjs
       - run: python -m py_compile scripts/build.py
+      - run: python scripts/audit_cec_2026_roster.py
