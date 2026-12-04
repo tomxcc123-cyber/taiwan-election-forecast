@@ -20,3 +20,8 @@ const broken=structuredClone(observed);broken.counties.find(c=>c.verification===
 console.log('official-source reconciliation tests passed');
 
 const mismatch=structuredClone(observed);mismatch.counties[0].candidates[0].reported_pct+=1;assert.throws(()=>bindObserved(fixture,mismatch));
+
+assert.equal(observed.counties.reduce((n,c)=>n+c.electorate,0),19576028);
+assert.equal(observed.counties.filter(c=>c.verification!=='candidate_page_only').length,2);
+const badElectorate=structuredClone(observed);badElectorate.counties[0].electorate++;assert.throws(()=>bindObserved(fixture,badElectorate));
+const badTotal=structuredClone(observed);badTotal.aggregate_checks.municipalities.valid_votes++;assert.throws(()=>bindObserved(fixture,badTotal));

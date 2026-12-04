@@ -68,15 +68,20 @@ export function evaluate(snapshot,data) {
    const officialUrl = value => {const u=new URL(value);return u.protocol==='https:'&&(u.hostname==='cec.gov.tw'||u.hostname.endsWith('.cec.gov.tw'))};
    const counties=observed.counties.map(o=>{
      if(!officialUrl(o.source_url)) throw Error('官方來源網址錯誤');
-     if(!['two_table','candidate_page_only'].includes(o.verification)) throw Error('未知資料核驗層級');
+     if(!['two_table','candidate_page_and_profile','candidate_page_only'].includes(o.verification)) throw Error('未知資料核驗層級');
      if(!validInt(o.valid_votes)||o.valid_votes===0) throw Error('有效票數錯誤');
-     if(o.verification==='two_table') {
-       if(![o.candidate_source,o.profile_source].every(officialUrl)||![o.invalid_votes,o.ballots_cast,o.electorate].every(validInt)||o.valid_votes+o.invalid_votes!==o.ballots_cast||o.ballots_cast>o.electorate||o.electorate===0) throw Error('官方選舉概況票數不一致');
-     } else if(['invalid_votes','ballots_cast','electorate'].some(k=>o[k]!=null)) throw Error('單頁資料不可混入未核對概況');
+     if(!validInt(o.electorate)||o.electorate===0||!officialUrl(o.electorate_source)||o.valid_votes>o.electorate) throw Error('官方選舉人數不一致');
+     if(o.verification!=='candidate_page_only') {
+       if(!officialUrl(o.profile_source)||(o.verification==='two_table'&&!officialUrl(o.candidate_source))||![o.invalid_votes,o.ballots_cast,o.electorate].every(validInt)||o.valid_votes+o.invalid_votes!==o.ballots_cast||o.ballots_cast>o.electorate||o.electorate===0) throw Error('官方選舉概況票數不一致');
+     } else if(['invalid_votes','ballots_cast'].some(k=>o[k]!=null)) throw Error('單頁資料不可混入未核對概況');
      if(!Array.isArray(o.candidates)||new Set(o.candidates.map(c=>norm(c.name))).size!==o.candidates.length||o.candidates.some(c=>!validInt(c.votes))||o.candidates.reduce((a,c)=>a+c.votes,0)!==o.valid_votes) throw Error('官方候選人票數不一致');
      if(o.candidates.some(c=>!Number.isFinite(c.reported_pct)||Math.abs(c.votes/o.valid_votes*100-c.reported_pct)>.00501)) throw Error('官方得票率與票數不一致');
      const race=snapshot.counties.find(c=>norm(c.name)===norm(o.name));
      return {...o,race_id:race?.race_id??'unmatched:'+o.name,candidates:o.candidates.map(c=>({...c,candidate_id:race?.candidates.filter(x=>norm(x.name)===norm(c.name)).length===1?race.candidates.find(x=>norm(x.name)===norm(c.name)).candidate_id:'unmatched:'+c.name}))};
    });
+   const a=observed.aggregate_checks;
+   if(!a||!officialUrl(a.national_electorate.source_url)||!officialUrl(a.municipalities.source_url)||counties.length!==22||counties.reduce((s,c)=>s+c.electorate,0)!==a.national_electorate.value||a.national_electorate.value!==19576028) throw Error('全臺選舉人數加總不一致');
+   const m=a.municipalities;
+   if(m.counties.length!==6||new Set(m.counties).size!==6||counties.filter(c=>m.counties.includes(c.name)).reduce((s,c)=>s+c.valid_votes,0)!==m.valid_votes||m.valid_votes+m.invalid_votes!==m.ballots_cast) throw Error('六都官方有效票總數不一致');
    return {schema_version:1,election:'2026-local',source_date:observed.source_date,source_url:counties[0]?.source_url,counties};
  }
