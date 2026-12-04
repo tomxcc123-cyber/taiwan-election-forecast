@@ -59,3 +59,19 @@ export function evaluate(snapshot,data) {
     countyMacroMae:k?countyErrors.reduce((s,r)=>s+r,0)/k:null,
     complete:k===22 && excluded.length===0};
 }
+
+
+ // Match official names only inside their county, never fuzzy-match candidates.
+ export function bindObserved(snapshot, observed) {
+   if(observed.schema_version!==1 || observed.election!=='2026-local' || !Array.isArray(observed.counties)) throw Error('官方資料格式錯誤');
+   if(new Set(observed.counties.map(c=>norm(c.name))).size!==observed.counties.length) throw Error('官方縣市重複');
+   const officialUrl = value => {const u=new URL(value);return u.protocol==='https:'&&(u.hostname==='cec.gov.tw'||u.hostname.endsWith('.cec.gov.tw'))};
+   const counties=observed.counties.map(o=>{
+     if(![o.source_url,o.candidate_source,o.profile_source].every(officialUrl)) throw Error('官方來源網址錯誤');
+     if(![o.valid_votes,o.invalid_votes,o.ballots_cast,o.electorate].every(validInt)||o.valid_votes+o.invalid_votes!==o.ballots_cast||o.ballots_cast>o.electorate||o.electorate===0||o.valid_votes===0) throw Error('官方選舉概況票數不一致');
+     if(!Array.isArray(o.candidates)||new Set(o.candidates.map(c=>norm(c.name))).size!==o.candidates.length||o.candidates.some(c=>!validInt(c.votes))||o.candidates.reduce((a,c)=>a+c.votes,0)!==o.valid_votes) throw Error('官方候選人票數不一致');
+     const race=snapshot.counties.find(c=>norm(c.name)===norm(o.name));
+     return {...o,race_id:race?.race_id??'unmatched:'+o.name,candidates:o.candidates.map(c=>({...c,candidate_id:race?.candidates.filter(x=>norm(x.name)===norm(c.name)).length===1?race.candidates.find(x=>norm(x.name)===norm(c.name)).candidate_id:'unmatched:'+c.name}))};
+   });
+   return {schema_version:1,election:'2026-local',source_date:observed.source_date,source_url:counties[0]?.source_url,counties};
+ }

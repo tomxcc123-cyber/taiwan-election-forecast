@@ -1,0 +1,21 @@
+name: Post-election audit tests
+on:
+  pull_request:
+    paths:
+      - 'site/post-election-audit*'
+      - 'data/cec-2026-observed.json'
+      - 'tests/post-election-audit.mjs'
+      - 'scripts/build.py'
+      - '.github/workflows/post-election-audit.yml'
+  push:
+    branches: [main, v6-post-election-audit-20261204]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check site/post-election-audit.mjs && node tests/post-election-audit.mjs
+      - run: python -m py_compile scripts/build.py

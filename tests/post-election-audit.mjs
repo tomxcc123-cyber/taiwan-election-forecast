@@ -9,3 +9,11 @@ t.counties[0].candidates[0].votes=54;assert.equal(evaluate(s,t).matchedCount,21)
 t.counties[1].candidates[0].name='不符';assert.equal(evaluate(s,t).matchedCount,20);
 t.source_url='https://cec.gov.tw.example.org';assert.throws(()=>evaluate(s,t));
 console.log('post-election audit fixture tests passed');
+
+import {bindObserved} from '../site/post-election-audit-core.mjs';
+import {readFileSync} from 'node:fs';
+const observed=JSON.parse(readFileSync(new URL('../data/cec-2026-observed.json',import.meta.url),'utf8'));
+const county=observed.counties[0];const fixture={...s,counties:[{name:county.name,race_id:'official-example',candidates:county.candidates.map((c,i)=>({name:c.name,candidate_id:'id'+i,mean:100/county.candidates.length}))},...s.counties.slice(1)]};
+const bound=bindObserved(fixture,observed);assert.equal(evaluate(fixture,bound).matchedCount,1);assert.equal(evaluate(fixture,bound).complete,false);
+const broken=structuredClone(observed);broken.counties[0].ballots_cast++;assert.throws(()=>bindObserved(fixture,broken));
+console.log('official-source reconciliation tests passed');

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "election": "2026-local",
+  "source_date": "2026-11-28",
+  "coverage": "partial",
+  "counties": [
+    {
+      "name": "新北市",
+      "valid_votes": 2188018,
+      "invalid_votes": 20638,
+      "ballots_cast": 2208656,
+      "electorate": 3434625,
+      "source_url": "https://web.cec.gov.tw/tpcec/article/66416",
+      "candidate_source": "https://web.cec.gov.tw/api/file/37ded9ac-53a4-4f7d-8ccb-15dd2bd51d0e.pdf",
+      "profile_source": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "李四川",
+          "votes": 1120555
+        },
+        {
+          "name": "蘇巧慧",
+          "votes": 1055630
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 11833
+        }
+      ]
+    }
+  ]
+}
