@@ -1,31 +1,721 @@
 {
   "schema_version": 1,
   "election": "2026-local",
-  "source_date": "2026-11-28",
-  "coverage": "partial",
+  "source_date": "2026-12-03",
+  "retrieved_date": "2026-12-04",
+  "source_time": "2026-12-03T16:54:00+08:00",
+  "coverage": "all_candidate_pages_partial_profile",
+  "caveat": "計票頁送達投票所欄顯示0，不視為完整開票驗證；候選人加總及得票率可核對，概況另待官方原表。",
   "counties": [
+    {
+      "name": "臺北市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 1454408,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "郭璽",
+          "votes": 2547,
+          "reported_pct": 0.18,
+          "ballot_number": 1
+        },
+        {
+          "name": "林志成",
+          "votes": 1035,
+          "reported_pct": 0.07,
+          "ballot_number": 2
+        },
+        {
+          "name": "沈伯洋",
+          "votes": 664586,
+          "reported_pct": 45.69,
+          "ballot_number": 3
+        },
+        {
+          "name": "蕭文乾",
+          "votes": 1664,
+          "reported_pct": 0.11,
+          "ballot_number": 4
+        },
+        {
+          "name": "蔣萬安",
+          "votes": 781665,
+          "reported_pct": 53.74,
+          "ballot_number": 5
+        },
+        {
+          "name": "唐新民",
+          "votes": 2911,
+          "reported_pct": 0.2,
+          "ballot_number": 6
+        }
+      ]
+    },
     {
       "name": "新北市",
       "valid_votes": 2188018,
       "invalid_votes": 20638,
       "ballots_cast": 2208656,
       "electorate": 3434625,
-      "source_url": "https://web.cec.gov.tw/tpcec/article/66416",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
       "candidate_source": "https://web.cec.gov.tw/api/file/37ded9ac-53a4-4f7d-8ccb-15dd2bd51d0e.pdf",
       "profile_source": "https://web.cec.gov.tw/api/file/3d95a462-c28e-483f-ae7e-789efee0e9d9.pdf",
       "source_page": 1,
       "candidates": [
         {
-          "name": "李四川",
-          "votes": 1120555
-        },
-        {
           "name": "蘇巧慧",
-          "votes": 1055630
+          "votes": 1055630,
+          "reported_pct": 48.25,
+          "ballot_number": 1
         },
         {
           "name": "蘇輝湟",
-          "votes": 11833
+          "votes": 11833,
+          "reported_pct": 0.54,
+          "ballot_number": 2
+        },
+        {
+          "name": "李四川",
+          "votes": 1120555,
+          "reported_pct": 51.21,
+          "ballot_number": 3
+        }
+      ],
+      "verification": "two_table",
+      "valid_votes_basis": "official_profile_and_candidate_sum",
+      "reported_booths_received": 0
+    },
+    {
+      "name": "桃園市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 1162951,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "黃世杰",
+          "votes": 515453,
+          "reported_pct": 44.32,
+          "ballot_number": 1
+        },
+        {
+          "name": "張善政",
+          "votes": 647498,
+          "reported_pct": 55.68,
+          "ballot_number": 2
+        }
+      ]
+    },
+    {
+      "name": "臺中市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 1531654,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "何欣純",
+          "votes": 776310,
+          "reported_pct": 50.68,
+          "ballot_number": 1
+        },
+        {
+          "name": "洪麗華",
+          "votes": 14113,
+          "reported_pct": 0.92,
+          "ballot_number": 2
+        },
+        {
+          "name": "江啟臣",
+          "votes": 741231,
+          "reported_pct": 48.39,
+          "ballot_number": 3
+        }
+      ]
+    },
+    {
+      "name": "臺南市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/67000000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 993441,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "蕭燐洪",
+          "votes": 5260,
+          "reported_pct": 0.53,
+          "ballot_number": 1
+        },
+        {
+          "name": "謝龍介",
+          "votes": 444098,
+          "reported_pct": 44.7,
+          "ballot_number": 2
+        },
+        {
+          "name": "陳亭妃",
+          "votes": 521419,
+          "reported_pct": 52.49,
+          "ballot_number": 3
+        },
+        {
+          "name": "葉人文",
+          "votes": 22664,
+          "reported_pct": 2.28,
+          "ballot_number": 4
+        }
+      ]
+    },
+    {
+      "name": "高雄市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/64000000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 1464871,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "張靜",
+          "votes": 7245,
+          "reported_pct": 0.49,
+          "ballot_number": 1
+        },
+        {
+          "name": "王肇民",
+          "votes": 5564,
+          "reported_pct": 0.38,
+          "ballot_number": 2
+        },
+        {
+          "name": "柯志恩",
+          "votes": 670728,
+          "reported_pct": 45.79,
+          "ballot_number": 3
+        },
+        {
+          "name": "洪方隆",
+          "votes": 6452,
+          "reported_pct": 0.44,
+          "ballot_number": 4
+        },
+        {
+          "name": "賴瑞隆",
+          "votes": 774882,
+          "reported_pct": 52.9,
+          "ballot_number": 5
+        }
+      ]
+    },
+    {
+      "name": "宜蘭縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10002000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 245288,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "林國漳",
+          "votes": 131828,
+          "reported_pct": 53.74,
+          "ballot_number": 1
+        },
+        {
+          "name": "陳宏毅",
+          "votes": 1570,
+          "reported_pct": 0.64,
+          "ballot_number": 2
+        },
+        {
+          "name": "吳宗憲",
+          "votes": 108735,
+          "reported_pct": 44.33,
+          "ballot_number": 3
+        },
+        {
+          "name": "劉燦輝",
+          "votes": 877,
+          "reported_pct": 0.36,
+          "ballot_number": 4
+        },
+        {
+          "name": "楊鉯婷",
+          "votes": 2278,
+          "reported_pct": 0.93,
+          "ballot_number": 5
+        }
+      ]
+    },
+    {
+      "name": "新竹縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10004000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 304057,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "鄭朝方",
+          "votes": 174384,
+          "reported_pct": 57.35,
+          "ballot_number": 1
+        },
+        {
+          "name": "徐欣瑩",
+          "votes": 122785,
+          "reported_pct": 40.38,
+          "ballot_number": 2
+        },
+        {
+          "name": "朱定瑀",
+          "votes": 6888,
+          "reported_pct": 2.27,
+          "ballot_number": 3
+        }
+      ]
+    },
+    {
+      "name": "苗栗縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 284378,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "陳品安",
+          "votes": 107461,
+          "reported_pct": 37.79,
+          "ballot_number": 1
+        },
+        {
+          "name": "鍾東錦",
+          "votes": 176917,
+          "reported_pct": 62.21,
+          "ballot_number": 2
+        }
+      ]
+    },
+    {
+      "name": "彰化縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10007000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 650833,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "陳素月",
+          "votes": 300929,
+          "reported_pct": 46.24,
+          "ballot_number": 1
+        },
+        {
+          "name": "魏平政",
+          "votes": 265486,
+          "reported_pct": 40.79,
+          "ballot_number": 2
+        },
+        {
+          "name": "邱建富",
+          "votes": 75633,
+          "reported_pct": 11.62,
+          "ballot_number": 3
+        },
+        {
+          "name": "陳重嘉",
+          "votes": 8785,
+          "reported_pct": 1.35,
+          "ballot_number": 4
+        }
+      ]
+    },
+    {
+      "name": "南投縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10008000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 271863,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "許淑華",
+          "votes": 169905,
+          "reported_pct": 62.5,
+          "ballot_number": 1
+        },
+        {
+          "name": "温世政",
+          "votes": 101958,
+          "reported_pct": 37.5,
+          "ballot_number": 2
+        }
+      ]
+    },
+    {
+      "name": "雲林縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10009000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 362473,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "吳炳輝",
+          "votes": 3103,
+          "reported_pct": 0.86,
+          "ballot_number": 1
+        },
+        {
+          "name": "張嘉郡",
+          "votes": 178184,
+          "reported_pct": 49.16,
+          "ballot_number": 2
+        },
+        {
+          "name": "劉建國",
+          "votes": 178357,
+          "reported_pct": 49.21,
+          "ballot_number": 3
+        },
+        {
+          "name": "林佳瑜",
+          "votes": 2829,
+          "reported_pct": 0.78,
+          "ballot_number": 4
+        }
+      ]
+    },
+    {
+      "name": "嘉義縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10010000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 266783,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "吳品叡",
+          "votes": 117743,
+          "reported_pct": 44.13,
+          "ballot_number": 1
+        },
+        {
+          "name": "蔡易餘",
+          "votes": 149040,
+          "reported_pct": 55.87,
+          "ballot_number": 2
+        }
+      ]
+    },
+    {
+      "name": "屏東縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10013000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 440972,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "蘇清泉",
+          "votes": 169953,
+          "reported_pct": 38.54,
+          "ballot_number": 1
+        },
+        {
+          "name": "周春米",
+          "votes": 271019,
+          "reported_pct": 61.46,
+          "ballot_number": 2
+        }
+      ]
+    },
+    {
+      "name": "臺東縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10014000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 112213,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "李吳穎智",
+          "votes": 1374,
+          "reported_pct": 1.22,
+          "ballot_number": 1
+        },
+        {
+          "name": "陳瑩",
+          "votes": 40832,
+          "reported_pct": 36.39,
+          "ballot_number": 2
+        },
+        {
+          "name": "王志偉",
+          "votes": 1162,
+          "reported_pct": 1.04,
+          "ballot_number": 3
+        },
+        {
+          "name": "吳秀華",
+          "votes": 68845,
+          "reported_pct": 61.35,
+          "ballot_number": 4
+        }
+      ]
+    },
+    {
+      "name": "花蓮縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10015000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 167302,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "魏嘉賢",
+          "votes": 41013,
+          "reported_pct": 24.51,
+          "ballot_number": 1
+        },
+        {
+          "name": "張峻",
+          "votes": 62656,
+          "reported_pct": 37.45,
+          "ballot_number": 2
+        },
+        {
+          "name": "游淑貞",
+          "votes": 63013,
+          "reported_pct": 37.66,
+          "ballot_number": 3
+        },
+        {
+          "name": "羅佩秦",
+          "votes": 620,
+          "reported_pct": 0.37,
+          "ballot_number": 4
+        }
+      ]
+    },
+    {
+      "name": "澎湖縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 51688,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "許智富",
+          "votes": 2106,
+          "reported_pct": 4.07,
+          "ballot_number": 1
+        },
+        {
+          "name": "周倪安",
+          "votes": 790,
+          "reported_pct": 1.53,
+          "ballot_number": 2
+        },
+        {
+          "name": "葉竹林",
+          "votes": 10313,
+          "reported_pct": 19.95,
+          "ballot_number": 3
+        },
+        {
+          "name": "吳淑瑾",
+          "votes": 16198,
+          "reported_pct": 31.34,
+          "ballot_number": 4
+        },
+        {
+          "name": "陳振中",
+          "votes": 21832,
+          "reported_pct": 42.24,
+          "ballot_number": 5
+        },
+        {
+          "name": "陳盡川",
+          "votes": 449,
+          "reported_pct": 0.87,
+          "ballot_number": 6
+        }
+      ]
+    },
+    {
+      "name": "基隆市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 194905,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "童子瑋",
+          "votes": 92790,
+          "reported_pct": 47.61,
+          "ballot_number": 1
+        },
+        {
+          "name": "魏造文",
+          "votes": 2200,
+          "reported_pct": 1.13,
+          "ballot_number": 2
+        },
+        {
+          "name": "謝國樑",
+          "votes": 99915,
+          "reported_pct": 51.26,
+          "ballot_number": 3
+        }
+      ]
+    },
+    {
+      "name": "新竹市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10018000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 224842,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "高虹安",
+          "votes": 129159,
+          "reported_pct": 57.44,
+          "ballot_number": 1
+        },
+        {
+          "name": "何志勇",
+          "votes": 6422,
+          "reported_pct": 2.86,
+          "ballot_number": 2
+        },
+        {
+          "name": "莊競程",
+          "votes": 89261,
+          "reported_pct": 39.7,
+          "ballot_number": 3
+        }
+      ]
+    },
+    {
+      "name": "嘉義市",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10020000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 131034,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "王義成",
+          "votes": 440,
+          "reported_pct": 0.34,
+          "ballot_number": 1
+        },
+        {
+          "name": "陳愷璜",
+          "votes": 2240,
+          "reported_pct": 1.71,
+          "ballot_number": 2
+        },
+        {
+          "name": "張啓楷",
+          "votes": 55364,
+          "reported_pct": 42.25,
+          "ballot_number": 3
+        },
+        {
+          "name": "王美惠",
+          "votes": 69815,
+          "reported_pct": 53.28,
+          "ballot_number": 4
+        },
+        {
+          "name": "黃宏成台灣阿成世界偉人財神總統",
+          "votes": 3175,
+          "reported_pct": 2.42,
+          "ballot_number": 5
+        }
+      ]
+    },
+    {
+      "name": "連江縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/09007000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 7705,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "王忠銘",
+          "votes": 4494,
+          "reported_pct": 58.33,
+          "ballot_number": 1
+        },
+        {
+          "name": "曹爾元",
+          "votes": 3211,
+          "reported_pct": 41.67,
+          "ballot_number": 2
+        }
+      ]
+    },
+    {
+      "name": "金門縣",
+      "source_url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/09020000000000000.html",
+      "verification": "candidate_page_only",
+      "valid_votes": 45277,
+      "valid_votes_basis": "candidate_sum_not_independent",
+      "reported_booths_received": 0,
+      "candidates": [
+        {
+          "name": "張國威",
+          "votes": 1040,
+          "reported_pct": 2.3,
+          "ballot_number": 1
+        },
+        {
+          "name": "李文良",
+          "votes": 13253,
+          "reported_pct": 29.27,
+          "ballot_number": 2
+        },
+        {
+          "name": "洪和成",
+          "votes": 606,
+          "reported_pct": 1.34,
+          "ballot_number": 3
+        },
+        {
+          "name": "張火木",
+          "votes": 145,
+          "reported_pct": 0.32,
+          "ballot_number": 4
+        },
+        {
+          "name": "陳玉珍",
+          "votes": 28750,
+          "reported_pct": 63.5,
+          "ballot_number": 5
+        },
+        {
+          "name": "梁文韜",
+          "votes": 763,
+          "reported_pct": 1.69,
+          "ballot_number": 6
+        },
+        {
+          "name": "黃世團",
+          "votes": 720,
+          "reported_pct": 1.59,
+          "ballot_number": 7
         }
       ]
     }

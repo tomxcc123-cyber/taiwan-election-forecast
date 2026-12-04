@@ -13,7 +13,10 @@ console.log('post-election audit fixture tests passed');
 import {bindObserved} from '../site/post-election-audit-core.mjs';
 import {readFileSync} from 'node:fs';
 const observed=JSON.parse(readFileSync(new URL('../data/cec-2026-observed.json',import.meta.url),'utf8'));
-const county=observed.counties[0];const fixture={...s,counties:[{name:county.name,race_id:'official-example',candidates:county.candidates.map((c,i)=>({name:c.name,candidate_id:'id'+i,mean:100/county.candidates.length}))},...s.counties.slice(1)]};
+assert.equal(observed.counties.length,22);assert.equal(observed.counties.filter(c=>c.verification==='two_table').length,1);
+const county=observed.counties.find(c=>c.verification==='two_table');const fixture={...s,counties:[{name:county.name,race_id:'official-example',candidates:county.candidates.map((c,i)=>({name:c.name,candidate_id:'id'+i,mean:100/county.candidates.length}))},...s.counties.slice(1)]};
 const bound=bindObserved(fixture,observed);assert.equal(evaluate(fixture,bound).matchedCount,1);assert.equal(evaluate(fixture,bound).complete,false);
-const broken=structuredClone(observed);broken.counties[0].ballots_cast++;assert.throws(()=>bindObserved(fixture,broken));
+const broken=structuredClone(observed);broken.counties.find(c=>c.verification==='two_table').ballots_cast++;assert.throws(()=>bindObserved(fixture,broken));
 console.log('official-source reconciliation tests passed');
+
+const mismatch=structuredClone(observed);mismatch.counties[0].candidates[0].reported_pct+=1;assert.throws(()=>bindObserved(fixture,mismatch));
