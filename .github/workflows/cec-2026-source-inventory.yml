@@ -1,0 +1,44 @@
+name: CEC 2026 source inventory
+on:
+  workflow_dispatch:
+  push:
+    branches: [v6-post-election-audit-20261204]
+    paths:
+      - '.github/workflows/cec-2026-source-inventory.yml'
+      - 'scripts/inspect_cec_2026_archive.py'
+      - 'scripts/reconcile_cec_2026_profiles.py'
+      - 'tests/test_cec_2026_source.py'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify staging tools
+        run: python -m unittest discover -s tests -p 'test_cec_2026_source.py'
+      - name: Fetch original CEC archive
+        run: |
+          mkdir -p source-audit
+          set +e
+          curl --fail --location --proto '=https' --max-redirs 3 --max-time 360 --max-filesize 500000000 --retry 2 --write-out '%{http_code}' --output source-audit/cec-original.zip 'https://vote.cec.gov.tw/2026-local/assets/all.zip' > source-audit/http-status.txt
+          result=$?
+          set -e
+          printf '%s\n' "$result" > source-audit/curl-exit.txt
+          test "$result" -eq 0
+      - name: Inspect original archive without extracting
+        run: python scripts/inspect_cec_2026_archive.py source-audit/cec-original.zip --output source-audit/inventory.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cec-2026-source-inventory
+          path: |
+            source-audit/inventory.json
+            source-audit/http-status.txt
+            source-audit/curl-exit.txt
+          if-no-files-found: error
+          retention-days: 14
