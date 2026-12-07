@@ -68887,16 +68887,16 @@
     {
       "schema_version": 1,
       "taipei_day": "2026-12-07",
-      "as_of": "2026-12-06T20:30:10.426574+00:00",
+      "as_of": "2026-12-07T08:04:36.199833+00:00",
       "provenance": {
-        "model_fingerprint": "9a7058b3b0eb4d24b3e97ad419c3e528ecdae7a0334c493cff7484f760379f0e",
+        "model_fingerprint": "69d6e0b29784c8a5e17caac8d18ba030fbb429490aa9858c2fcb5e6363adf852",
         "model_version": "2026.09-HB-TLEF-v5.0-public-beta.1",
-        "model_as_of": "2026-12-06T20:30:10.426574+00:00",
-        "market_checked_at": "2026-12-06T20:30:01+00:00",
+        "model_as_of": "2026-12-07T08:04:36.199833+00:00",
+        "market_checked_at": "2026-12-07T08:04:26+00:00",
         "market_registry_count": 19,
         "market_status": "degraded"
       },
-      "source_digest": "45e0856f8ce9b6c06ff916cea85ff5acaac13fc8ff5c51d405ac3156c1b045dc",
+      "source_digest": "714ed86f56fe9a04291691c5844c8d52cb67aa2fbfbb106c69efaf2c3276a021",
       "weights": [
         0,
         0.05,
@@ -68919,29 +68919,29 @@
             "effective_sample_fraction": 0.9993,
             "max_path_weight": 0.00052,
             "joint_gate_passed": true,
-            "market_checked_at": "2026-12-06T20:30:01+00:00",
-            "model_as_of": "2026-12-06T20:30:10.426574+00:00",
+            "market_checked_at": "2026-12-07T08:04:26+00:00",
+            "model_as_of": "2026-12-07T08:04:36.199833+00:00",
             "experiment_weight": 0.05,
             "no_independent_signal_assumption": true
           },
           "national": [
             {
               "party": "KMT",
-              "mean": 10.7454,
-              "baseline_mean": 10.7425,
-              "delta_mean": 0.0029,
+              "mean": 10.7446,
+              "baseline_mean": 10.7435,
+              "delta_mean": 0.0011,
               "p05": 7,
               "p95": 14,
-              "majority_probability": 0.3651
+              "majority_probability": 0.36532
             },
             {
               "party": "DPP",
-              "mean": 9.1229,
-              "baseline_mean": 9.122,
-              "delta_mean": 0.0009,
+              "mean": 9.1225,
+              "baseline_mean": 9.121,
+              "delta_mean": 0.0015,
               "p05": 5,
               "p95": 13,
-              "majority_probability": 0.15414
+              "majority_probability": 0.15472
             },
             {
               "party": "TPP",
@@ -68954,9 +68954,9 @@
             },
             {
               "party": "IND",
-              "mean": 1.4346,
+              "mean": 1.4358,
               "baseline_mean": 1.435,
-              "delta_mean": -0.0004,
+              "delta_mean": 0.0008,
               "p05": 0,
               "p95": 3,
               "majority_probability": 0
@@ -68984,17 +68984,17 @@
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1175fce2e312-47a11665179b",
-                  "probability": 0.44184,
+                  "probability": 0.441948,
                   "baseline_probability": 0.442
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1175fce2e312-72a9b68eef22",
-                  "probability": 0.556239,
+                  "probability": 0.556133,
                   "baseline_probability": 0.556
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1175fce2e312-efb616afc0d6",
-                  "probability": 0.001921,
+                  "probability": 0.001919,
                   "baseline_probability": 0.002
                 }
               ]
@@ -69006,32 +69006,32 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-56ab43cc01f5",
-                  "probability": 0.078182,
+                  "probability": 0.078159,
                   "baseline_probability": 0.0785
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-83305dbf1f1b",
-                  "probability": 0.060383,
+                  "probability": 0.060348,
                   "baseline_probability": 0.0605
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-8cd11bd148a4",
-                  "probability": 0.049648,
+                  "probability": 0.049588,
                   "baseline_probability": 0.0495
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-9e833bd007ab",
-                  "probability": 0.426362,
+                  "probability": 0.426418,
                   "baseline_probability": 0.4265
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-a4d8b291921c",
-                  "probability": 0.038044,
+                  "probability": 0.037996,
                   "baseline_probability": 0.038
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-f0d9ec59c4a9",
-                  "probability": 0.347382,
+                  "probability": 0.347492,
                   "baseline_probability": 0.347
                 }
               ]
@@ -69043,23 +69043,23 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-1286e52d3321",
-                  "probability": 0.002028,
+                  "probability": 0.002025,
                   "baseline_probability": 0.002
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-163dd006b2cc",
-                  "probability": 0.192563,
-                  "baseline_probability": 0.1925
+                  "probability": 0.193023,
+                  "baseline_probability": 0.193
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-2ba20da8f45a",
-                  "probability": 0.002509,
+                  "probability": 0.002506,
                   "baseline_probability": 0.0025
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-30a29a04ffa2",
-                  "probability": 0.8029,
-                  "baseline_probability": 0.803
+                  "probability": 0.802447,
+                  "baseline_probability": 0.8025
                 }
               ]
             },
@@ -69070,12 +69070,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2a330ebd3aa7-8baaaaf44f6c",
-                  "probability": 0.021616,
+                  "probability": 0.02159,
                   "baseline_probability": 0.0215
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2a330ebd3aa7-ba1dbc86840d",
-                  "probability": 0.978384,
+                  "probability": 0.97841,
                   "baseline_probability": 0.9785
                 }
               ]
@@ -69087,22 +69087,22 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-022779e0be44",
-                  "probability": 0.001003,
+                  "probability": 0.001002,
                   "baseline_probability": 0.001
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-42991359b007",
-                  "probability": 0.000502,
+                  "probability": 0.000501,
                   "baseline_probability": 0.0005
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-7e3623349d97",
-                  "probability": 0.611982,
+                  "probability": 0.611807,
                   "baseline_probability": 0.612
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-891718390bff",
-                  "probability": 0.386513,
+                  "probability": 0.38669,
                   "baseline_probability": 0.3865
                 }
               ]
@@ -69114,27 +69114,27 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-1ff92d0a72c3",
-                  "probability": 0.480481,
+                  "probability": 0.480352,
                   "baseline_probability": 0.48
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-23c0abd4f62f",
-                  "probability": 0.004404,
+                  "probability": 0.004437,
                   "baseline_probability": 0.0045
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-266e2ed43df2",
-                  "probability": 0.006973,
+                  "probability": 0.007041,
                   "baseline_probability": 0.007
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-43a8b54a44a8",
-                  "probability": 0.501203,
+                  "probability": 0.50124,
                   "baseline_probability": 0.5015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-a90bb51c9d4f",
-                  "probability": 0.006939,
+                  "probability": 0.00693,
                   "baseline_probability": 0.007
                 }
               ]
@@ -69146,22 +69146,22 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-80e022db8994",
-                  "probability": 0.443009,
+                  "probability": 0.44308,
                   "baseline_probability": 0.4435
                 },
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-b0eff00fe1ce",
-                  "probability": 0.005017,
+                  "probability": 0.005011,
                   "baseline_probability": 0.005
                 },
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-b7b92d7ed7e6",
-                  "probability": 0.002423,
+                  "probability": 0.00242,
                   "baseline_probability": 0.0025
                 },
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-bc433f857a19",
-                  "probability": 0.549551,
+                  "probability": 0.549488,
                   "baseline_probability": 0.549
                 }
               ]
@@ -69173,12 +69173,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-364b2e14f33d-78474da6567a",
-                  "probability": 0.529626,
+                  "probability": 0.529478,
                   "baseline_probability": 0.53
                 },
                 {
                   "candidate_id": "local-executive-2026-county-364b2e14f33d-845cc0568433",
-                  "probability": 0.470374,
+                  "probability": 0.470522,
                   "baseline_probability": 0.47
                 }
               ]
@@ -69190,12 +69190,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-39a14e2e8228-02a166b318bf",
-                  "probability": 0.528775,
+                  "probability": 0.528895,
                   "baseline_probability": 0.5285
                 },
                 {
                   "candidate_id": "local-executive-2026-county-39a14e2e8228-3b97875b6e91",
-                  "probability": 0.471225,
+                  "probability": 0.471105,
                   "baseline_probability": 0.4715
                 },
                 {
@@ -69212,17 +69212,17 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-3bbf653c4d64-7c24e9a21682",
-                  "probability": 0.550047,
+                  "probability": 0.55002,
                   "baseline_probability": 0.5505
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3bbf653c4d64-d433115ad2ef",
-                  "probability": 0.00591,
+                  "probability": 0.00594,
                   "baseline_probability": 0.006
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3bbf653c4d64-e8b9ec93af1d",
-                  "probability": 0.444044,
+                  "probability": 0.44404,
                   "baseline_probability": 0.4435
                 }
               ]
@@ -69234,17 +69234,17 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-3db00425a6dd-59629a87b724",
-                  "probability": 0.608875,
+                  "probability": 0.609084,
                   "baseline_probability": 0.6085
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3db00425a6dd-af0e2074c510",
-                  "probability": 0.389619,
+                  "probability": 0.389412,
                   "baseline_probability": 0.39
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3db00425a6dd-f2450d9e759e",
-                  "probability": 0.001505,
+                  "probability": 0.001503,
                   "baseline_probability": 0.0015
                 }
               ]
@@ -69256,37 +69256,37 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-26f942154c74",
-                  "probability": 0.009031,
+                  "probability": 0.009021,
                   "baseline_probability": 0.009
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-2e82b67d55e1",
-                  "probability": 0.02151,
+                  "probability": 0.021483,
                   "baseline_probability": 0.0215
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-67e374cd75a9",
-                  "probability": 0.027482,
+                  "probability": 0.027485,
                   "baseline_probability": 0.0275
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-779476ab4faf",
-                  "probability": 0.88359,
+                  "probability": 0.883583,
                   "baseline_probability": 0.8835
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-96b5c4de5cb1",
-                  "probability": 0.020566,
+                  "probability": 0.020579,
                   "baseline_probability": 0.0205
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-c593b95319ff",
-                  "probability": 0.018996,
+                  "probability": 0.01901,
                   "baseline_probability": 0.019
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-e9f0a3debc75",
-                  "probability": 0.018825,
+                  "probability": 0.018839,
                   "baseline_probability": 0.019
                 }
               ]
@@ -69298,13 +69298,13 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-780b480cd047-bb05d969b43a",
-                  "probability": 0.530779,
-                  "baseline_probability": 0.531
+                  "probability": 0.531468,
+                  "baseline_probability": 0.5315
                 },
                 {
                   "candidate_id": "local-executive-2026-county-780b480cd047-d1510250d9e2",
-                  "probability": 0.469221,
-                  "baseline_probability": 0.469
+                  "probability": 0.468532,
+                  "baseline_probability": 0.4685
                 }
               ]
             },
@@ -69315,27 +69315,27 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-1884678de531",
-                  "probability": 0.607186,
-                  "baseline_probability": 0.607
+                  "probability": 0.606317,
+                  "baseline_probability": 0.606
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-2fa3845a4348",
-                  "probability": 0.001505,
+                  "probability": 0.001503,
                   "baseline_probability": 0.0015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-aa5e68a3f8b2",
-                  "probability": 0.001003,
+                  "probability": 0.001002,
                   "baseline_probability": 0.001
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-c4e92f0c5443",
-                  "probability": 0.388886,
-                  "baseline_probability": 0.389
+                  "probability": 0.38976,
+                  "baseline_probability": 0.39
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-d513b132c083",
-                  "probability": 0.00142,
+                  "probability": 0.001418,
                   "baseline_probability": 0.0015
                 }
               ]
@@ -69347,22 +69347,22 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-54479edf99c3",
-                  "probability": 0.940738,
+                  "probability": 0.939637,
                   "baseline_probability": 0.9375
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-689b349dd52b",
-                  "probability": 0.015236,
+                  "probability": 0.016434,
                   "baseline_probability": 0.016
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-816878d1e7af",
-                  "probability": 0.026133,
+                  "probability": 0.02607,
                   "baseline_probability": 0.025
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-f4c9cb165326",
-                  "probability": 0.017893,
+                  "probability": 0.017859,
                   "baseline_probability": 0.0215
                 }
               ]
@@ -69374,13 +69374,13 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-a46602cecd9b-20752e861ed1",
-                  "probability": 0.483575,
-                  "baseline_probability": 0.4835
+                  "probability": 0.483246,
+                  "baseline_probability": 0.483
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a46602cecd9b-67b53281668a",
-                  "probability": 0.516425,
-                  "baseline_probability": 0.5165
+                  "probability": 0.516754,
+                  "baseline_probability": 0.517
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a46602cecd9b-e2d59a338d7d",
@@ -69396,17 +69396,17 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-b1067dd41531-337153b61229",
-                  "probability": 0.430176,
+                  "probability": 0.43007,
                   "baseline_probability": 0.4305
                 },
                 {
                   "candidate_id": "local-executive-2026-county-b1067dd41531-687221ab6c9c",
-                  "probability": 0.564284,
+                  "probability": 0.564398,
                   "baseline_probability": 0.564
                 },
                 {
                   "candidate_id": "local-executive-2026-county-b1067dd41531-fdaf50e19722",
-                  "probability": 0.00554,
+                  "probability": 0.005533,
                   "baseline_probability": 0.0055
                 }
               ]
@@ -69418,27 +69418,27 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-32042ff4f4e1",
-                  "probability": 0.00508,
+                  "probability": 0.005072,
                   "baseline_probability": 0.005
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-382e00f15b4c",
-                  "probability": 0.412786,
+                  "probability": 0.412744,
                   "baseline_probability": 0.413
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-73d9b7899108",
-                  "probability": 0.002007,
+                  "probability": 0.002005,
                   "baseline_probability": 0.002
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-79865f83daa2",
-                  "probability": 0.003843,
+                  "probability": 0.003837,
                   "baseline_probability": 0.004
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-ebd3696c0cee",
-                  "probability": 0.576285,
+                  "probability": 0.576342,
                   "baseline_probability": 0.576
                 }
               ]
@@ -69450,12 +69450,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-cff72749bf92-7e0fa8e5447e",
-                  "probability": 0.454395,
+                  "probability": 0.45449,
                   "baseline_probability": 0.454
                 },
                 {
                   "candidate_id": "local-executive-2026-county-cff72749bf92-c1d69c92176d",
-                  "probability": 0.545605,
+                  "probability": 0.54551,
                   "baseline_probability": 0.546
                 }
               ]
@@ -69467,32 +69467,32 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-0d7a13741c17",
-                  "probability": 0.015068,
+                  "probability": 0.015087,
                   "baseline_probability": 0.015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-18b5923f8040",
-                  "probability": 0.581939,
-                  "baseline_probability": 0.582
+                  "probability": 0.581147,
+                  "baseline_probability": 0.5815
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-2bfabd935a32",
-                  "probability": 0.011389,
+                  "probability": 0.011375,
                   "baseline_probability": 0.0115
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-337abd76cb4e",
-                  "probability": 0.368224,
-                  "baseline_probability": 0.368
+                  "probability": 0.368964,
+                  "baseline_probability": 0.3685
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-46ecad4d43bc",
-                  "probability": 0.014962,
+                  "probability": 0.014981,
                   "baseline_probability": 0.015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-683bd7785f85",
-                  "probability": 0.008418,
+                  "probability": 0.008446,
                   "baseline_probability": 0.0085
                 }
               ]
@@ -69504,12 +69504,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-eed891611f5f-cc4deca536ba",
-                  "probability": 0.48119,
+                  "probability": 0.481137,
                   "baseline_probability": 0.4815
                 },
                 {
                   "candidate_id": "local-executive-2026-county-eed891611f5f-fc2def8006c2",
-                  "probability": 0.51881,
+                  "probability": 0.518863,
                   "baseline_probability": 0.5185
                 }
               ]
@@ -69521,12 +69521,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-f86a4b628d2b-7520ac07da8a",
-                  "probability": 0.453893,
+                  "probability": 0.453873,
                   "baseline_probability": 0.454
                 },
                 {
                   "candidate_id": "local-executive-2026-county-f86a4b628d2b-bd7a0fc8fb4b",
-                  "probability": 0.546107,
+                  "probability": 0.546127,
                   "baseline_probability": 0.546
                 }
               ]
@@ -69540,48 +69540,48 @@
             "simulations": 2000,
             "eligible_count": 1,
             "excluded_count": 21,
-            "effective_sample_size": 1995.2,
-            "effective_sample_fraction": 0.9976,
-            "max_path_weight": 0.00055,
+            "effective_sample_size": 1995.4,
+            "effective_sample_fraction": 0.9977,
+            "max_path_weight": 0.00054,
             "joint_gate_passed": true,
-            "market_checked_at": "2026-12-06T20:30:01+00:00",
-            "model_as_of": "2026-12-06T20:30:10.426574+00:00",
+            "market_checked_at": "2026-12-07T08:04:26+00:00",
+            "model_as_of": "2026-12-07T08:04:36.199833+00:00",
             "experiment_weight": 0.1,
             "no_independent_signal_assumption": true
           },
           "national": [
             {
               "party": "KMT",
-              "mean": 10.7477,
-              "baseline_mean": 10.7425,
-              "delta_mean": 0.0052,
+              "mean": 10.7451,
+              "baseline_mean": 10.7435,
+              "delta_mean": 0.0016,
               "p05": 7,
               "p95": 14,
-              "majority_probability": 0.36556
+              "majority_probability": 0.36551
             },
             {
               "party": "DPP",
-              "mean": 9.1237,
-              "baseline_mean": 9.122,
-              "delta_mean": 0.0017,
+              "mean": 9.1239,
+              "baseline_mean": 9.121,
+              "delta_mean": 0.0029,
               "p05": 5,
               "p95": 13,
-              "majority_probability": 0.15424
+              "majority_probability": 0.1549
             },
             {
               "party": "TPP",
-              "mean": 0.5765,
+              "mean": 0.5766,
               "baseline_mean": 0.576,
-              "delta_mean": 0.0005,
+              "delta_mean": 0.0006,
               "p05": 0,
               "p95": 1,
               "majority_probability": 0
             },
             {
               "party": "IND",
-              "mean": 1.4345,
+              "mean": 1.4368,
               "baseline_mean": 1.435,
-              "delta_mean": -0.0005,
+              "delta_mean": 0.0018,
               "p05": 0,
               "p95": 3,
               "majority_probability": 0
@@ -69609,17 +69609,17 @@
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1175fce2e312-47a11665179b",
-                  "probability": 0.441697,
+                  "probability": 0.441912,
                   "baseline_probability": 0.442
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1175fce2e312-72a9b68eef22",
-                  "probability": 0.556448,
+                  "probability": 0.556238,
                   "baseline_probability": 0.556
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1175fce2e312-efb616afc0d6",
-                  "probability": 0.001855,
+                  "probability": 0.001851,
                   "baseline_probability": 0.002
                 }
               ]
@@ -69631,32 +69631,32 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-56ab43cc01f5",
-                  "probability": 0.077931,
+                  "probability": 0.077887,
                   "baseline_probability": 0.0785
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-83305dbf1f1b",
-                  "probability": 0.060283,
+                  "probability": 0.060214,
                   "baseline_probability": 0.0605
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-8cd11bd148a4",
-                  "probability": 0.049779,
+                  "probability": 0.049659,
                   "baseline_probability": 0.0495
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-9e833bd007ab",
-                  "probability": 0.426215,
+                  "probability": 0.426326,
                   "baseline_probability": 0.4265
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-a4d8b291921c",
-                  "probability": 0.038093,
+                  "probability": 0.037999,
                   "baseline_probability": 0.038
                 },
                 {
                   "candidate_id": "local-executive-2026-county-1fa460ca48ae-f0d9ec59c4a9",
-                  "probability": 0.347698,
+                  "probability": 0.347915,
                   "baseline_probability": 0.347
                 }
               ]
@@ -69668,23 +69668,23 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-1286e52d3321",
-                  "probability": 0.002055,
+                  "probability": 0.002049,
                   "baseline_probability": 0.002
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-163dd006b2cc",
-                  "probability": 0.192603,
-                  "baseline_probability": 0.1925
+                  "probability": 0.193023,
+                  "baseline_probability": 0.193
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-2ba20da8f45a",
-                  "probability": 0.002516,
+                  "probability": 0.00251,
                   "baseline_probability": 0.0025
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2555d8a05557-30a29a04ffa2",
-                  "probability": 0.802826,
-                  "baseline_probability": 0.803
+                  "probability": 0.802418,
+                  "baseline_probability": 0.8025
                 }
               ]
             },
@@ -69695,12 +69695,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2a330ebd3aa7-8baaaaf44f6c",
-                  "probability": 0.021719,
+                  "probability": 0.021666,
                   "baseline_probability": 0.0215
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2a330ebd3aa7-ba1dbc86840d",
-                  "probability": 0.978281,
+                  "probability": 0.978334,
                   "baseline_probability": 0.9785
                 }
               ]
@@ -69712,22 +69712,22 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-022779e0be44",
-                  "probability": 0.001006,
+                  "probability": 0.001004,
                   "baseline_probability": 0.001
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-42991359b007",
-                  "probability": 0.000503,
+                  "probability": 0.000502,
                   "baseline_probability": 0.0005
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-7e3623349d97",
-                  "probability": 0.611982,
+                  "probability": 0.611636,
                   "baseline_probability": 0.612
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f29ef121b19-891718390bff",
-                  "probability": 0.386509,
+                  "probability": 0.386858,
                   "baseline_probability": 0.3865
                 }
               ]
@@ -69739,27 +69739,27 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-1ff92d0a72c3",
-                  "probability": 0.480911,
+                  "probability": 0.480653,
                   "baseline_probability": 0.48
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-23c0abd4f62f",
-                  "probability": 0.004321,
+                  "probability": 0.004385,
                   "baseline_probability": 0.0045
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-266e2ed43df2",
-                  "probability": 0.006943,
+                  "probability": 0.007078,
                   "baseline_probability": 0.007
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-43a8b54a44a8",
-                  "probability": 0.500938,
+                  "probability": 0.501014,
                   "baseline_probability": 0.5015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-2f3ede12c290-a90bb51c9d4f",
-                  "probability": 0.006886,
+                  "probability": 0.00687,
                   "baseline_probability": 0.007
                 }
               ]
@@ -69771,22 +69771,22 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-80e022db8994",
-                  "probability": 0.442571,
+                  "probability": 0.442714,
                   "baseline_probability": 0.4435
                 },
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-b0eff00fe1ce",
-                  "probability": 0.005031,
+                  "probability": 0.005019,
                   "baseline_probability": 0.005
                 },
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-b7b92d7ed7e6",
-                  "probability": 0.002359,
+                  "probability": 0.002353,
                   "baseline_probability": 0.0025
                 },
                 {
                   "candidate_id": "local-executive-2026-county-343b71f65d13-bc433f857a19",
-                  "probability": 0.55004,
+                  "probability": 0.549915,
                   "baseline_probability": 0.549
                 }
               ]
@@ -69798,12 +69798,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-364b2e14f33d-78474da6567a",
-                  "probability": 0.529301,
+                  "probability": 0.529011,
                   "baseline_probability": 0.53
                 },
                 {
                   "candidate_id": "local-executive-2026-county-364b2e14f33d-845cc0568433",
-                  "probability": 0.470699,
+                  "probability": 0.470989,
                   "baseline_probability": 0.47
                 }
               ]
@@ -69815,12 +69815,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-39a14e2e8228-02a166b318bf",
-                  "probability": 0.528984,
+                  "probability": 0.52922,
                   "baseline_probability": 0.5285
                 },
                 {
                   "candidate_id": "local-executive-2026-county-39a14e2e8228-3b97875b6e91",
-                  "probability": 0.471016,
+                  "probability": 0.47078,
                   "baseline_probability": 0.4715
                 },
                 {
@@ -69837,17 +69837,17 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-3bbf653c4d64-7c24e9a21682",
-                  "probability": 0.549686,
+                  "probability": 0.549634,
                   "baseline_probability": 0.5505
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3bbf653c4d64-d433115ad2ef",
-                  "probability": 0.00583,
+                  "probability": 0.005891,
                   "baseline_probability": 0.006
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3bbf653c4d64-e8b9ec93af1d",
-                  "probability": 0.444484,
+                  "probability": 0.444475,
                   "baseline_probability": 0.4435
                 }
               ]
@@ -69859,17 +69859,17 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-3db00425a6dd-59629a87b724",
-                  "probability": 0.609188,
+                  "probability": 0.609599,
                   "baseline_probability": 0.6085
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3db00425a6dd-af0e2074c510",
-                  "probability": 0.389303,
+                  "probability": 0.388895,
                   "baseline_probability": 0.39
                 },
                 {
                   "candidate_id": "local-executive-2026-county-3db00425a6dd-f2450d9e759e",
-                  "probability": 0.001509,
+                  "probability": 0.001506,
                   "baseline_probability": 0.0015
                 }
               ]
@@ -69881,37 +69881,37 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-26f942154c74",
-                  "probability": 0.009056,
+                  "probability": 0.009035,
                   "baseline_probability": 0.009
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-2e82b67d55e1",
-                  "probability": 0.021519,
+                  "probability": 0.021468,
                   "baseline_probability": 0.0215
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-67e374cd75a9",
-                  "probability": 0.027478,
+                  "probability": 0.027483,
                   "baseline_probability": 0.0275
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-779476ab4faf",
-                  "probability": 0.883647,
+                  "probability": 0.883633,
                   "baseline_probability": 0.8835
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-96b5c4de5cb1",
-                  "probability": 0.02062,
+                  "probability": 0.020646,
                   "baseline_probability": 0.0205
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-c593b95319ff",
-                  "probability": 0.018997,
+                  "probability": 0.019025,
                   "baseline_probability": 0.019
                 },
                 {
                   "candidate_id": "local-executive-2026-county-70749066df2a-e9f0a3debc75",
-                  "probability": 0.018683,
+                  "probability": 0.01871,
                   "baseline_probability": 0.019
                 }
               ]
@@ -69923,13 +69923,13 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-780b480cd047-bb05d969b43a",
-                  "probability": 0.5306,
-                  "baseline_probability": 0.531
+                  "probability": 0.531472,
+                  "baseline_probability": 0.5315
                 },
                 {
                   "candidate_id": "local-executive-2026-county-780b480cd047-d1510250d9e2",
-                  "probability": 0.4694,
-                  "baseline_probability": 0.469
+                  "probability": 0.468528,
+                  "baseline_probability": 0.4685
                 }
               ]
             },
@@ -69940,27 +69940,27 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-1884678de531",
-                  "probability": 0.60735,
-                  "baseline_probability": 0.607
+                  "probability": 0.606609,
+                  "baseline_probability": 0.606
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-2fa3845a4348",
-                  "probability": 0.001509,
+                  "probability": 0.001506,
                   "baseline_probability": 0.0015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-aa5e68a3f8b2",
-                  "probability": 0.001006,
+                  "probability": 0.001004,
                   "baseline_probability": 0.001
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-c4e92f0c5443",
-                  "probability": 0.388782,
-                  "baseline_probability": 0.389
+                  "probability": 0.389533,
+                  "baseline_probability": 0.39
                 },
                 {
                   "candidate_id": "local-executive-2026-county-800c9be4cf11-d513b132c083",
-                  "probability": 0.001352,
+                  "probability": 0.001349,
                   "baseline_probability": 0.0015
                 }
               ]
@@ -69972,22 +69972,22 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-54479edf99c3",
-                  "probability": 0.943323,
+                  "probability": 0.94114,
                   "baseline_probability": 0.9375
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-689b349dd52b",
-                  "probability": 0.014498,
+                  "probability": 0.016868,
                   "baseline_probability": 0.016
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-816878d1e7af",
-                  "probability": 0.027298,
+                  "probability": 0.027168,
                   "baseline_probability": 0.025
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a0b9b4804c8c-f4c9cb165326",
-                  "probability": 0.014881,
+                  "probability": 0.014824,
                   "baseline_probability": 0.0215
                 }
               ]
@@ -69999,13 +69999,13 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-a46602cecd9b-20752e861ed1",
-                  "probability": 0.483633,
-                  "baseline_probability": 0.4835
+                  "probability": 0.483469,
+                  "baseline_probability": 0.483
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a46602cecd9b-67b53281668a",
-                  "probability": 0.516367,
-                  "baseline_probability": 0.5165
+                  "probability": 0.516531,
+                  "baseline_probability": 0.517
                 },
                 {
                   "candidate_id": "local-executive-2026-county-a46602cecd9b-e2d59a338d7d",
@@ -70021,17 +70021,17 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-b1067dd41531-337153b61229",
-                  "probability": 0.429912,
+                  "probability": 0.429703,
                   "baseline_probability": 0.4305
                 },
                 {
                   "candidate_id": "local-executive-2026-county-b1067dd41531-687221ab6c9c",
-                  "probability": 0.564511,
+                  "probability": 0.564735,
                   "baseline_probability": 0.564
                 },
                 {
                   "candidate_id": "local-executive-2026-county-b1067dd41531-fdaf50e19722",
-                  "probability": 0.005577,
+                  "probability": 0.005563,
                   "baseline_probability": 0.0055
                 }
               ]
@@ -70043,27 +70043,27 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-32042ff4f4e1",
-                  "probability": 0.00516,
+                  "probability": 0.005144,
                   "baseline_probability": 0.005
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-382e00f15b4c",
-                  "probability": 0.412581,
+                  "probability": 0.412499,
                   "baseline_probability": 0.413
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-73d9b7899108",
-                  "probability": 0.002012,
+                  "probability": 0.002008,
                   "baseline_probability": 0.002
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-79865f83daa2",
-                  "probability": 0.003711,
+                  "probability": 0.003701,
                   "baseline_probability": 0.004
                 },
                 {
                   "candidate_id": "local-executive-2026-county-c7cf2c480cf8-ebd3696c0cee",
-                  "probability": 0.576536,
+                  "probability": 0.576649,
                   "baseline_probability": 0.576
                 }
               ]
@@ -70075,12 +70075,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-cff72749bf92-7e0fa8e5447e",
-                  "probability": 0.454713,
+                  "probability": 0.454901,
                   "baseline_probability": 0.454
                 },
                 {
                   "candidate_id": "local-executive-2026-county-cff72749bf92-c1d69c92176d",
-                  "probability": 0.545287,
+                  "probability": 0.545099,
                   "baseline_probability": 0.546
                 }
               ]
@@ -70092,32 +70092,32 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-0d7a13741c17",
-                  "probability": 0.015129,
+                  "probability": 0.015166,
                   "baseline_probability": 0.015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-18b5923f8040",
-                  "probability": 0.58191,
-                  "baseline_probability": 0.582
+                  "probability": 0.580834,
+                  "baseline_probability": 0.5815
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-2bfabd935a32",
-                  "probability": 0.0113,
+                  "probability": 0.011272,
                   "baseline_probability": 0.0115
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-337abd76cb4e",
-                  "probability": 0.368386,
-                  "baseline_probability": 0.368
+                  "probability": 0.369359,
+                  "baseline_probability": 0.3685
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-46ecad4d43bc",
-                  "probability": 0.014929,
+                  "probability": 0.014968,
                   "baseline_probability": 0.015
                 },
                 {
                   "candidate_id": "local-executive-2026-county-e35db3914937-683bd7785f85",
-                  "probability": 0.008346,
+                  "probability": 0.008401,
                   "baseline_probability": 0.0085
                 }
               ]
@@ -70129,12 +70129,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-eed891611f5f-cc4deca536ba",
-                  "probability": 0.480921,
+                  "probability": 0.480819,
                   "baseline_probability": 0.4815
                 },
                 {
                   "candidate_id": "local-executive-2026-county-eed891611f5f-fc2def8006c2",
-                  "probability": 0.519079,
+                  "probability": 0.519181,
                   "baseline_probability": 0.5185
                 }
               ]
@@ -70146,12 +70146,12 @@
               "candidates": [
                 {
                   "candidate_id": "local-executive-2026-county-f86a4b628d2b-7520ac07da8a",
-                  "probability": 0.453807,
+                  "probability": 0.453767,
                   "baseline_probability": 0.454
                 },
                 {
                   "candidate_id": "local-executive-2026-county-f86a4b628d2b-bd7a0fc8fb4b",
-                  "probability": 0.546193,
+                  "probability": 0.546233,
                   "baseline_probability": 0.546
                 }
               ]
@@ -70305,7 +70305,7 @@
             {
               "candidate_id": "local-executive-2026-county-2555d8a05557-163dd006b2cc",
               "name": "謝龍介",
-              "probability": 0.1925,
+              "probability": 0.193,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -70323,7 +70323,7 @@
             {
               "candidate_id": "local-executive-2026-county-2555d8a05557-30a29a04ffa2",
               "name": "陳亭妃",
-              "probability": 0.803,
+              "probability": 0.8025,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -70779,7 +70779,7 @@
             {
               "candidate_id": "local-executive-2026-county-780b480cd047-bb05d969b43a",
               "name": "周春米",
-              "probability": 0.531,
+              "probability": 0.5315,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -70788,7 +70788,7 @@
             {
               "candidate_id": "local-executive-2026-county-780b480cd047-d1510250d9e2",
               "name": "蘇清泉",
-              "probability": 0.469,
+              "probability": 0.4685,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -70812,7 +70812,7 @@
             {
               "candidate_id": "local-executive-2026-county-800c9be4cf11-1884678de531",
               "name": "賴瑞隆",
-              "probability": 0.607,
+              "probability": 0.606,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -70839,7 +70839,7 @@
             {
               "candidate_id": "local-executive-2026-county-800c9be4cf11-c4e92f0c5443",
               "name": "柯志恩",
-              "probability": 0.389,
+              "probability": 0.39,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -70861,11 +70861,11 @@
           "race_id": "local-executive-2026-county-a0b9b4804c8c",
           "market_slug": "hualien-county-magistrate-election-winner-202608131357161200",
           "source_url": "https://polymarket.com/event/hualien-county-magistrate-election-winner-202608131357161200",
-          "quote_as_of": "2026-12-06T20:28:29.221035Z",
-          "market_retrieved_at": "2026-12-06T20:30:01+00:00",
+          "quote_as_of": "2026-12-07T08:04:28.177918Z",
+          "market_retrieved_at": "2026-12-07T08:04:26+00:00",
           "market_stale": false,
-          "liquidity_usd": 42944.06985,
-          "volume_usd": 54453.90758899999,
+          "liquidity_usd": 47919.23442,
+          "volume_usd": 55274.579513,
           "included": true,
           "reason": "matched_and_quality_checked",
           "candidates": [
@@ -70873,37 +70873,37 @@
               "candidate_id": "local-executive-2026-county-a0b9b4804c8c-54479edf99c3",
               "name": "游淑貞",
               "probability": 0.9375,
-              "market_yes": 0.919,
-              "market_aligned": 0.9372769,
-              "fused_05": 0.9407379,
-              "fused_10": 0.94332287
+              "market_yes": 0.9335,
+              "market_aligned": 0.91970443,
+              "fused_05": 0.93962477,
+              "fused_10": 0.9411194
             },
             {
               "candidate_id": "local-executive-2026-county-a0b9b4804c8c-689b349dd52b",
               "name": "魏嘉賢",
               "probability": 0.016,
-              "market_yes": 0.0055,
-              "market_aligned": 0.00560938,
-              "fused_05": 0.01523569,
-              "fused_10": 0.01449769
+              "market_yes": 0.026,
+              "market_aligned": 0.02561576,
+              "fused_05": 0.01643383,
+              "fused_10": 0.01686803
             },
             {
               "candidate_id": "local-executive-2026-county-a0b9b4804c8c-816878d1e7af",
               "name": "張峻",
               "probability": 0.025,
-              "market_yes": 0.0555,
-              "market_aligned": 0.05660377,
-              "fused_05": 0.02613291,
-              "fused_10": 0.02729795
+              "market_yes": 0.055,
+              "market_aligned": 0.05418719,
+              "fused_05": 0.02606977,
+              "fused_10": 0.02716698
             },
             {
               "candidate_id": "local-executive-2026-county-a0b9b4804c8c-f4c9cb165326",
               "name": "羅佩秦",
               "probability": 0.0215,
               "market_yes": 0.0005,
-              "market_aligned": 0.00050994,
-              "fused_05": 0.0178935,
-              "fused_10": 0.01488149
+              "market_aligned": 0.00049261,
+              "fused_05": 0.01787164,
+              "fused_10": 0.01484559
             }
           ]
         },
@@ -70923,7 +70923,7 @@
             {
               "candidate_id": "local-executive-2026-county-a46602cecd9b-20752e861ed1",
               "name": "蘇巧慧",
-              "probability": 0.4835,
+              "probability": 0.483,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -70932,7 +70932,7 @@
             {
               "candidate_id": "local-executive-2026-county-a46602cecd9b-67b53281668a",
               "name": "李四川",
-              "probability": 0.5165,
+              "probability": 0.517,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -71109,7 +71109,7 @@
             {
               "candidate_id": "local-executive-2026-county-e35db3914937-18b5923f8040",
               "name": "蔣萬安",
-              "probability": 0.582,
+              "probability": 0.5815,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
@@ -71127,7 +71127,7 @@
             {
               "candidate_id": "local-executive-2026-county-e35db3914937-337abd76cb4e",
               "name": "沈伯洋",
-              "probability": 0.368,
+              "probability": 0.3685,
               "market_yes": null,
               "market_aligned": null,
               "fused_05": null,
