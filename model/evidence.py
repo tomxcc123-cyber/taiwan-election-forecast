@@ -3,6 +3,7 @@ import json
 from datetime import date, datetime, timezone, timedelta
 from urllib.parse import urlparse
 from .data import digest
+from .election_lifecycle import snapshot_category
 
 
 def compact_snapshot(product):
@@ -73,6 +74,9 @@ def attach_evidence(product, feed, root):
                       '無60天內配對民調；較早民調仍依模型規則納入' if polls else '無直接配對民調'}
     archive_path = root/'data/forecast-history.json'
     snapshots = json.loads(archive_path.read_text(encoding='utf-8'))['snapshots'] if archive_path.exists() else []
+    config = json.loads((root/'config.json').read_text(encoding='utf-8'))
+    if config.get('election_id') == '2026-local':
+        snapshots = [s for s in snapshots if snapshot_category(s, config) == 'pre_election']
     snapshots = [s for s in retain_snapshots(snapshots)
                  if datetime.fromisoformat(s['generated_at']) < datetime.fromisoformat(product['generated_at'])]
     product['tracking'] = {'schema_version': 1, 'snapshots': snapshots,

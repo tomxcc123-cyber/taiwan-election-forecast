@@ -247,6 +247,8 @@ def build(now=None):
     shutil.copy2(ROOT/'data/candidate-history-cec.json', dist/'candidate-history-cec.json')
     shutil.copy2(ROOT/'data/historical-polls-tvbs.json', dist/'historical-polls-tvbs.json')
     shutil.copy2(ROOT/'data/forecast-history.json', dist/'forecast-history.json')
+    # Historical market comparisons remain available when new archives are paused.
+    shutil.copy2(ROOT/'data/market-fusion-history.json', dist/'market-fusion-history.json')
     shutil.copy2(ROOT/'model/releases/v5.0-public-beta.1.json', dist/'v5.0-public-beta.1.json')
     shutil.copy2(ROOT/'docs/MODEL_CARD_V5_PUBLIC_BETA.md', dist/'MODEL_CARD_V5_PUBLIC_BETA.md')
     # Preserve the previous public-beta governance artifacts for version comparison.

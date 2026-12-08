@@ -1,0 +1,3 @@
+# The precinct archive index records SHA-256 of the exact LF-formatted blobs.
+# Preserve their bytes on Windows as well as on Unix checkouts.
+/data/cec-precincts/*.json text eol=lf

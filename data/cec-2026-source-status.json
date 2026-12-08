@@ -29,5 +29,13 @@
     }
   ],
   "gate": "22 county profiles independently reconciled with official sources; no missing profiles and municipal aggregates match",
-  "next_stage": "roster audit; not started"
+  "component_status": {
+    "independent_county_profiles": "partial",
+    "internal_roster_reconciliation": "completed",
+    "official_candidate_qualification_documents": "not_individually_verified",
+    "county_gis": "implemented",
+    "subcounty_archive": "partial"
+  },
+  "roster_evidence": "cec-2026-roster-audit.json",
+  "scope_note": "V6 baseline only; later V7 material is tracked separately and is not included in these coverage counts."
 }
