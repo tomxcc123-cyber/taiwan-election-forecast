@@ -6,7 +6,7 @@ from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import expect, sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / 'dist'
@@ -69,8 +69,7 @@ def main():
                     page.locator('#template').click()
                 assert download.value.suggested_filename.endswith('.json')
                 page.locator('#upload').set_input_files({'name': 'bad.json', 'mimeType': 'application/json', 'buffer': b'{invalid'})
-                page.wait_for_function("document.querySelector('#status').textContent.includes('匯入失敗')")
-                assert '匯入失敗' in page.locator('#status').inner_text()
+                expect(page.locator('#status')).to_contain_text('匯入失敗')
                 page.locator('#official').click()
                 assert page.locator('#rows tr').count() == 81
                 page.screenshot(path=str(QA / f'audit-{label}.png'))
