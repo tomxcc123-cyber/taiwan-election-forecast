@@ -69,6 +69,7 @@ def main():
                     page.locator('#template').click()
                 assert download.value.suggested_filename.endswith('.json')
                 page.locator('#upload').set_input_files({'name': 'bad.json', 'mimeType': 'application/json', 'buffer': b'{invalid'})
+                page.wait_for_function("document.querySelector('#status').textContent.includes('匯入失敗')")
                 assert '匯入失敗' in page.locator('#status').inner_text()
                 page.locator('#official').click()
                 assert page.locator('#rows tr').count() == 81
