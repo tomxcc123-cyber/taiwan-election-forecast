@@ -1,0 +1,60 @@
+name: Post-election audit tests
+on:
+  pull_request:
+    paths:
+      - 'site/post-election-audit*'
+      - 'site/post-election-map*'
+      - 'site/subcounty-archive*'
+      - 'data/cec-2026-new-taipei-districts.json'
+      - 'tests/subcounty-archive.mjs'
+      - 'tests/post-election-map.mjs'
+      - 'tests/historical-election-errors.mjs'
+      - 'scripts/historical-election-errors.mjs'
+      - 'data/cec-2026-historical-errors.json'
+      - 'data/cec-2026-observed.json'
+      - 'tests/post-election-audit.mjs'
+      - 'scripts/build.py'
+      - 'tests/v6-browser.py'
+      - 'requirements-browser.txt'
+      - 'model/election_lifecycle.py'
+      - 'model/evidence.py'
+      - 'scripts/election_lifecycle.py'
+      - 'scripts/archive_forecast.py'
+      - 'scripts/archive_market_fusion.mjs'
+      - 'tests/test_election_lifecycle.py'
+      - 'config.json'
+      - '.github/workflows/post-election-audit.yml'
+  push:
+    branches: [main, v6-post-election-audit-20261204]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check site/post-election-audit.mjs && node tests/post-election-audit.mjs
+      - run: python -m py_compile scripts/build.py
+      - run: python scripts/audit_cec_2026_roster.py
+      - run: node --check site/post-election-map.mjs && node tests/post-election-map.mjs
+      - run: node tests/historical-election-errors.mjs
+      - run: node --check site/subcounty-archive.mjs && node tests/subcounty-archive.mjs
+
+  browser:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt -r requirements-browser.txt
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/build.py --at 2026-12-07T12:00:00+08:00
+      - run: python tests/v6-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v6-browser-screenshots
+          path: qa/v6-browser/*.png
+          if-no-files-found: ignore

@@ -19,7 +19,22 @@ permissions:
   contents: read
 
 jobs:
+  lifecycle:
+    runs-on: ubuntu-latest
+    outputs:
+      legacy_update_allowed: ${{ steps.lifecycle.outputs.legacy_update_allowed }}
+      state: ${{ steps.lifecycle.outputs.state }}
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - id: lifecycle
+        run: python scripts/election_lifecycle.py
+
   update:
+    needs: lifecycle
+    if: needs.lifecycle.outputs.legacy_update_allowed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:

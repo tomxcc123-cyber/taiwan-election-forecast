@@ -247,12 +247,18 @@ def build(now=None):
     shutil.copy2(ROOT/'data/candidate-history-cec.json', dist/'candidate-history-cec.json')
     shutil.copy2(ROOT/'data/historical-polls-tvbs.json', dist/'historical-polls-tvbs.json')
     shutil.copy2(ROOT/'data/forecast-history.json', dist/'forecast-history.json')
+    # Historical market comparisons remain available when new archives are paused.
+    shutil.copy2(ROOT/'data/market-fusion-history.json', dist/'market-fusion-history.json')
     shutil.copy2(ROOT/'model/releases/v5.0-public-beta.1.json', dist/'v5.0-public-beta.1.json')
     shutil.copy2(ROOT/'docs/MODEL_CARD_V5_PUBLIC_BETA.md', dist/'MODEL_CARD_V5_PUBLIC_BETA.md')
     # Preserve the previous public-beta governance artifacts for version comparison.
     shutil.copy2(ROOT/'model/releases/v4.1-public-beta.2.json', dist/'v4.1-public-beta.2.json')
     shutil.copy2(ROOT/'docs/MODEL_CARD_V4_1_PUBLIC_BETA.md', dist/'MODEL_CARD_V4_1_PUBLIC_BETA.md')
     for name in ('public-polls.js', 'public-polls.css'):
+        shutil.copy2(ROOT / 'site' / name, dist / name)
+    for name in ('cec-2026-observed.json', 'cec-2026-profile-template.csv', 'cec-2026-source-status.json', 'cec-2026-roster-audit.json', 'cec-2026-historical-errors.json', 'cec-2026-new-taipei-districts.json', 'cec-subcounty-index.json', 'cec-subcounty-import-contract.json'):
+        shutil.copy2(ROOT / 'data' / name, dist / name)
+    for name in ('post-election-audit.html', 'post-election-audit.mjs', 'post-election-audit-core.mjs', 'post-election-map.html', 'post-election-map.css', 'post-election-map.mjs', 'post-election-map-core.mjs', 'subcounty-archive.html', 'subcounty-archive.mjs', 'subcounty-archive-core.mjs'):
         shutil.copy2(ROOT / 'site' / name, dist / name)
     shutil.copytree(ROOT / 'site/gis', dist / 'gis', dirs_exist_ok=True)
     shutil.copytree(ROOT / 'site/vendor', dist / 'vendor', dirs_exist_ok=True)

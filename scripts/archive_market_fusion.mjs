@@ -151,12 +151,24 @@ export function appendArchive(model,market,previous={}){
 }
 
 function main(){
+  const config=JSON.parse(readFileSync(resolve(base,'config.json'),'utf8'));
+  if(config.election_id==='2026-local'){
+    const cutoff=Date.parse(config.publication_pause_start);
+    if(!Number.isFinite(cutoff))throw new Error('Invalid 2026 publication cutoff');
+    if(Date.now()>=cutoff){
+      console.log('2026 market/model archive skipped: election is no longer pre-election');
+      return;
+    }
+  }
   if(!existsSync(modelFile)){
     console.log('Market/model aligned archive skipped: publication pause or no model artifact');
     return;
   }
   if(!existsSync(marketFile))throw new Error('Missing market snapshot input');
   const model=JSON.parse(readFileSync(modelFile,'utf8'));
+  if(config.election_id==='2026-local'&&(!Number.isFinite(Date.parse(model.generated_at)) ||
+      Date.parse(model.generated_at)>=Date.parse(config.publication_pause_start)))
+    throw new Error('Refusing a post-cutoff 2026 model in the historical market archive');
   const market=JSON.parse(readFileSync(marketFile,'utf8'));
   const previous=existsSync(historyFile)?JSON.parse(readFileSync(historyFile,'utf8')):{};
   const output=appendArchive(model,market,previous);
