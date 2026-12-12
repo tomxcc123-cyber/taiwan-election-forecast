@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "election": "2026-local",
+  "office": "local_executive",
+  "description": "Future import contract for observed official aggregate counts only, not forecasts. Missing sources remain null and excluded.",
+  "levels": [
+    "county",
+    "district",
+    "village",
+    "precinct"
+  ],
+  "key": [
+    "election",
+    "office",
+    "county_code",
+    "district_code",
+    "village_code",
+    "precinct_number"
+  ],
+  "required_counts": [
+    "valid_votes",
+    "invalid_votes",
+    "ballots_cast",
+    "electorate"
+  ],
+  "required_provenance": [
+    "source_url",
+    "source_locator",
+    "source_sha256"
+  ],
+  "rules": [
+    "Use official same-election identifiers, retain leading zeros.",
+    "A village or precinct row must have its verified same-election parent identifiers.",
+    "Validate candidate totals, ballot conservation and each complete parent rollup before promotion.",
+    "Never directly join polling-station IDs across years.",
+    "Do not assume the original GIS geometry is a verified 2026 boundary.",
+    "No individual-level information; no inferred missing values."
+  ]
+}

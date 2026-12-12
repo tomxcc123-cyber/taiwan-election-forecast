@@ -1,0 +1,1374 @@
+{
+  "schema_version": 1,
+  "election": "2026-local",
+  "scope": "internal_roster_reconciliation_only",
+  "source_date": "2026-12-03",
+  "official_announcement_index": "https://info.cec.gov.tw/vote2026/article/?id=M0021&target=%2Farticle%2Fcat%2FC0042",
+  "official_announcement_status": "index_located_document_not_individually_verified",
+  "normalization": "NFC, trim, 台→臺 only; no fuzzy matching; no cross-election identity claim",
+  "snapshot": {
+    "generated_at": "2026-11-17T07:53:36.430119+00:00",
+    "fingerprint": "8e9bdbc372b48867adceb31683fd4d42ea48f315720d7d1bd6bd8cf430cf1a43",
+    "model_version": "2026.09-HB-TLEF-v5.0-public-beta.1"
+  },
+  "summary": {
+    "counties": 22,
+    "matched_counties": 22,
+    "official_candidates": 81,
+    "matched_candidates": 81,
+    "archive_total": 81,
+    "eligible_snapshots": 75,
+    "stable_snapshots": 75
+  },
+  "counties": [
+    {
+      "county": "臺北市",
+      "race_id": "local-executive-2026-county-e35db3914937",
+      "official_count": 6,
+      "registration_count": 6,
+      "archive_count": 6,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "郭璽",
+          "registered_name": "郭璽",
+          "archive_name": "郭璽",
+          "candidate_id": "local-executive-2026-county-e35db3914937-0d7a13741c17",
+          "status": "matched"
+        },
+        {
+          "official_name": "林志成",
+          "registered_name": "林志成",
+          "archive_name": "林志成",
+          "candidate_id": "local-executive-2026-county-e35db3914937-2bfabd935a32",
+          "status": "matched"
+        },
+        {
+          "official_name": "沈伯洋",
+          "registered_name": "沈伯洋",
+          "archive_name": "沈伯洋",
+          "candidate_id": "local-executive-2026-county-e35db3914937-337abd76cb4e",
+          "status": "matched"
+        },
+        {
+          "official_name": "蕭文乾",
+          "registered_name": "蕭文乾",
+          "archive_name": "蕭文乾",
+          "candidate_id": "local-executive-2026-county-e35db3914937-46ecad4d43bc",
+          "status": "matched"
+        },
+        {
+          "official_name": "蔣萬安",
+          "registered_name": "蔣萬安",
+          "archive_name": "蔣萬安",
+          "candidate_id": "local-executive-2026-county-e35db3914937-18b5923f8040",
+          "status": "matched"
+        },
+        {
+          "official_name": "唐新民",
+          "registered_name": "唐新民",
+          "archive_name": "唐新民",
+          "candidate_id": "local-executive-2026-county-e35db3914937-683bd7785f85",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "新北市",
+      "race_id": "local-executive-2026-county-a46602cecd9b",
+      "official_count": 3,
+      "registration_count": 3,
+      "archive_count": 3,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "蘇巧慧",
+          "registered_name": "蘇巧慧",
+          "archive_name": "蘇巧慧",
+          "candidate_id": "local-executive-2026-county-a46602cecd9b-20752e861ed1",
+          "status": "matched"
+        },
+        {
+          "official_name": "蘇輝湟",
+          "registered_name": "蘇輝湟",
+          "archive_name": "蘇輝湟",
+          "candidate_id": "local-executive-2026-county-a46602cecd9b-e2d59a338d7d",
+          "status": "matched"
+        },
+        {
+          "official_name": "李四川",
+          "registered_name": "李四川",
+          "archive_name": "李四川",
+          "candidate_id": "local-executive-2026-county-a46602cecd9b-67b53281668a",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "桃園市",
+      "race_id": "local-executive-2026-county-eed891611f5f",
+      "official_count": 2,
+      "registration_count": 2,
+      "archive_count": 2,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "黃世杰",
+          "registered_name": "黃世杰",
+          "archive_name": "黃世杰",
+          "candidate_id": "local-executive-2026-county-eed891611f5f-cc4deca536ba",
+          "status": "matched"
+        },
+        {
+          "official_name": "張善政",
+          "registered_name": "張善政",
+          "archive_name": "張善政",
+          "candidate_id": "local-executive-2026-county-eed891611f5f-fc2def8006c2",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "臺中市",
+      "race_id": "local-executive-2026-county-39a14e2e8228",
+      "official_count": 3,
+      "registration_count": 3,
+      "archive_count": 3,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "何欣純",
+          "registered_name": "何欣純",
+          "archive_name": "何欣純",
+          "candidate_id": "local-executive-2026-county-39a14e2e8228-02a166b318bf",
+          "status": "matched"
+        },
+        {
+          "official_name": "洪麗華",
+          "registered_name": "洪麗華",
+          "archive_name": "洪麗華",
+          "candidate_id": "local-executive-2026-county-39a14e2e8228-fac31af01abf",
+          "status": "matched"
+        },
+        {
+          "official_name": "江啟臣",
+          "registered_name": "江啟臣",
+          "archive_name": "江啟臣",
+          "candidate_id": "local-executive-2026-county-39a14e2e8228-3b97875b6e91",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "臺南市",
+      "race_id": "local-executive-2026-county-2555d8a05557",
+      "official_count": 4,
+      "registration_count": 4,
+      "archive_count": 4,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "蕭燐洪",
+          "registered_name": "蕭燐洪",
+          "archive_name": "蕭燐洪",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-2ba20da8f45a",
+          "status": "matched"
+        },
+        {
+          "official_name": "謝龍介",
+          "registered_name": "謝龍介",
+          "archive_name": "謝龍介",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-163dd006b2cc",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳亭妃",
+          "registered_name": "陳亭妃",
+          "archive_name": "陳亭妃",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-30a29a04ffa2",
+          "status": "matched"
+        },
+        {
+          "official_name": "葉人文",
+          "registered_name": "葉人文",
+          "archive_name": "葉人文",
+          "candidate_id": "local-executive-2026-county-2555d8a05557-1286e52d3321",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "高雄市",
+      "race_id": "local-executive-2026-county-800c9be4cf11",
+      "official_count": 5,
+      "registration_count": 5,
+      "archive_count": 5,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "張靜",
+          "registered_name": "張靜",
+          "archive_name": "張靜",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-2fa3845a4348",
+          "status": "matched"
+        },
+        {
+          "official_name": "王肇民",
+          "registered_name": "王肇民",
+          "archive_name": "王肇民",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-d513b132c083",
+          "status": "matched"
+        },
+        {
+          "official_name": "柯志恩",
+          "registered_name": "柯志恩",
+          "archive_name": "柯志恩",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-c4e92f0c5443",
+          "status": "matched"
+        },
+        {
+          "official_name": "洪方隆",
+          "registered_name": "洪方隆",
+          "archive_name": "洪方隆",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-aa5e68a3f8b2",
+          "status": "matched"
+        },
+        {
+          "official_name": "賴瑞隆",
+          "registered_name": "賴瑞隆",
+          "archive_name": "賴瑞隆",
+          "candidate_id": "local-executive-2026-county-800c9be4cf11-1884678de531",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "宜蘭縣",
+      "race_id": "local-executive-2026-county-2f3ede12c290",
+      "official_count": 5,
+      "registration_count": 5,
+      "archive_count": 5,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "林國漳",
+          "registered_name": "林國漳",
+          "archive_name": "林國漳",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-1ff92d0a72c3",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳宏毅",
+          "registered_name": "陳宏毅",
+          "archive_name": "陳宏毅",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-23c0abd4f62f",
+          "status": "matched"
+        },
+        {
+          "official_name": "吳宗憲",
+          "registered_name": "吳宗憲",
+          "archive_name": "吳宗憲",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-43a8b54a44a8",
+          "status": "matched"
+        },
+        {
+          "official_name": "劉燦輝",
+          "registered_name": "劉燦輝",
+          "archive_name": "劉燦輝",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-266e2ed43df2",
+          "status": "matched"
+        },
+        {
+          "official_name": "楊鉯婷",
+          "registered_name": "楊鉯婷",
+          "archive_name": "楊鉯婷",
+          "candidate_id": "local-executive-2026-county-2f3ede12c290-a90bb51c9d4f",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "新竹縣",
+      "race_id": "local-executive-2026-county-3db00425a6dd",
+      "official_count": 3,
+      "registration_count": 3,
+      "archive_count": 3,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "鄭朝方",
+          "registered_name": "鄭朝方",
+          "archive_name": "鄭朝方",
+          "candidate_id": "local-executive-2026-county-3db00425a6dd-af0e2074c510",
+          "status": "matched"
+        },
+        {
+          "official_name": "徐欣瑩",
+          "registered_name": "徐欣瑩",
+          "archive_name": "徐欣瑩",
+          "candidate_id": "local-executive-2026-county-3db00425a6dd-59629a87b724",
+          "status": "matched"
+        },
+        {
+          "official_name": "朱定瑀",
+          "registered_name": "朱定瑀",
+          "archive_name": "朱定瑀",
+          "candidate_id": "local-executive-2026-county-3db00425a6dd-f2450d9e759e",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "苗栗縣",
+      "race_id": "local-executive-2026-county-cff72749bf92",
+      "official_count": 2,
+      "registration_count": 2,
+      "archive_count": 2,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "陳品安",
+          "registered_name": "陳品安",
+          "archive_name": "陳品安",
+          "candidate_id": "local-executive-2026-county-cff72749bf92-7e0fa8e5447e",
+          "status": "matched"
+        },
+        {
+          "official_name": "鍾東錦",
+          "registered_name": "鍾東錦",
+          "archive_name": "鍾東錦",
+          "candidate_id": "local-executive-2026-county-cff72749bf92-c1d69c92176d",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "彰化縣",
+      "race_id": "local-executive-2026-county-1175fce2e312",
+      "official_count": 4,
+      "registration_count": 4,
+      "archive_count": 4,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "陳素月",
+          "registered_name": "陳素月",
+          "archive_name": "陳素月",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-47a11665179b",
+          "status": "matched"
+        },
+        {
+          "official_name": "魏平政",
+          "registered_name": "魏平政",
+          "archive_name": "魏平政",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-72a9b68eef22",
+          "status": "matched"
+        },
+        {
+          "official_name": "邱建富",
+          "registered_name": "邱建富",
+          "archive_name": "邱建富",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-0a7d93fe7356",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳重嘉",
+          "registered_name": "陳重嘉",
+          "archive_name": "陳重嘉",
+          "candidate_id": "local-executive-2026-county-1175fce2e312-efb616afc0d6",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "南投縣",
+      "race_id": "local-executive-2026-county-f86a4b628d2b",
+      "official_count": 2,
+      "registration_count": 2,
+      "archive_count": 2,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "許淑華",
+          "registered_name": "許淑華",
+          "archive_name": "許淑華",
+          "candidate_id": "local-executive-2026-county-f86a4b628d2b-bd7a0fc8fb4b",
+          "status": "matched"
+        },
+        {
+          "official_name": "温世政",
+          "registered_name": "温世政",
+          "archive_name": "温世政",
+          "candidate_id": "local-executive-2026-county-f86a4b628d2b-7520ac07da8a",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "雲林縣",
+      "race_id": "local-executive-2026-county-343b71f65d13",
+      "official_count": 4,
+      "registration_count": 4,
+      "archive_count": 4,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "吳炳輝",
+          "registered_name": "吳炳輝",
+          "archive_name": "吳炳輝",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-b7b92d7ed7e6",
+          "status": "matched"
+        },
+        {
+          "official_name": "張嘉郡",
+          "registered_name": "張嘉郡",
+          "archive_name": "張嘉郡",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-80e022db8994",
+          "status": "matched"
+        },
+        {
+          "official_name": "劉建國",
+          "registered_name": "劉建國",
+          "archive_name": "劉建國",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-bc433f857a19",
+          "status": "matched"
+        },
+        {
+          "official_name": "林佳瑜",
+          "registered_name": "林佳瑜",
+          "archive_name": "林佳瑜",
+          "candidate_id": "local-executive-2026-county-343b71f65d13-b0eff00fe1ce",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "嘉義縣",
+      "race_id": "local-executive-2026-county-364b2e14f33d",
+      "official_count": 2,
+      "registration_count": 2,
+      "archive_count": 2,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "吳品叡",
+          "registered_name": "吳品叡",
+          "archive_name": "吳品叡",
+          "candidate_id": "local-executive-2026-county-364b2e14f33d-845cc0568433",
+          "status": "matched"
+        },
+        {
+          "official_name": "蔡易餘",
+          "registered_name": "蔡易餘",
+          "archive_name": "蔡易餘",
+          "candidate_id": "local-executive-2026-county-364b2e14f33d-78474da6567a",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "屏東縣",
+      "race_id": "local-executive-2026-county-780b480cd047",
+      "official_count": 2,
+      "registration_count": 2,
+      "archive_count": 2,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "蘇清泉",
+          "registered_name": "蘇清泉",
+          "archive_name": "蘇清泉",
+          "candidate_id": "local-executive-2026-county-780b480cd047-d1510250d9e2",
+          "status": "matched"
+        },
+        {
+          "official_name": "周春米",
+          "registered_name": "周春米",
+          "archive_name": "周春米",
+          "candidate_id": "local-executive-2026-county-780b480cd047-bb05d969b43a",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "臺東縣",
+      "race_id": "local-executive-2026-county-2f29ef121b19",
+      "official_count": 4,
+      "registration_count": 4,
+      "archive_count": 4,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "李吳穎智",
+          "registered_name": "李吳穎智",
+          "archive_name": "李吳穎智",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-42991359b007",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳瑩",
+          "registered_name": "陳瑩",
+          "archive_name": "陳瑩",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-891718390bff",
+          "status": "matched"
+        },
+        {
+          "official_name": "王志偉",
+          "registered_name": "王志偉",
+          "archive_name": "王志偉",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-022779e0be44",
+          "status": "matched"
+        },
+        {
+          "official_name": "吳秀華",
+          "registered_name": "吳秀華",
+          "archive_name": "吳秀華",
+          "candidate_id": "local-executive-2026-county-2f29ef121b19-7e3623349d97",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "花蓮縣",
+      "race_id": "local-executive-2026-county-a0b9b4804c8c",
+      "official_count": 4,
+      "registration_count": 4,
+      "archive_count": 4,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "魏嘉賢",
+          "registered_name": "魏嘉賢",
+          "archive_name": "魏嘉賢",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-689b349dd52b",
+          "status": "matched"
+        },
+        {
+          "official_name": "張峻",
+          "registered_name": "張峻",
+          "archive_name": "張峻",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-816878d1e7af",
+          "status": "matched"
+        },
+        {
+          "official_name": "游淑貞",
+          "registered_name": "游淑貞",
+          "archive_name": "游淑貞",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-54479edf99c3",
+          "status": "matched"
+        },
+        {
+          "official_name": "羅佩秦",
+          "registered_name": "羅佩秦",
+          "archive_name": "羅佩秦",
+          "candidate_id": "local-executive-2026-county-a0b9b4804c8c-f4c9cb165326",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "澎湖縣",
+      "race_id": "local-executive-2026-county-1fa460ca48ae",
+      "official_count": 6,
+      "registration_count": 6,
+      "archive_count": 6,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "許智富",
+          "registered_name": "許智富",
+          "archive_name": "許智富",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-8cd11bd148a4",
+          "status": "matched"
+        },
+        {
+          "official_name": "周倪安",
+          "registered_name": "周倪安",
+          "archive_name": "周倪安",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-83305dbf1f1b",
+          "status": "matched"
+        },
+        {
+          "official_name": "葉竹林",
+          "registered_name": "葉竹林",
+          "archive_name": "葉竹林",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-56ab43cc01f5",
+          "status": "matched"
+        },
+        {
+          "official_name": "吳淑瑾",
+          "registered_name": "吳淑瑾",
+          "archive_name": "吳淑瑾",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-f0d9ec59c4a9",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳振中",
+          "registered_name": "陳振中",
+          "archive_name": "陳振中",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-9e833bd007ab",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳盡川",
+          "registered_name": "陳盡川",
+          "archive_name": "陳盡川",
+          "candidate_id": "local-executive-2026-county-1fa460ca48ae-a4d8b291921c",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "基隆市",
+      "race_id": "local-executive-2026-county-b1067dd41531",
+      "official_count": 3,
+      "registration_count": 3,
+      "archive_count": 3,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "童子瑋",
+          "registered_name": "童子瑋",
+          "archive_name": "童子瑋",
+          "candidate_id": "local-executive-2026-county-b1067dd41531-337153b61229",
+          "status": "matched"
+        },
+        {
+          "official_name": "魏造文",
+          "registered_name": "魏造文",
+          "archive_name": "魏造文",
+          "candidate_id": "local-executive-2026-county-b1067dd41531-fdaf50e19722",
+          "status": "matched"
+        },
+        {
+          "official_name": "謝國樑",
+          "registered_name": "謝國樑",
+          "archive_name": "謝國樑",
+          "candidate_id": "local-executive-2026-county-b1067dd41531-687221ab6c9c",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "新竹市",
+      "race_id": "local-executive-2026-county-3bbf653c4d64",
+      "official_count": 3,
+      "registration_count": 3,
+      "archive_count": 3,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "高虹安",
+          "registered_name": "高虹安",
+          "archive_name": "高虹安",
+          "candidate_id": "local-executive-2026-county-3bbf653c4d64-7c24e9a21682",
+          "status": "matched"
+        },
+        {
+          "official_name": "何志勇",
+          "registered_name": "何志勇",
+          "archive_name": "何志勇",
+          "candidate_id": "local-executive-2026-county-3bbf653c4d64-d433115ad2ef",
+          "status": "matched"
+        },
+        {
+          "official_name": "莊競程",
+          "registered_name": "莊競程",
+          "archive_name": "莊競程",
+          "candidate_id": "local-executive-2026-county-3bbf653c4d64-e8b9ec93af1d",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "嘉義市",
+      "race_id": "local-executive-2026-county-c7cf2c480cf8",
+      "official_count": 5,
+      "registration_count": 5,
+      "archive_count": 5,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "王義成",
+          "registered_name": "王義成",
+          "archive_name": "王義成",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-32042ff4f4e1",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳愷璜",
+          "registered_name": "陳愷璜",
+          "archive_name": "陳愷璜",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-79865f83daa2",
+          "status": "matched"
+        },
+        {
+          "official_name": "張啓楷",
+          "registered_name": "張啓楷",
+          "archive_name": "張啓楷",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-ebd3696c0cee",
+          "status": "matched"
+        },
+        {
+          "official_name": "王美惠",
+          "registered_name": "王美惠",
+          "archive_name": "王美惠",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-382e00f15b4c",
+          "status": "matched"
+        },
+        {
+          "official_name": "黃宏成台灣阿成世界偉人財神總統",
+          "registered_name": "黃宏成台灣阿成世界偉人財神總統",
+          "archive_name": "黃宏成台灣阿成世界偉人財神總統",
+          "candidate_id": "local-executive-2026-county-c7cf2c480cf8-73d9b7899108",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "連江縣",
+      "race_id": "local-executive-2026-county-2a330ebd3aa7",
+      "official_count": 2,
+      "registration_count": 2,
+      "archive_count": 2,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "王忠銘",
+          "registered_name": "王忠銘",
+          "archive_name": "王忠銘",
+          "candidate_id": "local-executive-2026-county-2a330ebd3aa7-ba1dbc86840d",
+          "status": "matched"
+        },
+        {
+          "official_name": "曹爾元",
+          "registered_name": "曹爾元",
+          "archive_name": "曹爾元",
+          "candidate_id": "local-executive-2026-county-2a330ebd3aa7-8baaaaf44f6c",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "county": "金門縣",
+      "race_id": "local-executive-2026-county-70749066df2a",
+      "official_count": 7,
+      "registration_count": 7,
+      "archive_count": 7,
+      "registration_only": [],
+      "archive_only": [],
+      "official_only_registration": [],
+      "official_only_archive": [],
+      "race_id_match": true,
+      "members": [
+        {
+          "official_name": "張國威",
+          "registered_name": "張國威",
+          "archive_name": "張國威",
+          "candidate_id": "local-executive-2026-county-70749066df2a-e9f0a3debc75",
+          "status": "matched"
+        },
+        {
+          "official_name": "李文良",
+          "registered_name": "李文良",
+          "archive_name": "李文良",
+          "candidate_id": "local-executive-2026-county-70749066df2a-c593b95319ff",
+          "status": "matched"
+        },
+        {
+          "official_name": "洪和成",
+          "registered_name": "洪和成",
+          "archive_name": "洪和成",
+          "candidate_id": "local-executive-2026-county-70749066df2a-26f942154c74",
+          "status": "matched"
+        },
+        {
+          "official_name": "張火木",
+          "registered_name": "張火木",
+          "archive_name": "張火木",
+          "candidate_id": "local-executive-2026-county-70749066df2a-2e82b67d55e1",
+          "status": "matched"
+        },
+        {
+          "official_name": "陳玉珍",
+          "registered_name": "陳玉珍",
+          "archive_name": "陳玉珍",
+          "candidate_id": "local-executive-2026-county-70749066df2a-779476ab4faf",
+          "status": "matched"
+        },
+        {
+          "official_name": "梁文韜",
+          "registered_name": "梁文韜",
+          "archive_name": "梁文韜",
+          "candidate_id": "local-executive-2026-county-70749066df2a-67e374cd75a9",
+          "status": "matched"
+        },
+        {
+          "official_name": "黃世團",
+          "registered_name": "黃世團",
+          "archive_name": "黃世團",
+          "candidate_id": "local-executive-2026-county-70749066df2a-96b5c4de5cb1",
+          "status": "matched"
+        }
+      ],
+      "status": "matched"
+    }
+  ],
+  "snapshot_checks": [
+    {
+      "generated_at": "2026-11-17T07:53:36.430119+00:00",
+      "fingerprint": "8e9bdbc372b48867adceb31683fd4d42ea48f315720d7d1bd6bd8cf430cf1a43",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-16T06:26:19.860337+00:00",
+      "fingerprint": "64f9908d5751cd4417b69a8458fbcf319966542cde6f8af1401a8f644ded7e5d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-15T06:28:21.409929+00:00",
+      "fingerprint": "2a3157b9e2924fa55035e3dbb5aa8cc250a1500741cd510827b707f52a62e044",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-14T06:20:25.644251+00:00",
+      "fingerprint": "057f6c44591a8622dcc371655b46e9e8e859905f86518d0f0f8c7dba097da2f2",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-13T06:43:14.956902+00:00",
+      "fingerprint": "e69150acd22b2c533d3264830c609b9cbd2b160e278e801f9bbde3f9138f7fb4",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-12T15:12:31.555910+00:00",
+      "fingerprint": "505f238598b007efa7ef47a11aeb6f2835bba97743acc7a184472686548b4a2c",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-11T14:25:32.536745+00:00",
+      "fingerprint": "428d6570c24e1f33da90f4cfdc3166299d8891132e0db08180ca4128b878682e",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-10T07:15:49.273937+00:00",
+      "fingerprint": "a0fa92b79acbb37db6ecb4e56ae1c80d70e963898512717afec51133420d6bf3",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-09T06:24:19.651126+00:00",
+      "fingerprint": "b2078d71165ece59d96f123794d012695cde3b1841577639ea4f378dba05af1f",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-08T13:23:09.520557+00:00",
+      "fingerprint": "71cad27cfa872b7c53a9eccc761769acf7c6ef8c371c0dbfb489b2226881cc6c",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-07T12:58:53.960912+00:00",
+      "fingerprint": "58077abffe7b240fba268ee7f057b603416e9df697afa0bbdfaf2ab2fb2e2272",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-06T06:41:30.616025+00:00",
+      "fingerprint": "27ea2aa15e6912891694a619eaac0b06a8f3cd010d6c245d11d14d4f25c8bb73",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-05T11:39:14.370475+00:00",
+      "fingerprint": "84587fc19389e16846433be609091c7a0adc1ef7b8900e9d23c8d40b20841c2b",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-04T06:18:40.241539+00:00",
+      "fingerprint": "bf445d503685458c264549bbce19393a81f143ef439afa665a62c50a30fc81c0",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-03T14:11:30.029077+00:00",
+      "fingerprint": "57f45a3ce1581da322643d60aba3ea168a54aca53ff12aea717033efc7e0b8de",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-02T15:48:29.049183+00:00",
+      "fingerprint": "0801d3c3c7068b20dfcb56756e13891b2886504d208059b8dd931891a41774b1",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-11-01T13:20:48.653323+00:00",
+      "fingerprint": "b4fd65f03836714f265666b7520a9ca3f404d55343be7b073c9e26d9aba8e70d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-31T12:25:47.163263+00:00",
+      "fingerprint": "bafe5fb8aba3334684d3f3838f14b7a5a50e2638be0304c78ec44909ddf62f30",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-30T12:53:30.160876+00:00",
+      "fingerprint": "d01b6aa9aad3e256970295dab79ef7e6161f8bdc312695a5442060059cd06e79",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-29T12:58:50.991993+00:00",
+      "fingerprint": "9bd24a335778438215dcdcf7fb2fa9490130e4eea0e5d5510b8b7add1b97ae0b",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-28T12:54:18.783296+00:00",
+      "fingerprint": "4530bf1776895b0c259f5726b43844ab1fc0214a57d2e8355594cd3669ec59f0",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-27T12:09:14.098045+00:00",
+      "fingerprint": "5d23aaf7c523a105671b11c34a358bc877ee48c7701e069c169c746f5a12795d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-26T12:59:39.518437+00:00",
+      "fingerprint": "dc2418d211871228ea18495d373d28f339eda64ae7d43fbd9b55dcb8a98b862b",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-25T11:25:26.927142+00:00",
+      "fingerprint": "6f76df5d99d4389748ac58743e5e0b2173759b448b8b6cfb38ec0798d6c6014f",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-24T15:56:14.134673+00:00",
+      "fingerprint": "b7ec29ae92c7ddd24a43ce55d2b2103e934dd0551de3ed27bef10acdc8b05f56",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-23T11:37:10.302040+00:00",
+      "fingerprint": "bbd8cce3b4f715741f36f79a2f65c885447fb02ac2a64a04d34bc888cfa84894",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-22T11:50:38.409649+00:00",
+      "fingerprint": "f7c08fff32b68c67e3a6cfed4c93e37d8440ec3913fbd067f9121dcea068e64f",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-21T11:46:57.625758+00:00",
+      "fingerprint": "dbed5b11fdee5f51daeb94d5d49c75724952fa963b7e0699406ac69756d87a0a",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-20T11:34:32.984219+00:00",
+      "fingerprint": "72cf7504672a504d5c23bd57d378fcb4936402e426df01ac7d703763fc863222",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-19T13:11:57.422131+00:00",
+      "fingerprint": "fa5fe2cba08a34197156066b7775bca5a58562fc200c05bc7c2995a4af7520d4",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-18T15:51:29.072535+00:00",
+      "fingerprint": "5a026d95b407c90cbdf496ebc5203e12b31ecfb336edd4fa7bb32a0f9090ce4d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-17T15:33:16.914514+00:00",
+      "fingerprint": "59024ee0450215c4202cb38bda0ed13d07f31108d15420cc51458c951598f0ac",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-16T11:21:50.975631+00:00",
+      "fingerprint": "c9614966a3372c16d2a8c2da2f2e0ff84e5381801d9c1ce1c5e19fc06cfbabf3",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-15T11:27:06.608661+00:00",
+      "fingerprint": "79af37fdf351478065b81feca4b246e3dc8d2e54218513e72c2c7533cefb5f0e",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-14T11:50:21.041347+00:00",
+      "fingerprint": "fb0d3c42dbcb4cb9725e5e290102b09f8ef15c52e45f91e773153518afd88df0",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-13T14:10:11.091989+00:00",
+      "fingerprint": "b94c75342bcf45eb9cb74785a08189a8476bf2cc0c8804dac2681c03541f7626",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-12T15:22:03.128669+00:00",
+      "fingerprint": "b54e2a31a8aefc1badf12185930233ae5326c1e7897f44ac1bec9f2fc9a46c00",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-11T12:48:01.642371+00:00",
+      "fingerprint": "72cf47c11dc5bc238868bca97e12e2382f21d56b7264be01ee1ee978d8913883",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-10T12:30:31.066270+00:00",
+      "fingerprint": "2fb012d78900af54118a09d276536ca77ecb84d1c3d4151bda210f1bbc991b97",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-09T13:15:23.769169+00:00",
+      "fingerprint": "804e6ef2e1afe249306e767822b8e7d6617e2250adc661c7689cacb6e203bf6b",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-08T13:27:22.973289+00:00",
+      "fingerprint": "42665b165c0de6870b24ea406e68c700983dc10ec580803bf88449b9fd76c52b",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-07T13:21:21.123471+00:00",
+      "fingerprint": "145190b2760bc4a83bcef8a5e52cc5bb1bb932bf7d600791c33f3f444ee61a6d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-06T06:19:21.993073+00:00",
+      "fingerprint": "fe077e2c200a068de1b891b986e041c8e72de196b3f310536b3086ea1fab0892",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-05T14:35:20.261962+00:00",
+      "fingerprint": "38496210fe968a464c937a52df62e6a39e4ece7f530aa07326fc9cb1a1e34a21",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-04T12:20:33.318620+00:00",
+      "fingerprint": "32ca93aeeca391adfd32ac62325ae4c2c87e319bf40890e34134cb19b051872e",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-03T11:38:24.877050+00:00",
+      "fingerprint": "02c2181e7812d6d7dcfd940d00db40e011530e6d015ac0b435a09593566bb713",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-02T12:33:12.469353+00:00",
+      "fingerprint": "39b0cc98076163f3514c50cabee5c318edde50343abc9a093ce975bb1d270ed9",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-10-01T13:12:04.250852+00:00",
+      "fingerprint": "b0ee1dbc455d8f4094ced6f273d8200f66f8f76bd9a957a9c335abfbafeccead",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-30T12:33:35.874618+00:00",
+      "fingerprint": "cde90c244c319e051a1493db40dd7d12572ce36a1a4d3c13f81be2abf70e0dde",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-29T12:51:30.332913+00:00",
+      "fingerprint": "b44dd2411c6be4ea8e9ef3de34caafe30cb5d9040de97a2ba3c195e65a5c354c",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-28T13:52:40.006039+00:00",
+      "fingerprint": "2282224133ee1d7016fb0db0da4d29bf90c145b8056d569cf0e93fe13a2b0999",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-27T12:00:38.510572+00:00",
+      "fingerprint": "06bdb3f8dae7ad0bd0ef1756b243929f5d60f477493079b4279eda51dd144a0d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-26T11:23:44.904819+00:00",
+      "fingerprint": "a4a15deb142a145cf61571427180f060767492fe00a6cf6bcbb2dcacecb6d336",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-25T11:49:59.523930+00:00",
+      "fingerprint": "3755933f11d3775282dfc92b5c264fc243539ed96d3a9929cf870ef915855205",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-24T11:44:40.182415+00:00",
+      "fingerprint": "289bbf68fc07179057d7480e2bff2881dab38ce65fb8b128fe28e2b7da6de977",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-23T11:35:03.925860+00:00",
+      "fingerprint": "097b9133e0dd841846809deb1d39706d0e230728331335c6c808a5155e48d6b5",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-22T11:36:51.811090+00:00",
+      "fingerprint": "c24e08843b64f4cb5d664d3ea9be3dbd60823b4458d6988ab79d07c69f3ed866",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-21T12:46:40.351933+00:00",
+      "fingerprint": "50c86278bcf06458857d0846d9b3db471eb64ae3f0184fa4cb6e9f3727c86efe",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-20T11:22:01.440698+00:00",
+      "fingerprint": "cf2d0a9b49c1dd6900ca2b974e2866898491c737bcc59310a745386d107ac8d3",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-19T15:53:00.268617+00:00",
+      "fingerprint": "86a9935f181d215a1b07204b6058cdbf2ec81e6b8678f6e94868b3550890fb8d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-18T11:12:54.780295+00:00",
+      "fingerprint": "f07c91861f3bf9a9def2712056e6eadc7006c0ec52fd09734afae76515f2b2de",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-17T11:40:13.908240+00:00",
+      "fingerprint": "e607f17b8c6a12fea74a1fe3a7ef5e7ba47b95a58f1dd4c4e04a434f357c195b",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-16T11:31:49.461268+00:00",
+      "fingerprint": "23b5eaf39cbd12505571c876a651a695b8490073e531212573785571097dbcf6",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-15T11:43:25.023388+00:00",
+      "fingerprint": "497dff01cc33cabfe85bc411dc35cba48bc159defb1ef2b73f167d4dc1c5bcbc",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-14T12:55:49.722419+00:00",
+      "fingerprint": "d3436f302cfa36f1e1f92b66d15e4208c9a45bd5868276e2ce08f5b6c23a45f4",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-13T12:34:22.070038+00:00",
+      "fingerprint": "9b4990abd86772c904756ecd13312795797d1614e1d1b491f92ec50359ccfcf4",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-12T15:31:30.139777+00:00",
+      "fingerprint": "7520c7904c9fc7c2fd2fcea00d1330ef29b9ac5d207c2aef3d6734ba63cae964",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-12T04:37:35.068030+00:00",
+      "fingerprint": "fe4a4b91d0374590d53604b5c96582c7eddebe7bb0bd9f143b699fab7002cfeb",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-11T20:59:09.768965+00:00",
+      "fingerprint": "d52d8304eddb26a83a899079d2cae7419909b16b5c9a98ccc452b3684bc9f5c9",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-11T15:04:05.284482+00:00",
+      "fingerprint": "380a08fd5b7efc23b36900a9ded646c11f63d9949a2fb7db3ddd8c7307eece9d",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-11T14:42:21.310644+00:00",
+      "fingerprint": "a9b547b94db57e78440bcdc3aabad4b6d3f5f5282b47512c7d2bd30bed44b828",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-10T11:18:28.647232+00:00",
+      "fingerprint": "d50254a081c247631525cfa3a9b6560510c60cb75eb7eebc8e3d45e572207260",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-09T11:21:54.049094+00:00",
+      "fingerprint": "ae2a145e07d4acc0d93488b4628db8d93f75945d1edecfe5d3d8b21dde6760fa",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-09T04:40:42.778299+00:00",
+      "fingerprint": "3ec28b9d91a810af3833aca858772bccccd7009b1016723b55f8084eaa54ebe2",
+      "matched_counties": 22,
+      "mismatches": []
+    },
+    {
+      "generated_at": "2026-09-08T15:49:35.985108+00:00",
+      "fingerprint": "9a657ef512e1cedaabdc940d44bf608a9bf333bf03844f2e8f5e0233e2c58498",
+      "matched_counties": 22,
+      "mismatches": []
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-04T11:26:03+08:00",
+  "stage": 1,
+  "status": "blocked_on_official_profile_sources",
+  "coverage": {
+    "candidate_results": 22,
+    "electorates": 22,
+    "verified_profiles": 2,
+    "missing_profiles": 20
+  },
+  "sources": [
+    {
+      "url": "https://vote.cec.gov.tw/2026-local/assets/all.zip",
+      "status": "http_404",
+      "evidence": "https://github.com/tomxcc123-cyber/taiwan-election-forecast/actions/runs/47259121487",
+      "note": "Official landing page still links this ZIP; GitHub download failed."
+    },
+    {
+      "url": "https://data.cec.gov.tw/選舉資料庫/",
+      "status": "listed_archive_predates_election",
+      "listed_modified": "2026-01-26",
+      "note": "Do not treat historical archive as 2026 data."
+    },
+    {
+      "url": "https://web.cec.gov.tw/tpcec/article/66416",
+      "status": "available_local_tables",
+      "note": "New Taipei municipal tables, not a nationwide 22-county profile."
+    }
+  ],
+  "gate": "22 county profiles independently reconciled with official sources; no missing profiles and municipal aggregates match",
+  "next_stage": "roster audit; not started"
+}
