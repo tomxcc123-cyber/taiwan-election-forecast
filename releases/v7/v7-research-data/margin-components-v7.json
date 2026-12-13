@@ -1,0 +1,965 @@
+{
+  "schema_version": 1,
+  "scope": "post_election_arithmetic_and_fixed_input_sensitivity",
+  "snapshot": {
+    "generated_at": "2026-11-17T07:53:36.430119+00:00",
+    "fingerprint": "8e9bdbc372b48867adceb31683fd4d42ea48f315720d7d1bd6bd8cf430cf1a43",
+    "model_version": "2026.09-HB-TLEF-v5.0-public-beta.1"
+  },
+  "metrics": {
+    "counties": 22,
+    "candidates": 81,
+    "top_matches": 18,
+    "top_comparable": 22,
+    "mae": 6.764278740828351,
+    "rmse": 10.00170569450634,
+    "county_macro_mae": 7.305928721850992,
+    "poll_ids": 28,
+    "poll_ids_matched": 28,
+    "independent_profiles": 3,
+    "v6_independent_profiles": 2,
+    "precinct_workbook_counties": 22,
+    "valid_vote_weighted_county_mae": 4.2842347643511856,
+    "mean_share_top_accuracy": 0.8181818181818182,
+    "probability_top_matches": 18,
+    "multiclass_brier": 0.3754203181818182,
+    "uniform_probability_multiclass_brier": 0.6821428571428573,
+    "raw_log_loss": 0.561350210513563,
+    "zero_probability_winners": [],
+    "conditional_nonzero_log_loss": 0.561350210513563,
+    "intervals": "unavailable_in_frozen_snapshot",
+    "turnout_forecast": "unavailable_in_frozen_snapshot"
+  },
+  "pair_rule": "official winner versus frozen pick on misses, official runner-up on hits",
+  "interpretation": "Exact decomposition of share arithmetic, not individual vote transfers or causal attribution.",
+  "races": [
+    {
+      "county": "彰化縣",
+      "winner": "陳素月",
+      "comparison_candidate": "魏平政",
+      "frozen_pick": "魏平政",
+      "hit": false,
+      "official_winner_probability": 0.437,
+      "poll_questions": 0,
+      "forecast_margin_pp": -6.761440699999994,
+      "actual_margin_pp": 5.445790241121756,
+      "margin_error_pp": -12.20723094112175,
+      "pair_vote_mass_error_pp": -0.033672118179795756,
+      "within_pair_split_error_pp": -12.173558822941956,
+      "outside_pair_share_error_pp": -7.560221084897364,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "魏平政",
+          "hit": false,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "魏平政",
+          "hit": false,
+          "mae_change_pp": -0.8060326249999985
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "魏平政",
+          "hit": false,
+          "mae_change_pp": 3.0315693500000007
+        },
+        "no_candidate_residual_offset": {
+          "pick": "魏平政",
+          "hit": false,
+          "mae_change_pp": -0.10617314999999738
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "魏平政",
+          "hit": false,
+          "mae_change_pp": -0.9824263999999969
+        }
+      }
+    },
+    {
+      "county": "澎湖縣",
+      "winner": "陳振中",
+      "comparison_candidate": "吳淑瑾",
+      "frozen_pick": "陳振中",
+      "hit": true,
+      "official_winner_probability": 0.4305,
+      "poll_questions": 0,
+      "forecast_margin_pp": 4.004549350000001,
+      "actual_margin_pp": 10.90001547748026,
+      "margin_error_pp": -6.895466127480258,
+      "pair_vote_mass_error_pp": -1.3625914089435112,
+      "within_pair_split_error_pp": -5.532874718536746,
+      "outside_pair_share_error_pp": 12.736428565508447,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "陳振中",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "陳振中",
+          "hit": true,
+          "mae_change_pp": -0.17581461666666698
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "葉竹林",
+          "hit": false,
+          "mae_change_pp": 10.953190550606202
+        },
+        "no_candidate_residual_offset": {
+          "pick": "陳振中",
+          "hit": true,
+          "mae_change_pp": -0.004482450000000249
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "陳振中",
+          "hit": true,
+          "mae_change_pp": 0.02225995000000136
+        }
+      }
+    },
+    {
+      "county": "臺南市",
+      "winner": "陳亭妃",
+      "comparison_candidate": "謝龍介",
+      "frozen_pick": "陳亭妃",
+      "hit": true,
+      "official_winner_probability": 0.803,
+      "poll_questions": 1,
+      "forecast_margin_pp": 25.165272450000003,
+      "actual_margin_pp": 7.783149678742873,
+      "margin_error_pp": 17.38212277125713,
+      "pair_vote_mass_error_pp": -0.5654062108021477,
+      "within_pair_split_error_pp": 17.947528982059275,
+      "outside_pair_share_error_pp": 3.2497339748714325,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "陳亭妃",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "陳亭妃",
+          "hit": true,
+          "mae_change_pp": -3.271138860628564
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "陳亭妃",
+          "hit": true,
+          "mae_change_pp": 2.9525537249999996
+        },
+        "no_candidate_residual_offset": {
+          "pick": "陳亭妃",
+          "hit": true,
+          "mae_change_pp": 0.18849504999999755
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "陳亭妃",
+          "hit": true,
+          "mae_change_pp": -0.1412260750000005
+        }
+      }
+    },
+    {
+      "county": "連江縣",
+      "winner": "王忠銘",
+      "comparison_candidate": "曹爾元",
+      "frozen_pick": "王忠銘",
+      "hit": true,
+      "official_winner_probability": 0.9775,
+      "poll_questions": 0,
+      "forecast_margin_pp": 81.49869580000001,
+      "actual_margin_pp": 16.651524983776774,
+      "margin_error_pp": 64.84717081622324,
+      "pair_vote_mass_error_pp": 0.0,
+      "within_pair_split_error_pp": 64.84717081622323,
+      "outside_pair_share_error_pp": 0.0,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "王忠銘",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "王忠銘",
+          "hit": true,
+          "mae_change_pp": 0.7379968499999947
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "王忠銘",
+          "hit": true,
+          "mae_change_pp": -12.752864100000004
+        },
+        "no_candidate_residual_offset": {
+          "pick": "王忠銘",
+          "hit": true,
+          "mae_change_pp": 0.010308199999997214
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "王忠銘",
+          "hit": true,
+          "mae_change_pp": 0.023690549999983546
+        }
+      }
+    },
+    {
+      "county": "臺東縣",
+      "winner": "吳秀華",
+      "comparison_candidate": "陳瑩",
+      "frozen_pick": "吳秀華",
+      "hit": true,
+      "official_winner_probability": 0.6095,
+      "poll_questions": 0,
+      "forecast_margin_pp": 12.897854899999999,
+      "actual_margin_pp": 24.964130715692477,
+      "margin_error_pp": -12.066275815692478,
+      "pair_vote_mass_error_pp": -0.48835970431847714,
+      "within_pair_split_error_pp": -11.577916111374003,
+      "outside_pair_share_error_pp": 2.499045298040329,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "吳秀華",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "吳秀華",
+          "hit": true,
+          "mae_change_pp": 0.09036484999999628
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "吳秀華",
+          "hit": true,
+          "mae_change_pp": -2.8204318831044537
+        },
+        "no_candidate_residual_offset": {
+          "pick": "吳秀華",
+          "hit": true,
+          "mae_change_pp": 0.14313170000000097
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "吳秀華",
+          "hit": true,
+          "mae_change_pp": 3.1577023500000005
+        }
+      }
+    },
+    {
+      "county": "宜蘭縣",
+      "winner": "林國漳",
+      "comparison_candidate": "吳宗憲",
+      "frozen_pick": "吳宗憲",
+      "hit": false,
+      "official_winner_probability": 0.4805,
+      "poll_questions": 0,
+      "forecast_margin_pp": -1.264758950000001,
+      "actual_margin_pp": 9.414647271778485,
+      "margin_error_pp": -10.679406221778486,
+      "pair_vote_mass_error_pp": -0.46633903085297634,
+      "within_pair_split_error_pp": -10.213067190925509,
+      "outside_pair_share_error_pp": 11.458871415004396,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "吳宗憲",
+          "hit": false,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "吳宗憲",
+          "hit": false,
+          "mae_change_pp": -0.31203937864518494
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "吳宗憲",
+          "hit": false,
+          "mae_change_pp": 8.147905160000004
+        },
+        "no_candidate_residual_offset": {
+          "pick": "吳宗憲",
+          "hit": false,
+          "mae_change_pp": 0.013137500000000912
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "吳宗憲",
+          "hit": false,
+          "mae_change_pp": 0.0046710600000015035
+        }
+      }
+    },
+    {
+      "county": "雲林縣",
+      "winner": "劉建國",
+      "comparison_candidate": "張嘉郡",
+      "frozen_pick": "劉建國",
+      "hit": true,
+      "official_winner_probability": 0.5495,
+      "poll_questions": 0,
+      "forecast_margin_pp": 5.231889899999999,
+      "actual_margin_pp": 0.04772769282126177,
+      "margin_error_pp": 5.184162207178737,
+      "pair_vote_mass_error_pp": -0.154844759064202,
+      "within_pair_split_error_pp": 5.339006966242939,
+      "outside_pair_share_error_pp": 5.452654413204016,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "劉建國",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "劉建國",
+          "hit": true,
+          "mae_change_pp": 0.18031602500000155
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "劉建國",
+          "hit": true,
+          "mae_change_pp": 8.448062679488958
+        },
+        "no_candidate_residual_offset": {
+          "pick": "劉建國",
+          "hit": true,
+          "mae_change_pp": 0.018180524999999115
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "劉建國",
+          "hit": true,
+          "mae_change_pp": 0.016001249999999523
+        }
+      }
+    },
+    {
+      "county": "嘉義縣",
+      "winner": "蔡易餘",
+      "comparison_candidate": "吳品叡",
+      "frozen_pick": "蔡易餘",
+      "hit": true,
+      "official_winner_probability": 0.531,
+      "poll_questions": 0,
+      "forecast_margin_pp": 4.9133201,
+      "actual_margin_pp": 11.731257239029475,
+      "margin_error_pp": -6.817937139029475,
+      "pair_vote_mass_error_pp": 0.0,
+      "within_pair_split_error_pp": -6.817937139029475,
+      "outside_pair_share_error_pp": 0.0,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "蔡易餘",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "蔡易餘",
+          "hit": true,
+          "mae_change_pp": 0.9072529999999972
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "蔡易餘",
+          "hit": true,
+          "mae_change_pp": 0.9794254499999937
+        },
+        "no_candidate_residual_offset": {
+          "pick": "蔡易餘",
+          "hit": true,
+          "mae_change_pp": 0.1400595499999966
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "蔡易餘",
+          "hit": true,
+          "mae_change_pp": 0.19628114999999724
+        }
+      }
+    },
+    {
+      "county": "臺中市",
+      "winner": "何欣純",
+      "comparison_candidate": "江啟臣",
+      "frozen_pick": "何欣純",
+      "hit": true,
+      "official_winner_probability": 0.5315,
+      "poll_questions": 2,
+      "forecast_margin_pp": 1.824838199999995,
+      "actual_margin_pp": 2.2902692122372272,
+      "margin_error_pp": -0.46543101223723227,
+      "pair_vote_mass_error_pp": -0.0025322573179609744,
+      "within_pair_split_error_pp": -0.4628987549192715,
+      "outside_pair_share_error_pp": 0.12187069890237012,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "何欣純",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "江啟臣",
+          "hit": false,
+          "mae_change_pp": 1.718160066666662
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "何欣純",
+          "hit": true,
+          "mae_change_pp": 0.2950565955550448
+        },
+        "no_candidate_residual_offset": {
+          "pick": "何欣純",
+          "hit": true,
+          "mae_change_pp": -0.04701256666666506
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "何欣純",
+          "hit": true,
+          "mae_change_pp": -0.08141776666666815
+        }
+      }
+    },
+    {
+      "county": "新竹市",
+      "winner": "高虹安",
+      "comparison_candidate": "莊競程",
+      "frozen_pick": "高虹安",
+      "hit": true,
+      "official_winner_probability": 0.5465,
+      "poll_questions": 0,
+      "forecast_margin_pp": 6.407303200000008,
+      "actual_margin_pp": 17.744905311285258,
+      "margin_error_pp": -11.33760211128525,
+      "pair_vote_mass_error_pp": -0.2617130261893434,
+      "within_pair_split_error_pp": -11.075889085095906,
+      "outside_pair_share_error_pp": 2.093070071054342,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "高虹安",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "高虹安",
+          "hit": true,
+          "mae_change_pp": -0.4875312666666609
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "莊競程",
+          "hit": false,
+          "mae_change_pp": 11.401843066666665
+        },
+        "no_candidate_residual_offset": {
+          "pick": "高虹安",
+          "hit": true,
+          "mae_change_pp": -0.10870639999999554
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "高虹安",
+          "hit": true,
+          "mae_change_pp": 0.045184500000005734
+        }
+      }
+    },
+    {
+      "county": "新竹縣",
+      "winner": "鄭朝方",
+      "comparison_candidate": "徐欣瑩",
+      "frozen_pick": "徐欣瑩",
+      "hit": false,
+      "official_winner_probability": 0.3865,
+      "poll_questions": 0,
+      "forecast_margin_pp": -13.597522849999997,
+      "actual_margin_pp": 16.970173355653706,
+      "margin_error_pp": -30.567696205653704,
+      "pair_vote_mass_error_pp": -0.01515240865404271,
+      "within_pair_split_error_pp": -30.55254379699966,
+      "outside_pair_share_error_pp": 0.9128927322003619,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "徐欣瑩",
+          "hit": false,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "徐欣瑩",
+          "hit": false,
+          "mae_change_pp": -0.5242849666666647
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "鄭朝方",
+          "hit": true,
+          "mae_change_pp": -7.569703524484441
+        },
+        "no_candidate_residual_offset": {
+          "pick": "徐欣瑩",
+          "hit": false,
+          "mae_change_pp": -0.29458146666666707
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "徐欣瑩",
+          "hit": false,
+          "mae_change_pp": -4.046629099999997
+        }
+      }
+    },
+    {
+      "county": "金門縣",
+      "winner": "陳玉珍",
+      "comparison_candidate": "李文良",
+      "frozen_pick": "陳玉珍",
+      "hit": true,
+      "official_winner_probability": 0.891,
+      "poll_questions": 0,
+      "forecast_margin_pp": 55.814806749999995,
+      "actual_margin_pp": 34.22709101751442,
+      "margin_error_pp": 21.587715732485577,
+      "pair_vote_mass_error_pp": -14.960317667470434,
+      "within_pair_split_error_pp": 36.548033399956005,
+      "outside_pair_share_error_pp": 25.071302590340593,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "陳玉珍",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "陳玉珍",
+          "hit": true,
+          "mae_change_pp": 0.10349105714285844
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "陳玉珍",
+          "hit": true,
+          "mae_change_pp": 0.25059714887785844
+        },
+        "no_candidate_residual_offset": {
+          "pick": "陳玉珍",
+          "hit": true,
+          "mae_change_pp": -0.001233842857141454
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "陳玉珍",
+          "hit": true,
+          "mae_change_pp": -0.033671057142856675
+        }
+      }
+    },
+    {
+      "county": "屏東縣",
+      "winner": "周春米",
+      "comparison_candidate": "蘇清泉",
+      "frozen_pick": "周春米",
+      "hit": true,
+      "official_winner_probability": 0.529,
+      "poll_questions": 0,
+      "forecast_margin_pp": 4.853070300000006,
+      "actual_margin_pp": 22.91891548669757,
+      "margin_error_pp": -18.065845186697565,
+      "pair_vote_mass_error_pp": 0.0,
+      "within_pair_split_error_pp": -18.065845186697565,
+      "outside_pair_share_error_pp": 0.0,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "周春米",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "周春米",
+          "hit": true,
+          "mae_change_pp": 0.23385994999999937
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "蘇清泉",
+          "hit": false,
+          "mae_change_pp": 7.703285949999994
+        },
+        "no_candidate_residual_offset": {
+          "pick": "周春米",
+          "hit": true,
+          "mae_change_pp": 1.1706899000000028
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "周春米",
+          "hit": true,
+          "mae_change_pp": 1.882620400000004
+        }
+      }
+    },
+    {
+      "county": "高雄市",
+      "winner": "賴瑞隆",
+      "comparison_candidate": "柯志恩",
+      "frozen_pick": "賴瑞隆",
+      "hit": true,
+      "official_winner_probability": 0.6165,
+      "poll_questions": 6,
+      "forecast_margin_pp": 4.812438850000007,
+      "actual_margin_pp": 7.11011413291682,
+      "margin_error_pp": -2.2976752829168134,
+      "pair_vote_mass_error_pp": -0.34277604847928017,
+      "within_pair_split_error_pp": -1.9548992344375336,
+      "outside_pair_share_error_pp": 5.541370543232034,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "賴瑞隆",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "賴瑞隆",
+          "hit": true,
+          "mae_change_pp": -0.41851778000000084
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "賴瑞隆",
+          "hit": true,
+          "mae_change_pp": -0.6401482400000009
+        },
+        "no_candidate_residual_offset": {
+          "pick": "賴瑞隆",
+          "hit": true,
+          "mae_change_pp": -0.0006159999999995058
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "賴瑞隆",
+          "hit": true,
+          "mae_change_pp": -0.0017270000000024766
+        }
+      }
+    },
+    {
+      "county": "花蓮縣",
+      "winner": "游淑貞",
+      "comparison_candidate": "張峻",
+      "frozen_pick": "游淑貞",
+      "hit": true,
+      "official_winner_probability": 0.9435,
+      "poll_questions": 0,
+      "forecast_margin_pp": 67.2665398,
+      "actual_margin_pp": 0.21338657039365927,
+      "margin_error_pp": 67.05315322960635,
+      "pair_vote_mass_error_pp": 3.5526889791952905,
+      "within_pair_split_error_pp": 63.500464250411056,
+      "outside_pair_share_error_pp": -8.836489814003414,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "游淑貞",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "游淑貞",
+          "hit": true,
+          "mae_change_pp": -0.08249359999999939
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "游淑貞",
+          "hit": true,
+          "mae_change_pp": 4.222484249999997
+        },
+        "no_candidate_residual_offset": {
+          "pick": "游淑貞",
+          "hit": true,
+          "mae_change_pp": 0.028834799999998495
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "游淑貞",
+          "hit": true,
+          "mae_change_pp": 0.07689022499999965
+        }
+      }
+    },
+    {
+      "county": "新北市",
+      "winner": "李四川",
+      "comparison_candidate": "蘇巧慧",
+      "frozen_pick": "李四川",
+      "hit": true,
+      "official_winner_probability": 0.513,
+      "poll_questions": 9,
+      "forecast_margin_pp": 0.3259027999999944,
+      "actual_margin_pp": 2.967297343988939,
+      "margin_error_pp": -2.6413945439889446,
+      "pair_vote_mass_error_pp": -0.03509582711706553,
+      "within_pair_split_error_pp": -2.6062987168718794,
+      "outside_pair_share_error_pp": 2.115335820732824,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "李四川",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "李四川",
+          "hit": true,
+          "mae_change_pp": -1.3056119959926293
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "李四川",
+          "hit": true,
+          "mae_change_pp": -1.2600683353958066
+        },
+        "no_candidate_residual_offset": {
+          "pick": "李四川",
+          "hit": true,
+          "mae_change_pp": 0.03283269999999994
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "李四川",
+          "hit": true,
+          "mae_change_pp": 0.05306076666666604
+        }
+      }
+    },
+    {
+      "county": "基隆市",
+      "winner": "謝國樑",
+      "comparison_candidate": "童子瑋",
+      "frozen_pick": "謝國樑",
+      "hit": true,
+      "official_winner_probability": 0.5605,
+      "poll_questions": 0,
+      "forecast_margin_pp": 8.444816100000011,
+      "actual_margin_pp": 3.6556271003822403,
+      "margin_error_pp": 4.789188999617771,
+      "pair_vote_mass_error_pp": -0.2675671582112134,
+      "within_pair_split_error_pp": 5.056756157828984,
+      "outside_pair_share_error_pp": 4.239938665495998,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "謝國樑",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "謝國樑",
+          "hit": true,
+          "mae_change_pp": 0.5168012666666644
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "魏造文",
+          "hit": false,
+          "mae_change_pp": 31.070035721959417
+        },
+        "no_candidate_residual_offset": {
+          "pick": "謝國樑",
+          "hit": true,
+          "mae_change_pp": -0.20976644470725514
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "童子瑋",
+          "hit": false,
+          "mae_change_pp": -0.19811961137392142
+        }
+      }
+    },
+    {
+      "county": "嘉義市",
+      "winner": "王美惠",
+      "comparison_candidate": "張啓楷",
+      "frozen_pick": "張啓楷",
+      "hit": false,
+      "official_winner_probability": 0.429,
+      "poll_questions": 0,
+      "forecast_margin_pp": -8.515475150000007,
+      "actual_margin_pp": 11.02843536791977,
+      "margin_error_pp": -19.543910517919777,
+      "pair_vote_mass_error_pp": -0.06877195117178803,
+      "within_pair_split_error_pp": -19.47513856674799,
+      "outside_pair_share_error_pp": 7.241410714136009,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "張啓楷",
+          "hit": false,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "張啓楷",
+          "hit": false,
+          "mae_change_pp": -0.6996204000000024
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "張啓楷",
+          "hit": false,
+          "mae_change_pp": 5.102745119999997
+        },
+        "no_candidate_residual_offset": {
+          "pick": "張啓楷",
+          "hit": false,
+          "mae_change_pp": 0.03573277999999913
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "張啓楷",
+          "hit": false,
+          "mae_change_pp": 0.0020724199999984094
+        }
+      }
+    },
+    {
+      "county": "苗栗縣",
+      "winner": "鍾東錦",
+      "comparison_candidate": "陳品安",
+      "frozen_pick": "鍾東錦",
+      "hit": true,
+      "official_winner_probability": 0.5475,
+      "poll_questions": 0,
+      "forecast_margin_pp": 7.110012700000013,
+      "actual_margin_pp": 24.42383025409842,
+      "margin_error_pp": -17.313817554098407,
+      "pair_vote_mass_error_pp": 2.240614304163446e-15,
+      "within_pair_split_error_pp": -17.313817554098407,
+      "outside_pair_share_error_pp": -1.4210854715202004e-14,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "鍾東錦",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "鍾東錦",
+          "hit": true,
+          "mae_change_pp": 0.5235030000000087
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "鍾東錦",
+          "hit": true,
+          "mae_change_pp": -3.494613754098417
+        },
+        "no_candidate_residual_offset": {
+          "pick": "鍾東錦",
+          "hit": true,
+          "mae_change_pp": 1.6464753000000094
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "鍾東錦",
+          "hit": true,
+          "mae_change_pp": 2.6550406500000037
+        }
+      }
+    },
+    {
+      "county": "臺北市",
+      "winner": "蔣萬安",
+      "comparison_candidate": "沈伯洋",
+      "frozen_pick": "蔣萬安",
+      "hit": true,
+      "official_winner_probability": 0.581,
+      "poll_questions": 10,
+      "forecast_margin_pp": 2.736605599999997,
+      "actual_margin_pp": 8.049941969516112,
+      "margin_error_pp": -5.313336369516115,
+      "pair_vote_mass_error_pp": -1.1465064860388936,
+      "within_pair_split_error_pp": -4.166829883477222,
+      "outside_pair_share_error_pp": 19.878739649982123,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "蔣萬安",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "蔣萬安",
+          "hit": true,
+          "mae_change_pp": -1.2184395000000015
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "蔣萬安",
+          "hit": true,
+          "mae_change_pp": 11.431536533333333
+        },
+        "no_candidate_residual_offset": {
+          "pick": "蔣萬安",
+          "hit": true,
+          "mae_change_pp": -0.011735466666667804
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "蔣萬安",
+          "hit": true,
+          "mae_change_pp": -0.02348843333333317
+        }
+      }
+    },
+    {
+      "county": "桃園市",
+      "winner": "張善政",
+      "comparison_candidate": "黃世杰",
+      "frozen_pick": "張善政",
+      "hit": true,
+      "official_winner_probability": 0.5205,
+      "poll_questions": 0,
+      "forecast_margin_pp": 1.768277100000006,
+      "actual_margin_pp": 11.354304695554674,
+      "margin_error_pp": -9.586027595554668,
+      "pair_vote_mass_error_pp": 0.0,
+      "within_pair_split_error_pp": -9.586027595554668,
+      "outside_pair_share_error_pp": 0.0,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "張善政",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "張善政",
+          "hit": true,
+          "mae_change_pp": -2.2643257499999976
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "黃世杰",
+          "hit": false,
+          "mae_change_pp": 37.38237035
+        },
+        "no_candidate_residual_offset": {
+          "pick": "黃世杰",
+          "hit": false,
+          "mae_change_pp": 2.745516600000002
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "黃世杰",
+          "hit": false,
+          "mae_change_pp": 3.9462529000000046
+        }
+      }
+    },
+    {
+      "county": "南投縣",
+      "winner": "許淑華",
+      "comparison_candidate": "温世政",
+      "frozen_pick": "許淑華",
+      "hit": true,
+      "official_winner_probability": 0.546,
+      "poll_questions": 0,
+      "forecast_margin_pp": 5.6825284999999965,
+      "actual_margin_pp": 24.993103143862903,
+      "margin_error_pp": -19.310574643862907,
+      "pair_vote_mass_error_pp": 0.0,
+      "within_pair_split_error_pp": -19.310574643862907,
+      "outside_pair_share_error_pp": 0.0,
+      "ablation": {
+        "frozen_replay": {
+          "pick": "許淑華",
+          "hit": true,
+          "mae_change_pp": 0.0
+        },
+        "no_poll_likelihood_or_gate": {
+          "pick": "許淑華",
+          "hit": true,
+          "mae_change_pp": -1.9212187499999978
+        },
+        "replace_t3_with_previous_nonmajor_share": {
+          "pick": "温世政",
+          "hit": false,
+          "mae_change_pp": 32.71817675
+        },
+        "no_candidate_residual_offset": {
+          "pick": "許淑華",
+          "hit": true,
+          "mae_change_pp": 2.7321263999999914
+        },
+        "neutral_major_party_split_on_integrated_races": {
+          "pick": "温世政",
+          "hit": false,
+          "mae_change_pp": 5.655210650000008
+        }
+      }
+    }
+  ],
+  "input_json_lf_sha256": {
+    "error-attribution-v7.json": "7e4734ef7c88fb5b96ed582bf2cb82ba337ee445916953ced01784f96949647d",
+    "frozen-ablation-v7.json": "7768708dca3d857182d65d3569b95de97f96833620d4b74e835ef9ea710816ef"
+  }
+}

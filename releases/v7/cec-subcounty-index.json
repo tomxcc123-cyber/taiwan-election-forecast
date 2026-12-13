@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "observed_subcounty_archive",
+  "current_year": 2026,
+  "historical": {
+    "years": [
+      2014,
+      2018,
+      2022
+    ],
+    "station_rows": 48902,
+    "verified_county_years": 65,
+    "expected_county_years": 66,
+    "source": "cec-precincts/index.json"
+  },
+  "entries": [
+    {
+      "year": 2026,
+      "county": "新北市",
+      "county_code": "65000",
+      "level": "district",
+      "status": "official_table_reconciled_to_county",
+      "row_count": 29,
+      "path": "cec-2026-new-taipei-districts.json",
+      "source_url": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf"
+    }
+  ],
+  "coverage": {
+    "district_counties": 1,
+    "village_counties": 0,
+    "precinct_counties": 0,
+    "expected_counties": 22
+  },
+  "limitations": "2026 village and precinct rows unavailable in this release; historical rows never substituted. Election-year scoped aggregate records, not individual voter records."
+}

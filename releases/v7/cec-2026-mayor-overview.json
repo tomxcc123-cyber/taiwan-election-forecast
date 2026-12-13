@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "election_date": "2026-11-28",
+  "status": "aggregate_reconciled",
+  "scopes": {
+    "county_mayor": {
+      "scope": "election_type_aggregate",
+      "county_count": 16,
+      "counties": [
+        "南投縣",
+        "嘉義市",
+        "嘉義縣",
+        "基隆市",
+        "宜蘭縣",
+        "屏東縣",
+        "彰化縣",
+        "新竹市",
+        "新竹縣",
+        "澎湖縣",
+        "臺東縣",
+        "花蓮縣",
+        "苗栗縣",
+        "連江縣",
+        "金門縣",
+        "雲林縣"
+      ],
+      "source": {
+        "filename": "115年縣市長選舉.xlsx",
+        "sha256": "dbfab839f726bcc51b9924c406873bdeaca4266fdd99037844c5799079e5ecb7",
+        "bytes": 18509,
+        "sheet": "Sheet1",
+        "row": 3,
+        "row_label": "全國",
+        "acquisition": "user_upload"
+      },
+      "published_totals": {
+        "population": 6979804,
+        "electorate": 5913768,
+        "candidates": 58,
+        "candidates_male": 42,
+        "candidates_female": 16,
+        "elected": 16,
+        "elected_male": 8,
+        "elected_female": 8,
+        "ballots_cast": 3843481,
+        "valid_votes": 3761613,
+        "invalid_votes": 81868
+      },
+      "published_ratios": {
+        "electorate_share": "84.73%",
+        "turnout": "64.99%",
+        "elected_share": "27.59%"
+      },
+      "cross_checked_fields": [
+        "electorate",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes",
+        "candidates",
+        "elected"
+      ]
+    },
+    "municipal_mayor": {
+      "scope": "election_type_aggregate",
+      "county_count": 6,
+      "counties": [
+        "新北市",
+        "桃園市",
+        "臺中市",
+        "臺北市",
+        "臺南市",
+        "高雄市"
+      ],
+      "source": {
+        "filename": "115年直轄市長選舉.xlsx",
+        "sha256": "8bcac240a3881f0b19810ef23049f9a72079002c8edef30c702642f0259ef461",
+        "bytes": 18509,
+        "sheet": "Sheet1",
+        "row": 3,
+        "row_label": "全國",
+        "acquisition": "user_upload"
+      },
+      "published_totals": {
+        "population": 16224196,
+        "electorate": 13662260,
+        "candidates": 23,
+        "candidates_male": 18,
+        "candidates_female": 5,
+        "elected": 6,
+        "elected_male": 4,
+        "elected_female": 2,
+        "ballots_cast": 8886109,
+        "valid_votes": 8795343,
+        "invalid_votes": 90766
+      },
+      "published_ratios": {
+        "electorate_share": "84.21%",
+        "turnout": "65.04%",
+        "elected_share": "26.09%"
+      },
+      "cross_checked_fields": [
+        "electorate",
+        "ballots_cast",
+        "valid_votes",
+        "invalid_votes",
+        "candidates",
+        "elected"
+      ]
+    }
+  },
+  "combined": {
+    "electorate": 19576028,
+    "ballots_cast": 12729590,
+    "valid_votes": 12556956,
+    "invalid_votes": 172634,
+    "candidates": 81,
+    "elected": 22
+  },
+  "independent_county_profiles_added": 0
+}

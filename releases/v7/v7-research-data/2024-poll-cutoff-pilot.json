@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "election_date": "2024-01-13",
+  "scope": "single_cycle_research_pilot",
+  "polls_sha256": "1c05d8c116f5448cdf0ae41f0e58900c252c181cccb01185ba59217e234afe67",
+  "study_sha256": "dfab3e63f928063813ea55b92c223c0ca1089a107ade0d574ce1c430eb1bce10",
+  "recency_days": 28,
+  "fixed_poll_weight": 0.75,
+  "results": {
+    "presidential": {
+      "formal_roster": {
+        "announced_on": "2023-12-15",
+        "source_url": "https://web.cec.gov.tw/central/article/40713",
+        "keys": [
+          "柯文哲",
+          "賴清德",
+          "侯友宜"
+        ]
+      },
+      "actual_vote_shares_pp": {
+        "柯文哲": 26.459683903344438,
+        "賴清德": 40.05030720187538,
+        "侯友宜": 33.49000889478019
+      },
+      "denominator": "listed_poll_options_only",
+      "cutoffs": [
+        {
+          "days_before_election": 180,
+          "cutoff_at": "2023-07-17T23:59:59.999999+08:00",
+          "status": "before_formal_roster_announcement"
+        },
+        {
+          "days_before_election": 90,
+          "cutoff_at": "2023-10-15T23:59:59.999999+08:00",
+          "status": "before_formal_roster_announcement"
+        },
+        {
+          "days_before_election": 30,
+          "cutoff_at": "2023-12-14T23:59:59.999999+08:00",
+          "status": "before_formal_roster_announcement"
+        },
+        {
+          "days_before_election": 14,
+          "cutoff_at": "2023-12-30T23:59:59.999999+08:00",
+          "status": "scored",
+          "sources": [
+            {
+              "id": "tvbs-2023-12-30",
+              "published_by": "2023-12-30T23:59:59.999999+08:00"
+            },
+            {
+              "id": "tpof-2023-12-29",
+              "published_by": "2023-12-29T23:59:59.999999+08:00"
+            },
+            {
+              "id": "mnews-2023-12-27",
+              "published_by": "2023-12-27T09:30:00+08:00"
+            }
+          ],
+          "models": {
+            "previous_cycle": {
+              "vote_shares_pp": {
+                "柯文哲": 4.96305474194957,
+                "賴清德": 56.70858518023763,
+                "侯友宜": 38.3283600778128
+              },
+              "mae_pp": 14.331086107596578,
+              "rmse_pp": 15.947966774036054,
+              "leading_option": "賴清德"
+            },
+            "prior_cycle_mean": {
+              "vote_shares_pp": {
+                "柯文哲": 5.362560145430524,
+                "賴清德": 47.647470510383364,
+                "侯友宜": 46.989969344186115
+              },
+              "mae_pp": 14.064749171942612,
+              "rmse_pp": 15.111303201339057,
+              "leading_option": "賴清德"
+            },
+            "log_ratio": {
+              "vote_shares_pp": {
+                "柯文哲": 5.14179018731963,
+                "賴清德": 54.7402192136326,
+                "侯友宜": 40.11799059904776
+              },
+              "mae_pp": 14.211929144016533,
+              "rmse_pp": 15.429152589313999,
+              "leading_option": "賴清德"
+            },
+            "poll_mean": {
+              "vote_shares_pp": {
+                "柯文哲": 28.137084520695698,
+                "賴清德": 38.693228474851324,
+                "侯友宜": 33.169687004452975
+              },
+              "mae_pp": 1.1182670782341773,
+              "rmse_pp": 1.2593571926257228,
+              "leading_option": "賴清德"
+            },
+            "poll_and_history_fixed_mix": {
+              "vote_shares_pp": {
+                "柯文哲": 22.38826093735168,
+                "賴清德": 42.70497615954664,
+                "侯友宜": 34.90676290310167
+              },
+              "mae_pp": 2.7142819773285005,
+              "rmse_pp": 2.92295194184074,
+              "leading_option": "賴清德"
+            }
+          }
+        },
+        {
+          "days_before_election": 7,
+          "cutoff_at": "2024-01-06T23:59:59.999999+08:00",
+          "status": "scored",
+          "sources": [
+            {
+              "id": "tvbs-2024-01-01",
+              "published_by": "2024-01-01T21:09:00+08:00"
+            },
+            {
+              "id": "tpof-2023-12-29",
+              "published_by": "2023-12-29T23:59:59.999999+08:00"
+            },
+            {
+              "id": "mnews-2024-01-01",
+              "published_by": "2024-01-01T10:00:00+08:00"
+            }
+          ],
+          "models": {
+            "previous_cycle": {
+              "vote_shares_pp": {
+                "柯文哲": 4.96305474194957,
+                "賴清德": 56.70858518023763,
+                "侯友宜": 38.3283600778128
+              },
+              "mae_pp": 14.331086107596578,
+              "rmse_pp": 15.947966774036054,
+              "leading_option": "賴清德"
+            },
+            "prior_cycle_mean": {
+              "vote_shares_pp": {
+                "柯文哲": 5.362560145430524,
+                "賴清德": 47.647470510383364,
+                "侯友宜": 46.989969344186115
+              },
+              "mae_pp": 14.064749171942612,
+              "rmse_pp": 15.111303201339057,
+              "leading_option": "賴清德"
+            },
+            "log_ratio": {
+              "vote_shares_pp": {
+                "柯文哲": 5.14179018731963,
+                "賴清德": 54.7402192136326,
+                "侯友宜": 40.11799059904776
+              },
+              "mae_pp": 14.211929144016533,
+              "rmse_pp": 15.429152589313999,
+              "leading_option": "賴清德"
+            },
+            "poll_mean": {
+              "vote_shares_pp": {
+                "柯文哲": 27.866484705987688,
+                "賴清德": 39.761054818946164,
+                "侯友宜": 32.372460475066156
+              },
+              "mae_pp": 0.9378672017621659,
+              "rmse_pp": 1.0506616819498795,
+              "leading_option": "賴清德"
+            },
+            "poll_and_history_fixed_mix": {
+              "vote_shares_pp": {
+                "柯文哲": 22.185311076320673,
+                "賴清德": 43.50584591761777,
+                "侯友宜": 34.30884300606156
+              },
+              "mae_pp": 2.8495818846825087,
+              "rmse_pp": 3.2084004416630867,
+              "leading_option": "賴清德"
+            }
+          }
+        },
+        {
+          "days_before_election": 1,
+          "cutoff_at": "2024-01-12T23:59:59.999999+08:00",
+          "status": "scored",
+          "sources": [
+            {
+              "id": "tvbs-2024-01-01",
+              "published_by": "2024-01-01T21:09:00+08:00"
+            },
+            {
+              "id": "tpof-2023-12-29",
+              "published_by": "2023-12-29T23:59:59.999999+08:00"
+            },
+            {
+              "id": "mnews-2024-01-01",
+              "published_by": "2024-01-01T10:00:00+08:00"
+            }
+          ],
+          "models": {
+            "previous_cycle": {
+              "vote_shares_pp": {
+                "柯文哲": 4.96305474194957,
+                "賴清德": 56.70858518023763,
+                "侯友宜": 38.3283600778128
+              },
+              "mae_pp": 14.331086107596578,
+              "rmse_pp": 15.947966774036054,
+              "leading_option": "賴清德"
+            },
+            "prior_cycle_mean": {
+              "vote_shares_pp": {
+                "柯文哲": 5.362560145430524,
+                "賴清德": 47.647470510383364,
+                "侯友宜": 46.989969344186115
+              },
+              "mae_pp": 14.064749171942612,
+              "rmse_pp": 15.111303201339057,
+              "leading_option": "賴清德"
+            },
+            "log_ratio": {
+              "vote_shares_pp": {
+                "柯文哲": 5.14179018731963,
+                "賴清德": 54.7402192136326,
+                "侯友宜": 40.11799059904776
+              },
+              "mae_pp": 14.211929144016533,
+              "rmse_pp": 15.429152589313999,
+              "leading_option": "賴清德"
+            },
+            "poll_mean": {
+              "vote_shares_pp": {
+                "柯文哲": 27.866484705987688,
+                "賴清德": 39.761054818946164,
+                "侯友宜": 32.372460475066156
+              },
+              "mae_pp": 0.9378672017621659,
+              "rmse_pp": 1.0506616819498795,
+              "leading_option": "賴清德"
+            },
+            "poll_and_history_fixed_mix": {
+              "vote_shares_pp": {
+                "柯文哲": 22.185311076320673,
+                "賴清德": 43.50584591761777,
+                "侯友宜": 34.30884300606156
+              },
+              "mae_pp": 2.8495818846825087,
+              "rmse_pp": 3.2084004416630867,
+              "leading_option": "賴清德"
+            }
+          }
+        }
+      ]
+    },
+    "party_list": {
+      "formal_roster": {
+        "announced_on": "2024-01-02",
+        "source_url": "https://web.cec.gov.tw/api/file/e30838d7-1e87-487c-9444-a4c9815de31c.pdf",
+        "keys": [
+          "台灣民眾黨",
+          "民主進步黨",
+          "中國國民黨"
+        ]
+      },
+      "actual_vote_shares_pp": {
+        "台灣民眾黨": 23.778484714426153,
+        "民主進步黨": 38.9611592106608,
+        "中國國民黨": 37.26035607491305
+      },
+      "denominator": "listed_poll_options_only",
+      "cutoffs": [
+        {
+          "days_before_election": 180,
+          "cutoff_at": "2023-07-17T23:59:59.999999+08:00",
+          "status": "before_formal_roster_announcement"
+        },
+        {
+          "days_before_election": 90,
+          "cutoff_at": "2023-10-15T23:59:59.999999+08:00",
+          "status": "before_formal_roster_announcement"
+        },
+        {
+          "days_before_election": 30,
+          "cutoff_at": "2023-12-14T23:59:59.999999+08:00",
+          "status": "before_formal_roster_announcement"
+        },
+        {
+          "days_before_election": 14,
+          "cutoff_at": "2023-12-30T23:59:59.999999+08:00",
+          "status": "before_formal_roster_announcement"
+        },
+        {
+          "days_before_election": 7,
+          "cutoff_at": "2024-01-06T23:59:59.999999+08:00",
+          "status": "scored",
+          "sources": [
+            {
+              "id": "tpof-2023-12-29",
+              "published_by": "2023-12-29T23:59:59.999999+08:00"
+            },
+            {
+              "id": "mnews-2024-01-01",
+              "published_by": "2024-01-01T10:00:00+08:00"
+            }
+          ],
+          "models": {
+            "previous_cycle": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 14.2832626020234,
+                "民主進步黨": 43.25274366072488,
+                "中國國民黨": 42.46399373725171
+              },
+              "mae_pp": 6.330148074935164,
+              "rmse_pp": 6.724452517412437,
+              "leading_option": "民主進步黨"
+            },
+            "prior_cycle_mean": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 12.804927289050635,
+                "民主進步黨": 42.6723546128138,
+                "中國國民黨": 44.52271809813556
+              },
+              "mae_pp": 7.315704950250342,
+              "rmse_pp": 7.893749342302855,
+              "leading_option": "中國國民黨"
+            },
+            "log_ratio": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 13.747051886058495,
+                "民主進步黨": 44.97478178561744,
+                "中國國民黨": 41.27816632832406
+              },
+              "mae_pp": 6.687621885578434,
+              "rmse_pp": 7.139936981432797,
+              "leading_option": "民主進步黨"
+            },
+            "poll_mean": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 22.271960033882166,
+                "民主進步黨": 38.86131497431015,
+                "中國國民黨": 38.866724991807686
+              },
+              "mae_pp": 1.0709126112630964,
+              "rmse_pp": 1.2727930679920536,
+              "leading_option": "中國國民黨"
+            },
+            "poll_and_history_fixed_mix": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 20.140732996926246,
+                "民主進步黨": 40.38968167713697,
+                "中國國民黨": 39.469585325936784
+              },
+              "mae_pp": 2.425167811666602,
+              "rmse_pp": 2.591949580205317,
+              "leading_option": "民主進步黨"
+            }
+          }
+        },
+        {
+          "days_before_election": 1,
+          "cutoff_at": "2024-01-12T23:59:59.999999+08:00",
+          "status": "scored",
+          "sources": [
+            {
+              "id": "tpof-2023-12-29",
+              "published_by": "2023-12-29T23:59:59.999999+08:00"
+            },
+            {
+              "id": "mnews-2024-01-01",
+              "published_by": "2024-01-01T10:00:00+08:00"
+            }
+          ],
+          "models": {
+            "previous_cycle": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 14.2832626020234,
+                "民主進步黨": 43.25274366072488,
+                "中國國民黨": 42.46399373725171
+              },
+              "mae_pp": 6.330148074935164,
+              "rmse_pp": 6.724452517412437,
+              "leading_option": "民主進步黨"
+            },
+            "prior_cycle_mean": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 12.804927289050635,
+                "民主進步黨": 42.6723546128138,
+                "中國國民黨": 44.52271809813556
+              },
+              "mae_pp": 7.315704950250342,
+              "rmse_pp": 7.893749342302855,
+              "leading_option": "中國國民黨"
+            },
+            "log_ratio": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 13.747051886058495,
+                "民主進步黨": 44.97478178561744,
+                "中國國民黨": 41.27816632832406
+              },
+              "mae_pp": 6.687621885578434,
+              "rmse_pp": 7.139936981432797,
+              "leading_option": "民主進步黨"
+            },
+            "poll_mean": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 22.271960033882166,
+                "民主進步黨": 38.86131497431015,
+                "中國國民黨": 38.866724991807686
+              },
+              "mae_pp": 1.0709126112630964,
+              "rmse_pp": 1.2727930679920536,
+              "leading_option": "中國國民黨"
+            },
+            "poll_and_history_fixed_mix": {
+              "vote_shares_pp": {
+                "台灣民眾黨": 20.140732996926246,
+                "民主進步黨": 40.38968167713697,
+                "中國國民黨": 39.469585325936784
+              },
+              "mae_pp": 2.425167811666602,
+              "rmse_pp": 2.591949580205317,
+              "leading_option": "民主進步黨"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

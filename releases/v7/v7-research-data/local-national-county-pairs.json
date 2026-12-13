@@ -1,0 +1,1981 @@
+{
+  "schema_version": 1,
+  "scope": "descriptive_county_comparison_of_distinct_ballots",
+  "source_sha256": {
+    "candidate-history-cec.json": "54f0dd82d4b2f50dc533c3256f04379451a719b8f3e2c4219ad3bc5b2ed74715",
+    "elections/cec-history/presidential-counties.json": "1bbb16a1e74e0c6a1c892af190fe355d0e6c7ba10dcb3f23c6db64504a218508",
+    "elections/presidential-national-1996-2024.json": "5ef2cb31008399f9602270ca7fa9a1878f7147ed5fd85fd584ea989f36b707fe",
+    "cec-2026/workbooks/mayor/南投縣.json": "e168f82a54dc578279e82709fc9473eede1f0e6ed3eab9b0bb48c349cfd3b9dc",
+    "cec-2026/workbooks/mayor/嘉義市.json": "2e2a6e9310139da69052b5b361a07eb679395bef3c12ce1fd2114d7afd566335",
+    "cec-2026/workbooks/mayor/嘉義縣.json": "2de398bd6e95be7d457e1b6835cbe454017733224df258a1934563762f435055",
+    "cec-2026/workbooks/mayor/基隆市.json": "c6323dfc7e9ccfde42351d3902bd20c3927a83e99ba680c112919dfb45966265",
+    "cec-2026/workbooks/mayor/宜蘭縣.json": "dcd322bc98e0d6fad26fb66852d317c4213f5fc6127538502c3a5bb47aa27697",
+    "cec-2026/workbooks/mayor/屏東縣.json": "5225199a816b63a58ccdd58f1ff2999cf25dccb1bc0e4ac786b265e9de3ba617",
+    "cec-2026/workbooks/mayor/彰化縣.json": "1f0fee2ba4f616d2dd361b400bc8e46d7fb065eceab80fea886d6da57f3dbe5c",
+    "cec-2026/workbooks/mayor/新北市.json": "c38c53076df7750e5f074dd6e0ffc51bedc4130399be4a1315287e91484b545e",
+    "cec-2026/workbooks/mayor/新竹市.json": "9be6e72ced6b09bf95cedb4a657759a77ca21dc55624c733a13fc272357b1e93",
+    "cec-2026/workbooks/mayor/新竹縣.json": "a6aa610f3b50c000cab0db32197dbfd06c858ba4f65ea9503aabfbaca9f0aeee",
+    "cec-2026/workbooks/mayor/桃園市.json": "3c8f79e2fb18faaa543a94b61d53ac33ae0ebf21c58d0f49866ae8e12e803d3c",
+    "cec-2026/workbooks/mayor/澎湖縣.json": "0e9b5c8d2b26300fb74b85a5dcacad029ee02424a81022bd059489119c3e2922",
+    "cec-2026/workbooks/mayor/臺中市.json": "b35e037e061c243f275cbb0f329d0ddc8cafd1dce9f728fa626ea72daea465ed",
+    "cec-2026/workbooks/mayor/臺北市.json": "4f7cbdb573d53431fdf9d2c825fd6d9932f784e0535743c670fb7e96c28acea9",
+    "cec-2026/workbooks/mayor/臺南市.json": "4d7eb93506558e5928621f5e56acd5a64c430cd4f8f5dc23d709e491ddb5db47",
+    "cec-2026/workbooks/mayor/臺東縣.json": "1bccb3d629cccfffca438944ee59be57a594a7955cdacbbc9e32699f757ebd68",
+    "cec-2026/workbooks/mayor/花蓮縣.json": "d0398490cf7f713c0ece6729a2c4f95f3eb11601ad70fa6d5da00cf91bfaef43",
+    "cec-2026/workbooks/mayor/苗栗縣.json": "d5c0587583bc8b8a00a9a36f073447870c7d1c4ee681bcfe44eb9175a8734423",
+    "cec-2026/workbooks/mayor/連江縣.json": "5c90761293499a9c03670347825b11af30cd685c9bf4b0170be0113fb28e18ca",
+    "cec-2026/workbooks/mayor/金門縣.json": "5380eb31a674df8f93654c31acc1d157c319506915a752f037b66cdbae089dc3",
+    "cec-2026/workbooks/mayor/雲林縣.json": "4c9fd8e39330694599a598341520eb025022bbef7ea170d6c2c3927c78ad1eec",
+    "cec-2026/workbooks/mayor/高雄市.json": "a21a1bf7e985c634cdc12a95970f905dbb3bed9c16a5231236610c82b086f448"
+  },
+  "cycles": [
+    {
+      "local_year": 2014,
+      "earlier_presidential_year": 2012,
+      "counties": [
+        {
+          "county": "南投縣",
+          "local_valid_votes": 293080,
+          "earlier_presidential_valid_votes": 290506,
+          "local_share_pp": {
+            "KMT": 50.96253582639553,
+            "DPP": 49.03746417360448,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 54.62985273970244,
+            "DPP": 42.36642272448762,
+            "other": 3.0037245358099316
+          },
+          "local_minus_president_pp": {
+            "KMT": -3.6673169133069123,
+            "DPP": 6.671041449116856,
+            "other": -3.0037245358099316
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "嘉義市",
+          "local_valid_votes": 145302,
+          "earlier_presidential_valid_votes": 150288,
+          "local_share_pp": {
+            "KMT": 45.4969649419829,
+            "DPP": 51.40878996847944,
+            "other": 3.0942450895376528
+          },
+          "president_share_pp": {
+            "KMT": 46.267832428404134,
+            "DPP": 51.042664750346,
+            "other": 2.689502821249867
+          },
+          "local_minus_president_pp": {
+            "KMT": -0.7708674864212313,
+            "DPP": 0.36612521813344046,
+            "other": 0.4047422682877859
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "嘉義縣",
+          "local_valid_votes": 306526,
+          "earlier_presidential_valid_votes": 309773,
+          "local_share_pp": {
+            "KMT": 34.08780984321069,
+            "DPP": 63.09383217084358,
+            "other": 2.8183579859457275
+          },
+          "president_share_pp": {
+            "KMT": 39.043428575117915,
+            "DPP": 58.57934681202042,
+            "other": 2.377224612861676
+          },
+          "local_minus_president_pp": {
+            "KMT": -4.955618731907222,
+            "DPP": 4.514485358823158,
+            "other": 0.44113337308405143
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "基隆市",
+          "local_valid_votes": 190038,
+          "earlier_presidential_valid_votes": 216389,
+          "local_share_pp": {
+            "KMT": 27.467138151317105,
+            "DPP": 53.152527389258985,
+            "other": 19.380334459423903
+          },
+          "president_share_pp": {
+            "KMT": 59.28859600072093,
+            "DPP": 36.76804273784712,
+            "other": 3.943361261431958
+          },
+          "local_minus_president_pp": {
+            "KMT": -31.821457849403824,
+            "DPP": 16.384484651411867,
+            "other": 15.436973197991945
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "宜蘭縣",
+          "local_valid_votes": 250573,
+          "earlier_presidential_valid_votes": 257304,
+          "local_share_pp": {
+            "KMT": 36.04538397991803,
+            "DPP": 63.954616020081964,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 44.886981935764695,
+            "DPP": 52.527749277119675,
+            "other": 2.5852687871156297
+          },
+          "local_minus_president_pp": {
+            "KMT": -8.841597955846666,
+            "DPP": 11.42686674296229,
+            "other": -2.5852687871156297
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "屏東縣",
+          "local_valid_votes": 490980,
+          "earlier_presidential_valid_votes": 492855,
+          "local_share_pp": {
+            "KMT": 37.07421890912053,
+            "DPP": 62.92578109087946,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 42.92763591725761,
+            "DPP": 55.13223970539002,
+            "other": 1.9401243773523653
+          },
+          "local_minus_president_pp": {
+            "KMT": -5.853417008137079,
+            "DPP": 7.793541385489441,
+            "other": -1.9401243773523653
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "彰化縣",
+          "local_valid_votes": 719410,
+          "earlier_presidential_valid_votes": 731440,
+          "local_share_pp": {
+            "KMT": 39.57937754548866,
+            "DPP": 53.71137459862943,
+            "other": 6.709247855881903
+          },
+          "president_share_pp": {
+            "KMT": 50.58077217543476,
+            "DPP": 46.493082139341574,
+            "other": 2.926145685223668
+          },
+          "local_minus_president_pp": {
+            "KMT": -11.001394629946098,
+            "DPP": 7.218292459287859,
+            "other": 3.7831021706582346
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新北市",
+          "local_valid_votes": 1916283,
+          "earlier_presidential_valid_votes": 2318493,
+          "local_share_pp": {
+            "KMT": 50.06055994860884,
+            "DPP": 48.78058199128208,
+            "other": 1.1588580601090759
+          },
+          "president_share_pp": {
+            "KMT": 53.72770157166747,
+            "DPP": 43.45715083030227,
+            "other": 2.8151475980302725
+          },
+          "local_minus_president_pp": {
+            "KMT": -3.667141623058626,
+            "DPP": 5.323431160979808,
+            "other": -1.6562895379211966
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新竹市",
+          "local_valid_votes": 199637,
+          "earlier_presidential_valid_votes": 234576,
+          "local_share_pp": {
+            "KMT": 37.85069901871898,
+            "DPP": 38.358620896927924,
+            "other": 23.7906800843531
+          },
+          "president_share_pp": {
+            "KMT": 57.43469067594298,
+            "DPP": 39.48912079667144,
+            "other": 3.0761885273855807
+          },
+          "local_minus_president_pp": {
+            "KMT": -19.583991657224004,
+            "DPP": -1.1304998997435192,
+            "other": 20.714491556967516
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新竹縣",
+          "local_valid_votes": 264821,
+          "earlier_presidential_valid_votes": 290137,
+          "local_share_pp": {
+            "KMT": 46.94076376118208,
+            "DPP": 0.0,
+            "other": 53.05923623881792
+          },
+          "president_share_pp": {
+            "KMT": 65.76100256085918,
+            "DPP": 30.93056039043624,
+            "other": 3.3084370487045773
+          },
+          "local_minus_president_pp": {
+            "KMT": -18.8202387996771,
+            "DPP": -30.93056039043624,
+            "other": 49.75079919011334
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "桃園市",
+          "local_valid_votes": 965490,
+          "earlier_presidential_valid_votes": 1117386,
+          "local_share_pp": {
+            "KMT": 47.96869983117381,
+            "DPP": 51.00146039834696,
+            "other": 1.0298397704792386
+          },
+          "president_share_pp": {
+            "KMT": 57.200555582403936,
+            "DPP": 39.85265610988504,
+            "other": 2.946788307711033
+          },
+          "local_minus_president_pp": {
+            "KMT": -9.231855751230128,
+            "DPP": 11.148804288461918,
+            "other": -1.9169485372317943
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "澎湖縣",
+          "local_valid_votes": 52697,
+          "earlier_presidential_valid_votes": 45378,
+          "local_share_pp": {
+            "KMT": 44.65719111144847,
+            "DPP": 55.34280888855153,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 49.75759178456521,
+            "DPP": 45.654281810568996,
+            "other": 4.588126404865793
+          },
+          "local_minus_president_pp": {
+            "KMT": -5.100400673116738,
+            "DPP": 9.688527077982535,
+            "other": -4.588126404865793
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺中市",
+          "local_valid_votes": 1484815,
+          "earlier_presidential_valid_votes": 1519100,
+          "local_share_pp": {
+            "KMT": 42.936729491552825,
+            "DPP": 57.06327050844718,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 52.15811993943783,
+            "DPP": 44.68013955631624,
+            "other": 3.161740504245935
+          },
+          "local_minus_president_pp": {
+            "KMT": -9.221390447885007,
+            "DPP": 12.38313095213094,
+            "other": -3.161740504245935
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺北市",
+          "local_valid_votes": 1494046,
+          "earlier_presidential_valid_votes": 1604730,
+          "local_share_pp": {
+            "KMT": 40.82417810428862,
+            "DPP": 0.0,
+            "other": 59.17582189571138
+          },
+          "president_share_pp": {
+            "KMT": 57.87372330547817,
+            "DPP": 39.5434122874253,
+            "other": 2.582864407096521
+          },
+          "local_minus_president_pp": {
+            "KMT": -17.049545201189552,
+            "DPP": -39.5434122874253,
+            "other": 56.59295748861486
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "臺南市",
+          "local_valid_votes": 976093,
+          "earlier_presidential_valid_votes": 1093572,
+          "local_share_pp": {
+            "KMT": 27.101515941616217,
+            "DPP": 72.89848405838379,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 39.80295764705022,
+            "DPP": 57.722033848708634,
+            "other": 2.4750085042411474
+          },
+          "local_minus_president_pp": {
+            "KMT": -12.701441705434004,
+            "DPP": 15.176450209675153,
+            "other": -2.4750085042411474
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺東縣",
+          "local_valid_votes": 118132,
+          "earlier_presidential_valid_votes": 109553,
+          "local_share_pp": {
+            "KMT": 54.40693461551484,
+            "DPP": 45.59306538448516,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 66.47284875813533,
+            "DPP": 30.503044188657547,
+            "other": 3.0241070532071235
+          },
+          "local_minus_president_pp": {
+            "KMT": -12.065914142620485,
+            "DPP": 15.09002119582761,
+            "other": -3.0241070532071235
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "花蓮縣",
+          "local_valid_votes": 157529,
+          "earlier_presidential_valid_votes": 169019,
+          "local_share_pp": {
+            "KMT": 27.61650235829593,
+            "DPP": 0.0,
+            "other": 72.38349764170407
+          },
+          "president_share_pp": {
+            "KMT": 70.29683053384531,
+            "DPP": 25.94087055301475,
+            "other": 3.7622989131399427
+          },
+          "local_minus_president_pp": {
+            "KMT": -42.68032817554938,
+            "DPP": -25.94087055301475,
+            "other": 68.62119872856412
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "苗栗縣",
+          "local_valid_votes": 316663,
+          "earlier_presidential_valid_votes": 322961,
+          "local_share_pp": {
+            "KMT": 46.59432898696721,
+            "DPP": 28.370223234163767,
+            "other": 25.03544777886902
+          },
+          "president_share_pp": {
+            "KMT": 63.846718334411904,
+            "DPP": 33.181715439325494,
+            "other": 2.9715662262626137
+          },
+          "local_minus_president_pp": {
+            "KMT": -17.25238934744469,
+            "DPP": -4.811492205161727,
+            "other": 22.063881552606407
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "連江縣",
+          "local_valid_votes": 6619,
+          "earlier_presidential_valid_votes": 5204,
+          "local_share_pp": {
+            "KMT": 100.0,
+            "DPP": 0.0,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 86.6064565718678,
+            "DPP": 8.03228285933897,
+            "other": 5.361260568793236
+          },
+          "local_minus_president_pp": {
+            "KMT": 13.393543428132205,
+            "DPP": -8.03228285933897,
+            "other": -5.361260568793236
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "金門縣",
+          "local_valid_votes": 45416,
+          "earlier_presidential_valid_votes": 38859,
+          "local_share_pp": {
+            "KMT": 33.349480359344724,
+            "DPP": 0.0,
+            "other": 66.65051964065528
+          },
+          "president_share_pp": {
+            "KMT": 89.23544095318974,
+            "DPP": 8.216886692915413,
+            "other": 2.5476723538948507
+          },
+          "local_minus_president_pp": {
+            "KMT": -55.88596059384501,
+            "DPP": -8.216886692915413,
+            "other": 64.10284728676042
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "雲林縣",
+          "local_valid_votes": 408762,
+          "earlier_presidential_valid_votes": 383694,
+          "local_share_pp": {
+            "KMT": 43.02307944476248,
+            "DPP": 56.97692055523752,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 41.67148821717306,
+            "DPP": 55.81035929673125,
+            "other": 2.5181524860956905
+          },
+          "local_minus_president_pp": {
+            "KMT": 1.3515912275894237,
+            "DPP": 1.1665612585062703,
+            "other": -2.5181524860956905
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "高雄市",
+          "local_valid_votes": 1458872,
+          "earlier_presidential_valid_votes": 1653088,
+          "local_share_pp": {
+            "KMT": 30.890098651560933,
+            "DPP": 68.0868506627038,
+            "other": 1.0230506857352804
+          },
+          "president_share_pp": {
+            "KMT": 44.18766575040167,
+            "DPP": 53.42474205849901,
+            "other": 2.3875921910993245
+          },
+          "local_minus_president_pp": {
+            "KMT": -13.297567098840737,
+            "DPP": 14.66210860420479,
+            "other": -1.3645415053640442
+          },
+          "both_major_parties_on_local_ballot": true
+        }
+      ],
+      "county_count": 22,
+      "matched_both_major_on_local_ballot": 17,
+      "metrics": {
+        "KMT": {
+          "county_equal_mae_pp": 14.464316838536641,
+          "county_equal_mean_gap_pp": -13.123850051652857,
+          "county_pearson_r": 0.46464207736869934
+        },
+        "DPP": {
+          "county_equal_mae_pp": 11.709994404592265,
+          "county_equal_mean_gap_pp": 0.9276303238617281,
+          "county_pearson_r": 0.8349450035401886
+        },
+        "other": {
+          "county_equal_mae_pp": 15.250337255267844,
+          "county_equal_mean_gap_pp": 12.196219727791128,
+          "county_pearson_r": 0.04222644516696426
+        }
+      }
+    },
+    {
+      "local_year": 2018,
+      "earlier_presidential_year": 2016,
+      "counties": [
+        {
+          "county": "南投縣",
+          "local_valid_votes": 292845,
+          "earlier_presidential_valid_votes": 260576,
+          "local_share_pp": {
+            "KMT": 66.71959569055302,
+            "DPP": 33.28040430944698,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 32.08430553849932,
+            "DPP": 52.2319783863441,
+            "other": 15.683716075156577
+          },
+          "local_minus_president_pp": {
+            "KMT": 34.6352901520537,
+            "DPP": -18.951574076897124,
+            "other": -15.683716075156577
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "嘉義市",
+          "local_valid_votes": 142208,
+          "earlier_presidential_valid_votes": 138891,
+          "local_share_pp": {
+            "KMT": 41.17771152115212,
+            "DPP": 39.55895589558956,
+            "other": 19.263332583258325
+          },
+          "president_share_pp": {
+            "KMT": 27.951415138489892,
+            "DPP": 59.86205009683852,
+            "other": 12.186534764671576
+          },
+          "local_minus_president_pp": {
+            "KMT": 13.226296382662227,
+            "DPP": -20.30309420124896,
+            "other": 7.0767978185867495
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "嘉義縣",
+          "local_valid_votes": 285147,
+          "earlier_presidential_valid_votes": 279807,
+          "local_share_pp": {
+            "KMT": 29.54370903428758,
+            "DPP": 50.95196512675918,
+            "other": 19.50432583895324
+          },
+          "president_share_pp": {
+            "KMT": 23.38218843702981,
+            "DPP": 65.37113081516904,
+            "other": 11.246680747801163
+          },
+          "local_minus_president_pp": {
+            "KMT": 6.16152059725777,
+            "DPP": -14.419165688409862,
+            "other": 8.257645091152076
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "基隆市",
+          "local_valid_votes": 188696,
+          "earlier_presidential_valid_votes": 193714,
+          "local_share_pp": {
+            "KMT": 45.85629796074109,
+            "DPP": 54.14370203925891,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 35.28758891974767,
+            "DPP": 48.21644279711327,
+            "other": 16.495968283139064
+          },
+          "local_minus_president_pp": {
+            "KMT": 10.568709040993419,
+            "DPP": 5.927259242145645,
+            "other": -16.495968283139064
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "宜蘭縣",
+          "local_valid_votes": 250121,
+          "earlier_presidential_valid_votes": 233302,
+          "local_share_pp": {
+            "KMT": 49.48285030045458,
+            "DPP": 38.2250990520588,
+            "other": 12.292050647486615
+          },
+          "president_share_pp": {
+            "KMT": 25.38169411320949,
+            "DPP": 62.06462010612853,
+            "other": 12.553685780661974
+          },
+          "local_minus_president_pp": {
+            "KMT": 24.10115618724509,
+            "DPP": -23.839521054069728,
+            "other": -0.2616351331753588
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "屏東縣",
+          "local_valid_votes": 470146,
+          "earlier_presidential_valid_votes": 449356,
+          "local_share_pp": {
+            "KMT": 42.01205582946574,
+            "DPP": 55.899444002501355,
+            "other": 2.0885001680329087
+          },
+          "president_share_pp": {
+            "KMT": 26.992184370521365,
+            "DPP": 63.490194856639285,
+            "other": 9.517620772839352
+          },
+          "local_minus_president_pp": {
+            "KMT": 15.019871458944372,
+            "DPP": -7.59075085413793,
+            "other": -7.429120604806444
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "彰化縣",
+          "local_valid_votes": 710419,
+          "earlier_presidential_valid_votes": 670660,
+          "local_share_pp": {
+            "KMT": 53.179180173953675,
+            "DPP": 39.873511265886755,
+            "other": 6.947308560159568
+          },
+          "president_share_pp": {
+            "KMT": 28.795067545403036,
+            "DPP": 56.472131929740854,
+            "other": 14.732800524856113
+          },
+          "local_minus_president_pp": {
+            "KMT": 24.38411262855064,
+            "DPP": -16.5986206638541,
+            "other": -7.785491964696545
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新北市",
+          "local_valid_votes": 2038822,
+          "earlier_presidential_valid_votes": 2127748,
+          "local_share_pp": {
+            "KMT": 57.147215401834984,
+            "DPP": 42.852784598165016,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 33.33919242316289,
+            "DPP": 54.79445874229467,
+            "other": 11.866348834542437
+          },
+          "local_minus_president_pp": {
+            "KMT": 23.808022978672092,
+            "DPP": -11.941674144129657,
+            "other": -11.866348834542437
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新竹市",
+          "local_valid_votes": 217103,
+          "earlier_presidential_valid_votes": 221355,
+          "local_share_pp": {
+            "KMT": 27.870642045480714,
+            "DPP": 49.56725609503324,
+            "other": 22.56210185948605
+          },
+          "president_share_pp": {
+            "KMT": 32.42348264100653,
+            "DPP": 51.22360009938786,
+            "other": 16.35291725960561
+          },
+          "local_minus_president_pp": {
+            "KMT": -4.552840595525815,
+            "DPP": -1.6563440043546223,
+            "other": 6.209184599880437
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新竹縣",
+          "local_valid_votes": 282405,
+          "earlier_presidential_valid_votes": 268136,
+          "local_share_pp": {
+            "KMT": 38.19939448664152,
+            "DPP": 27.68010481400825,
+            "other": 34.120500699350224
+          },
+          "president_share_pp": {
+            "KMT": 35.28172270787958,
+            "DPP": 42.52431601873676,
+            "other": 22.193961273383657
+          },
+          "local_minus_president_pp": {
+            "KMT": 2.9176717787619424,
+            "DPP": -14.844211204728513,
+            "other": 11.926539425966567
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "桃園市",
+          "local_valid_votes": 1033149,
+          "earlier_presidential_valid_votes": 1073104,
+          "local_share_pp": {
+            "KMT": 39.416773379251204,
+            "DPP": 53.460827044308225,
+            "other": 7.122399576440571
+          },
+          "president_share_pp": {
+            "KMT": 34.38744054630306,
+            "DPP": 51.02702068019502,
+            "other": 14.585538773501916
+          },
+          "local_minus_president_pp": {
+            "KMT": 5.029332832948143,
+            "DPP": 2.4338063641132024,
+            "other": -7.463139197061345
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "澎湖縣",
+          "local_valid_votes": 52915,
+          "earlier_presidential_valid_votes": 42623,
+          "local_share_pp": {
+            "KMT": 38.8736653122933,
+            "DPP": 32.782764811490125,
+            "other": 28.343569876216574
+          },
+          "president_share_pp": {
+            "KMT": 29.477042911104334,
+            "DPP": 50.81294136968304,
+            "other": 19.71001571921263
+          },
+          "local_minus_president_pp": {
+            "KMT": 9.396622401188964,
+            "DPP": -18.030176558192913,
+            "other": 8.633554157003942
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺中市",
+          "local_valid_votes": 1463770,
+          "earlier_presidential_valid_votes": 1442096,
+          "local_share_pp": {
+            "KMT": 56.56599055862601,
+            "DPP": 42.34647519760618,
+            "other": 1.087534243767805
+          },
+          "president_share_pp": {
+            "KMT": 29.818056495545374,
+            "DPP": 55.00888983812451,
+            "other": 15.17305366633012
+          },
+          "local_minus_president_pp": {
+            "KMT": 26.74793406308064,
+            "DPP": -12.662414640518328,
+            "other": -14.085519422562314
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺北市",
+          "local_valid_votes": 1413870,
+          "earlier_presidential_valid_votes": 1457678,
+          "local_share_pp": {
+            "KMT": 40.81676533203194,
+            "DPP": 17.281786868665435,
+            "other": 41.90144779930262
+          },
+          "president_share_pp": {
+            "KMT": 37.490515738043655,
+            "DPP": 51.95818280854893,
+            "other": 10.551301453407405
+          },
+          "local_minus_president_pp": {
+            "KMT": 3.326249593988287,
+            "DPP": -34.6763959398835,
+            "other": 31.35014634589522
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺南市",
+          "local_valid_votes": 966670,
+          "earlier_presidential_valid_votes": 993236,
+          "local_share_pp": {
+            "KMT": 32.36616425460602,
+            "DPP": 38.01897234837121,
+            "other": 29.614863397022766
+          },
+          "president_share_pp": {
+            "KMT": 22.068873862808033,
+            "DPP": 67.51748829079897,
+            "other": 10.413637846393001
+          },
+          "local_minus_president_pp": {
+            "KMT": 10.297290391797986,
+            "DPP": -29.49851594242776,
+            "other": 19.201225550629765
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺東縣",
+          "local_valid_votes": 119518,
+          "earlier_presidential_valid_votes": 97663,
+          "local_share_pp": {
+            "KMT": 59.05135628106226,
+            "DPP": 37.0354256262655,
+            "other": 3.9132180926722335
+          },
+          "president_share_pp": {
+            "KMT": 44.62385959882453,
+            "DPP": 38.41475277228838,
+            "other": 16.961387628887092
+          },
+          "local_minus_president_pp": {
+            "KMT": 14.42749668223773,
+            "DPP": -1.3793271460228809,
+            "other": -13.048169536214859
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "花蓮縣",
+          "local_valid_votes": 169596,
+          "earlier_presidential_valid_votes": 154843,
+          "local_share_pp": {
+            "KMT": 71.52114436661242,
+            "DPP": 25.872662091087058,
+            "other": 2.606193542300526
+          },
+          "president_share_pp": {
+            "KMT": 47.72188603940766,
+            "DPP": 36.939351472136295,
+            "other": 15.338762488456048
+          },
+          "local_minus_president_pp": {
+            "KMT": 23.79925832720476,
+            "DPP": -11.066689381049237,
+            "other": -12.732568946155522
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "苗栗縣",
+          "local_valid_votes": 304370,
+          "earlier_presidential_valid_votes": 287028,
+          "local_share_pp": {
+            "KMT": 57.744192923087034,
+            "DPP": 0.0,
+            "other": 42.255807076912966
+          },
+          "president_share_pp": {
+            "KMT": 37.549995122427084,
+            "DPP": 45.452360048497006,
+            "other": 16.99764482907591
+          },
+          "local_minus_president_pp": {
+            "KMT": 20.19419780065995,
+            "DPP": -45.452360048497006,
+            "other": 25.258162247837056
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "連江縣",
+          "local_valid_votes": 7408,
+          "earlier_presidential_valid_votes": 4468,
+          "local_share_pp": {
+            "KMT": 65.6182505399568,
+            "DPP": 0.0,
+            "other": 34.381749460043196
+          },
+          "president_share_pp": {
+            "KMT": 68.59892569382275,
+            "DPP": 16.53983885407341,
+            "other": 14.861235452103848
+          },
+          "local_minus_president_pp": {
+            "KMT": -2.9806751538659455,
+            "DPP": -16.53983885407341,
+            "other": 19.520514007939347
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "金門縣",
+          "local_valid_votes": 49229,
+          "earlier_presidential_valid_votes": 36805,
+          "local_share_pp": {
+            "KMT": 47.77671697576631,
+            "DPP": 0.0,
+            "other": 52.22328302423368
+          },
+          "president_share_pp": {
+            "KMT": 66.09699769053118,
+            "DPP": 18.002988724358104,
+            "other": 15.90001358511072
+          },
+          "local_minus_president_pp": {
+            "KMT": -18.32028071476487,
+            "DPP": -18.002988724358104,
+            "other": 36.32326943912296
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "雲林縣",
+          "local_valid_votes": 391519,
+          "earlier_presidential_valid_votes": 345125,
+          "local_share_pp": {
+            "KMT": 53.833913552088156,
+            "DPP": 41.715727716917954,
+            "other": 4.450358730993898
+          },
+          "president_share_pp": {
+            "KMT": 24.932126041289386,
+            "DPP": 63.40948931546541,
+            "other": 11.658384643245201
+          },
+          "local_minus_president_pp": {
+            "KMT": 28.90178751079877,
+            "DPP": -21.693761598547454,
+            "other": -7.208025912251303
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "高雄市",
+          "local_valid_votes": 1656907,
+          "earlier_presidential_valid_votes": 1506756,
+          "local_share_pp": {
+            "KMT": 53.868141060421614,
+            "DPP": 44.79666028328687,
+            "other": 1.335198656291512
+          },
+          "president_share_pp": {
+            "KMT": 26.00440947306664,
+            "DPP": 63.39234753337634,
+            "other": 10.60324299355702
+          },
+          "local_minus_president_pp": {
+            "KMT": 27.863731587354973,
+            "DPP": -18.59568725008947,
+            "other": -9.268044337265508
+          },
+          "both_major_parties_on_local_ballot": true
+        }
+      ],
+      "county_count": 22,
+      "matched_both_major_on_local_ballot": 19,
+      "metrics": {
+        "KMT": {
+          "county_equal_mae_pp": 15.939106766389004,
+          "county_equal_mean_gap_pp": 13.588761633283855,
+          "county_pearson_r": 0.43112466750150297
+        },
+        "DPP": {
+          "county_equal_mae_pp": 16.64109898098861,
+          "county_equal_mean_gap_pp": -15.88100210769235,
+          "county_pearson_r": 0.7267986076201923
+        },
+        "other": {
+          "county_equal_mae_pp": 13.503853951410973,
+          "county_equal_mean_gap_pp": 2.292240474408493,
+          "county_pearson_r": 0.23944647379355405
+        }
+      }
+    },
+    {
+      "local_year": 2022,
+      "earlier_presidential_year": 2020,
+      "counties": [
+        {
+          "county": "南投縣",
+          "local_valid_votes": 275499,
+          "earlier_presidential_valid_votes": 299152,
+          "local_share_pp": {
+            "KMT": 55.9914918021481,
+            "DPP": 42.82883059466641,
+            "other": 1.1796776031854925
+          },
+          "president_share_pp": {
+            "KMT": 44.72341819543242,
+            "DPP": 50.82566721934,
+            "other": 4.450914585227577
+          },
+          "local_minus_president_pp": {
+            "KMT": 11.268073606715674,
+            "DPP": -7.996836624673591,
+            "other": -3.271236982042084
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "嘉義市",
+          "local_valid_votes": 93813,
+          "earlier_presidential_valid_votes": 161738,
+          "local_share_pp": {
+            "KMT": 63.82271113811518,
+            "DPP": 34.95251191199514,
+            "other": 1.2247769498896741
+          },
+          "president_share_pp": {
+            "KMT": 34.790216275705156,
+            "DPP": 61.37395046309464,
+            "other": 3.8358332612002126
+          },
+          "local_minus_president_pp": {
+            "KMT": 29.032494862410026,
+            "DPP": -26.4214385510995,
+            "other": -2.6110563113105387
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "嘉義縣",
+          "local_valid_votes": 273294,
+          "earlier_presidential_valid_votes": 307290,
+          "local_share_pp": {
+            "KMT": 37.145711212101254,
+            "DPP": 62.854288787898746,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 32.155293045657196,
+            "DPP": 64.22011780402876,
+            "other": 3.6245891503140357
+          },
+          "local_minus_president_pp": {
+            "KMT": 4.990418166444059,
+            "DPP": -1.3658290161300144,
+            "other": -3.6245891503140357
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "基隆市",
+          "local_valid_votes": 182893,
+          "earlier_presidential_valid_votes": 226204,
+          "local_share_pp": {
+            "KMT": 52.91837303778713,
+            "DPP": 39.01406833503743,
+            "other": 8.067558627175453
+          },
+          "president_share_pp": {
+            "KMT": 43.924952697565026,
+            "DPP": 50.824034941910845,
+            "other": 5.251012360524129
+          },
+          "local_minus_president_pp": {
+            "KMT": 8.993420340222102,
+            "DPP": -11.809966606873417,
+            "other": 2.816546266651324
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "宜蘭縣",
+          "local_valid_votes": 235281,
+          "earlier_presidential_valid_votes": 274406,
+          "local_share_pp": {
+            "KMT": 50.756754689073915,
+            "DPP": 41.13336818527633,
+            "other": 8.109877125649755
+          },
+          "president_share_pp": {
+            "KMT": 32.80176089444108,
+            "DPP": 63.284694941072715,
+            "other": 3.913544164486199
+          },
+          "local_minus_president_pp": {
+            "KMT": 17.954993794632834,
+            "DPP": -22.151326755796383,
+            "other": 4.196332961163556
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "屏東縣",
+          "local_valid_votes": 443153,
+          "earlier_presidential_valid_votes": 511050,
+          "local_share_pp": {
+            "KMT": 46.58887562534836,
+            "DPP": 49.08846380369759,
+            "other": 4.322660570954049
+          },
+          "president_share_pp": {
+            "KMT": 35.09500048918893,
+            "DPP": 62.161432345171704,
+            "other": 2.74356716563937
+          },
+          "local_minus_president_pp": {
+            "KMT": 11.493875136159431,
+            "DPP": -13.072968541474111,
+            "other": 1.5790934053146795
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "彰化縣",
+          "local_valid_votes": 650424,
+          "earlier_presidential_valid_votes": 763231,
+          "local_share_pp": {
+            "KMT": 56.752672103120425,
+            "DPP": 41.94448544334157,
+            "other": 1.3028424535379997
+          },
+          "president_share_pp": {
+            "KMT": 38.2367854555174,
+            "DPP": 57.169585616936416,
+            "other": 4.593628927546182
+          },
+          "local_minus_president_pp": {
+            "KMT": 18.515886647603025,
+            "DPP": -15.225100173594846,
+            "other": -3.2907864740081822
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新北市",
+          "local_valid_votes": 1846531,
+          "earlier_presidential_valid_votes": 2466187,
+          "local_share_pp": {
+            "KMT": 62.41731116347356,
+            "DPP": 37.58268883652644,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 38.91152617380596,
+            "DPP": 56.521910139012164,
+            "other": 4.566563687181873
+          },
+          "local_minus_president_pp": {
+            "KMT": 23.505784989667603,
+            "DPP": -18.939221302485727,
+            "other": -4.566563687181873
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新竹市",
+          "local_valid_votes": 217941,
+          "earlier_presidential_valid_votes": 261102,
+          "local_share_pp": {
+            "KMT": 18.074157684878017,
+            "DPP": 35.68121647601874,
+            "other": 46.24462583910324
+          },
+          "president_share_pp": {
+            "KMT": 39.342862176467435,
+            "DPP": 55.25580041516343,
+            "other": 5.401337408369143
+          },
+          "local_minus_president_pp": {
+            "KMT": -21.268704491589418,
+            "DPP": -19.574583939144688,
+            "other": 40.8432884307341
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新竹縣",
+          "local_valid_votes": 258305,
+          "earlier_presidential_valid_votes": 325039,
+          "local_share_pp": {
+            "KMT": 63.35998141731673,
+            "DPP": 32.39697257118523,
+            "other": 4.243046011498035
+          },
+          "president_share_pp": {
+            "KMT": 47.447844720172036,
+            "DPP": 46.88052818277191,
+            "other": 5.671627097056046
+          },
+          "local_minus_president_pp": {
+            "KMT": 15.912136697144696,
+            "DPP": -14.48355561158668,
+            "other": -1.4285810855580108
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "桃園市",
+          "local_valid_votes": 1071763,
+          "earlier_presidential_valid_votes": 1311141,
+          "local_share_pp": {
+            "KMT": 52.02381496655511,
+            "DPP": 40.025919909532234,
+            "other": 7.950265123912656
+          },
+          "president_share_pp": {
+            "KMT": 40.4036636791924,
+            "DPP": 54.78129354508783,
+            "other": 4.815042775719774
+          },
+          "local_minus_president_pp": {
+            "KMT": 11.62015128736271,
+            "DPP": -14.755373635555593,
+            "other": 3.1352223481928823
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "澎湖縣",
+          "local_valid_votes": 51242,
+          "earlier_presidential_valid_votes": 50904,
+          "local_share_pp": {
+            "KMT": 33.33398384138012,
+            "DPP": 36.64376878341985,
+            "other": 30.022247375200028
+          },
+          "president_share_pp": {
+            "KMT": 41.079286500078574,
+            "DPP": 53.84645607417885,
+            "other": 5.074257425742575
+          },
+          "local_minus_president_pp": {
+            "KMT": -7.745302658698456,
+            "DPP": -17.202687290759002,
+            "other": 24.94798994945745
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺中市",
+          "local_valid_votes": 1346471,
+          "earlier_presidential_valid_votes": 1698470,
+          "local_share_pp": {
+            "KMT": 59.34825183758136,
+            "DPP": 38.933181628122696,
+            "other": 1.7185665342959484
+          },
+          "president_share_pp": {
+            "KMT": 38.05577961341678,
+            "DPP": 56.95149163659058,
+            "other": 4.992728749992641
+          },
+          "local_minus_president_pp": {
+            "KMT": 21.292472224164577,
+            "DPP": -18.018310008467886,
+            "other": -3.2741622156966925
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺北市",
+          "local_valid_votes": 1360951,
+          "earlier_presidential_valid_votes": 1632453,
+          "local_share_pp": {
+            "KMT": 42.293219961629774,
+            "DPP": 31.9304662695424,
+            "other": 25.776313768827823
+          },
+          "president_share_pp": {
+            "KMT": 42.01223557431668,
+            "DPP": 53.65263195938872,
+            "other": 4.3351324662945885
+          },
+          "local_minus_president_pp": {
+            "KMT": 0.28098438731309017,
+            "DPP": -21.72216568984632,
+            "other": 21.441181302533234
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺南市",
+          "local_valid_votes": 888674,
+          "earlier_presidential_valid_votes": 1167248,
+          "local_share_pp": {
+            "KMT": 43.6302851214281,
+            "DPP": 48.801247701631866,
+            "other": 7.5684671769400245
+          },
+          "president_share_pp": {
+            "KMT": 29.102812769865533,
+            "DPP": 67.3782263923348,
+            "other": 3.5189608377996793
+          },
+          "local_minus_president_pp": {
+            "KMT": 14.527472351562569,
+            "DPP": -18.57697869070293,
+            "other": 4.049506339140345
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺東縣",
+          "local_valid_votes": 112148,
+          "earlier_presidential_valid_votes": 115668,
+          "local_share_pp": {
+            "KMT": 61.2235617220102,
+            "DPP": 36.65156757142348,
+            "other": 2.1248707065663233
+          },
+          "president_share_pp": {
+            "KMT": 58.281460732441126,
+            "DPP": 38.11944530898779,
+            "other": 3.599093958571083
+          },
+          "local_minus_president_pp": {
+            "KMT": 2.9421009895690773,
+            "DPP": -1.467877737564315,
+            "other": -1.4742232520047596
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "花蓮縣",
+          "local_valid_votes": 149307,
+          "earlier_presidential_valid_votes": 185212,
+          "local_share_pp": {
+            "KMT": 64.72904820269646,
+            "DPP": 32.044713241843986,
+            "other": 3.226238555459556
+          },
+          "president_share_pp": {
+            "KMT": 60.38161674189577,
+            "DPP": 35.909660281191286,
+            "other": 3.7087229769129433
+          },
+          "local_minus_president_pp": {
+            "KMT": 4.347431460800692,
+            "DPP": -3.8649470393472996,
+            "other": -0.4824844214533872
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "苗栗縣",
+          "local_valid_votes": 292100,
+          "earlier_presidential_valid_votes": 326601,
+          "local_share_pp": {
+            "KMT": 10.964053406367682,
+            "DPP": 31.24272509414584,
+            "other": 57.79322149948648
+          },
+          "president_share_pp": {
+            "KMT": 50.31980918613231,
+            "DPP": 45.01945799308636,
+            "other": 4.66073282078132
+          },
+          "local_minus_president_pp": {
+            "KMT": -39.35575577976463,
+            "DPP": -13.776732898940523,
+            "other": 53.13248867870516
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "連江縣",
+          "local_valid_votes": 8505,
+          "earlier_presidential_valid_votes": 6190,
+          "local_share_pp": {
+            "KMT": 93.10993533215756,
+            "DPP": 6.890064667842445,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 77.15670436187399,
+            "DPP": 19.806138933764135,
+            "other": 3.037156704361874
+          },
+          "local_minus_president_pp": {
+            "KMT": 15.95323097028357,
+            "DPP": -12.91607426592169,
+            "other": -3.037156704361874
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "金門縣",
+          "local_valid_votes": 47114,
+          "earlier_presidential_valid_votes": 48040,
+          "local_share_pp": {
+            "KMT": 41.049369614127436,
+            "DPP": 0.0,
+            "other": 58.95063038587256
+          },
+          "president_share_pp": {
+            "KMT": 74.8293089092423,
+            "DPP": 21.76519567027477,
+            "other": 3.4054954204829313
+          },
+          "local_minus_president_pp": {
+            "KMT": -33.779939295114865,
+            "DPP": -21.76519567027477,
+            "other": 55.54513496538963
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "雲林縣",
+          "local_valid_votes": 366833,
+          "earlier_presidential_valid_votes": 399788,
+          "local_share_pp": {
+            "KMT": 56.57042850561427,
+            "DPP": 41.604762930270724,
+            "other": 1.824808564115006
+          },
+          "president_share_pp": {
+            "KMT": 34.6035899026484,
+            "DPP": 61.56162766266121,
+            "other": 3.834782434690386
+          },
+          "local_minus_president_pp": {
+            "KMT": 21.966838602965865,
+            "DPP": -19.956864732390486,
+            "other": -2.0099738705753802
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "高雄市",
+          "local_valid_votes": 1318733,
+          "earlier_presidential_valid_votes": 1763826,
+          "local_share_pp": {
+            "KMT": 40.16029021795921,
+            "DPP": 58.09720390708354,
+            "other": 1.7425058749572504
+          },
+          "president_share_pp": {
+            "KMT": 34.63470886584051,
+            "DPP": 62.22955098745568,
+            "other": 3.135740146703813
+          },
+          "local_minus_president_pp": {
+            "KMT": 5.525581352118699,
+            "DPP": -4.132347080372142,
+            "other": -1.3932342717465624
+          },
+          "both_major_parties_on_local_ballot": true
+        }
+      ],
+      "county_count": 22,
+      "matched_both_major_on_local_ballot": 21,
+      "metrics": {
+        "KMT": {
+          "county_equal_mae_pp": 15.557865913286712,
+          "county_equal_mean_gap_pp": 6.271529347362406,
+          "county_pearson_r": 0.3360860130561305
+        },
+        "DPP": {
+          "county_equal_mae_pp": 14.508926448318268,
+          "county_equal_mean_gap_pp": -14.508926448318268,
+          "county_pearson_r": 0.8609975581667177
+        },
+        "other": {
+          "county_equal_mae_pp": 11.00685604879708,
+          "county_equal_mean_gap_pp": 8.237397100955862,
+          "county_pearson_r": 0.21688459361066353
+        }
+      }
+    },
+    {
+      "local_year": 2026,
+      "earlier_presidential_year": 2024,
+      "counties": [
+        {
+          "county": "南投縣",
+          "local_valid_votes": 271863,
+          "earlier_presidential_valid_votes": 287296,
+          "local_share_pp": {
+            "KMT": 62.49655157193145,
+            "DPP": 37.503448428068545,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 37.996700267320115,
+            "DPP": 35.948638338159945,
+            "other": 26.05466139451994
+          },
+          "local_minus_president_pp": {
+            "KMT": 24.499851304611333,
+            "DPP": 1.5548100899085995,
+            "other": -26.05466139451994
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "嘉義市",
+          "local_valid_votes": 131034,
+          "earlier_presidential_valid_votes": 157656,
+          "local_share_pp": {
+            "KMT": 0.0,
+            "DPP": 53.280064716027894,
+            "other": 46.7199352839721
+          },
+          "president_share_pp": {
+            "KMT": 31.40191302582839,
+            "DPP": 43.25810625666007,
+            "other": 25.339980717511544
+          },
+          "local_minus_president_pp": {
+            "KMT": -31.40191302582839,
+            "DPP": 10.021958459367823,
+            "other": 21.379954566460555
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "嘉義縣",
+          "local_valid_votes": 266783,
+          "earlier_presidential_valid_votes": 292534,
+          "local_share_pp": {
+            "KMT": 0.0,
+            "DPP": 55.86562861951474,
+            "other": 44.13437138048526
+          },
+          "president_share_pp": {
+            "KMT": 29.27591322718043,
+            "DPP": 47.690183021460754,
+            "other": 23.033903751358817
+          },
+          "local_minus_president_pp": {
+            "KMT": -29.27591322718043,
+            "DPP": 8.175445598053983,
+            "other": 21.100467629126445
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "基隆市",
+          "local_valid_votes": 194905,
+          "earlier_presidential_valid_votes": 218781,
+          "local_share_pp": {
+            "KMT": 51.263436032939126,
+            "DPP": 47.607808932556885,
+            "other": 1.1287550345039892
+          },
+          "president_share_pp": {
+            "KMT": 38.62629753040712,
+            "DPP": 34.77404344984254,
+            "other": 26.599659019750344
+          },
+          "local_minus_president_pp": {
+            "KMT": 12.637138502532004,
+            "DPP": 12.833765482714348,
+            "other": -25.470903985246355
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "宜蘭縣",
+          "local_valid_votes": 245288,
+          "earlier_presidential_valid_votes": 267129,
+          "local_share_pp": {
+            "KMT": 44.32952284661296,
+            "DPP": 53.744170118391445,
+            "other": 1.926307034995597
+          },
+          "president_share_pp": {
+            "KMT": 28.990113390908512,
+            "DPP": 44.74130476286738,
+            "other": 26.26858184622411
+          },
+          "local_minus_president_pp": {
+            "KMT": 15.339409455704448,
+            "DPP": 9.002865355524065,
+            "other": -24.342274811228513
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "屏東縣",
+          "local_valid_votes": 440972,
+          "earlier_presidential_valid_votes": 475927,
+          "local_share_pp": {
+            "KMT": 38.540542256651214,
+            "DPP": 61.459457743348786,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 30.84275529650556,
+            "DPP": 47.509386943796,
+            "other": 21.64785775969844
+          },
+          "local_minus_president_pp": {
+            "KMT": 7.697786960145656,
+            "DPP": 13.950070799552783,
+            "other": -21.64785775969844
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "彰化縣",
+          "local_valid_votes": 650833,
+          "earlier_presidential_valid_votes": 741368,
+          "local_share_pp": {
+            "KMT": 40.79172383699044,
+            "DPP": 46.2375140781122,
+            "other": 12.970762084897355
+          },
+          "president_share_pp": {
+            "KMT": 32.93101401733012,
+            "DPP": 38.10712089003032,
+            "other": 28.961865092639556
+          },
+          "local_minus_president_pp": {
+            "KMT": 7.860709819660322,
+            "DPP": 8.130393188081875,
+            "other": -15.9911030077422
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新北市",
+          "local_valid_votes": 2188018,
+          "earlier_presidential_valid_votes": 2458480,
+          "local_share_pp": {
+            "KMT": 51.21324413236088,
+            "DPP": 48.24594678837194,
+            "other": 0.5408090792671725
+          },
+          "president_share_pp": {
+            "KMT": 35.166322280433434,
+            "DPP": 38.59368390224854,
+            "other": 26.23999381731802
+          },
+          "local_minus_president_pp": {
+            "KMT": 16.046921851927443,
+            "DPP": 9.652262886123395,
+            "other": -25.699184738050846
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "新竹市",
+          "local_valid_votes": 224842,
+          "earlier_presidential_valid_votes": 266389,
+          "local_share_pp": {
+            "KMT": 0.0,
+            "DPP": 39.69943337988454,
+            "other": 60.30056662011546
+          },
+          "president_share_pp": {
+            "KMT": 30.904429236942967,
+            "DPP": 34.79085097357624,
+            "other": 34.3047197894808
+          },
+          "local_minus_president_pp": {
+            "KMT": -30.904429236942967,
+            "DPP": 4.908582406308298,
+            "other": 25.99584683063466
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "新竹縣",
+          "local_valid_votes": 304057,
+          "earlier_presidential_valid_votes": 340310,
+          "local_share_pp": {
+            "KMT": 40.38223096327334,
+            "DPP": 57.35240431892704,
+            "other": 2.2653647177996232
+          },
+          "president_share_pp": {
+            "KMT": 37.029766977167874,
+            "DPP": 27.418824013399544,
+            "other": 35.551409009432575
+          },
+          "local_minus_president_pp": {
+            "KMT": 3.3524639861054624,
+            "DPP": 29.9335803055275,
+            "other": -33.286044291632955
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "桃園市",
+          "local_valid_votes": 1162951,
+          "earlier_presidential_valid_votes": 1350792,
+          "local_share_pp": {
+            "KMT": 55.67715234777734,
+            "DPP": 44.32284765222266,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 34.115022890274744,
+            "DPP": 35.27123346895747,
+            "other": 30.613743640767787
+          },
+          "local_minus_president_pp": {
+            "KMT": 21.562129457502593,
+            "DPP": 9.051614183265194,
+            "other": -30.613743640767787
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "澎湖縣",
+          "local_valid_votes": 51688,
+          "earlier_presidential_valid_votes": 49277,
+          "local_share_pp": {
+            "KMT": 42.23804364649435,
+            "DPP": 31.338028169014088,
+            "other": 26.42392818449156
+          },
+          "president_share_pp": {
+            "KMT": 36.63372364389066,
+            "DPP": 38.60421697749457,
+            "other": 24.76205937861477
+          },
+          "local_minus_president_pp": {
+            "KMT": 5.604320002603686,
+            "DPP": -7.266188808480486,
+            "other": 1.661868805876793
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺中市",
+          "local_valid_votes": 1531654,
+          "earlier_presidential_valid_votes": 1707203,
+          "local_share_pp": {
+            "KMT": 48.39415429333257,
+            "DPP": 50.6844235055698,
+            "other": 0.9214222010976371
+          },
+          "president_share_pp": {
+            "KMT": 32.366156807362685,
+            "DPP": 37.58322823940679,
+            "other": 30.05061495323052
+          },
+          "local_minus_president_pp": {
+            "KMT": 16.027997485969884,
+            "DPP": 13.101195266163003,
+            "other": -29.129192752132884
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺北市",
+          "local_valid_votes": 1454408,
+          "earlier_presidential_valid_votes": 1542011,
+          "local_share_pp": {
+            "KMT": 53.74454760974912,
+            "DPP": 45.69460564023301,
+            "other": 0.5608467500178768
+          },
+          "president_share_pp": {
+            "KMT": 38.083904719227036,
+            "DPP": 38.12547381309213,
+            "other": 23.79062146768084
+          },
+          "local_minus_president_pp": {
+            "KMT": 15.660642890522084,
+            "DPP": 7.569131827140879,
+            "other": -23.229774717662963
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺南市",
+          "local_valid_votes": 993441,
+          "earlier_presidential_valid_votes": 1120238,
+          "local_share_pp": {
+            "KMT": 44.70300702306428,
+            "DPP": 52.486156701807154,
+            "other": 2.8108362751285685
+          },
+          "president_share_pp": {
+            "KMT": 25.60768336728445,
+            "DPP": 50.95444003863465,
+            "other": 23.4378765940809
+          },
+          "local_minus_president_pp": {
+            "KMT": 19.09532365577983,
+            "DPP": 1.531716663172503,
+            "other": -20.627040318952332
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "臺東縣",
+          "local_valid_votes": 112213,
+          "earlier_presidential_valid_votes": 109941,
+          "local_share_pp": {
+            "KMT": 61.3520715068664,
+            "DPP": 36.387940791173925,
+            "other": 2.2599877019596657
+          },
+          "president_share_pp": {
+            "KMT": 49.31736113006067,
+            "DPP": 27.40651804149498,
+            "other": 23.27612082844435
+          },
+          "local_minus_president_pp": {
+            "KMT": 12.034710376805734,
+            "DPP": 8.981422749678945,
+            "other": -21.016133126484682
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "花蓮縣",
+          "local_valid_votes": 167302,
+          "earlier_presidential_valid_votes": 174157,
+          "local_share_pp": {
+            "KMT": 37.664223978195125,
+            "DPP": 0.0,
+            "other": 62.335776021804875
+          },
+          "president_share_pp": {
+            "KMT": 50.50213313274804,
+            "DPP": 24.780514133798814,
+            "other": 24.71735273345315
+          },
+          "local_minus_president_pp": {
+            "KMT": -12.837909154552918,
+            "DPP": -24.780514133798814,
+            "other": 37.61842328835172
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "苗栗縣",
+          "local_valid_votes": 284378,
+          "earlier_presidential_valid_votes": 318665,
+          "local_share_pp": {
+            "KMT": 62.21191512704921,
+            "DPP": 37.78808487295079,
+            "other": 0.0
+          },
+          "president_share_pp": {
+            "KMT": 41.181177725824924,
+            "DPP": 28.807054430200996,
+            "other": 30.01176784397408
+          },
+          "local_minus_president_pp": {
+            "KMT": 21.030737401224286,
+            "DPP": 8.981030442749795,
+            "other": -30.01176784397408
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "連江縣",
+          "local_valid_votes": 7705,
+          "earlier_presidential_valid_votes": 6159,
+          "local_share_pp": {
+            "KMT": 58.32576249188839,
+            "DPP": 0.0,
+            "other": 41.67423750811162
+          },
+          "president_share_pp": {
+            "KMT": 62.672511771391456,
+            "DPP": 10.521188504627373,
+            "other": 26.806299723981162
+          },
+          "local_minus_president_pp": {
+            "KMT": -4.346749279503065,
+            "DPP": -10.521188504627373,
+            "other": 14.867937784130454
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "金門縣",
+          "local_valid_votes": 45277,
+          "earlier_presidential_valid_votes": 45612,
+          "local_share_pp": {
+            "KMT": 63.4980232789275,
+            "DPP": 0.0,
+            "other": 36.50197672107251
+          },
+          "president_share_pp": {
+            "KMT": 61.39831623257037,
+            "DPP": 10.017100762957117,
+            "other": 28.584583004472506
+          },
+          "local_minus_president_pp": {
+            "KMT": 2.099707046357125,
+            "DPP": -10.017100762957117,
+            "other": 7.917393716600003
+          },
+          "both_major_parties_on_local_ballot": false
+        },
+        {
+          "county": "雲林縣",
+          "local_valid_votes": 362473,
+          "earlier_presidential_valid_votes": 380619,
+          "local_share_pp": {
+            "KMT": 49.157868310191375,
+            "DPP": 49.20559600301264,
+            "other": 1.636535686795982
+          },
+          "president_share_pp": {
+            "KMT": 29.32932932932933,
+            "DPP": 44.53692537682039,
+            "other": 26.13374529385028
+          },
+          "local_minus_president_pp": {
+            "KMT": 19.828538980862046,
+            "DPP": 4.668670626192245,
+            "other": -24.497209607054298
+          },
+          "both_major_parties_on_local_ballot": true
+        },
+        {
+          "county": "高雄市",
+          "local_valid_votes": 1464871,
+          "earlier_presidential_valid_votes": 1636962,
+          "local_share_pp": {
+            "KMT": 45.787513030157605,
+            "DPP": 52.897627163074425,
+            "other": 1.314859806767968
+          },
+          "president_share_pp": {
+            "KMT": 29.229511741873054,
+            "DPP": 48.894843007962315,
+            "other": 21.875645250164634
+          },
+          "local_minus_president_pp": {
+            "KMT": 16.55800128828455,
+            "DPP": 4.00278415511211,
+            "other": -20.560785443396668
+          },
+          "both_major_parties_on_local_ballot": true
+        }
+      ],
+      "county_count": 22,
+      "matched_both_major_on_local_ballot": 16,
+      "metrics": {
+        "KMT": {
+          "county_equal_mae_pp": 15.713786563209375,
+          "county_equal_mean_gap_pp": 5.825885297390487,
+          "county_pearson_r": 0.4560590054475766
+        },
+        "DPP": {
+          "county_equal_mae_pp": 9.938013304295506,
+          "county_equal_mean_gap_pp": 5.157559467035162,
+          "county_pearson_r": 0.8351292973675123
+        },
+        "other": {
+          "county_equal_mae_pp": 22.850889548169345,
+          "county_equal_mean_gap_pp": -10.98344476442565,
+          "county_pearson_r": 0.08602772336370043
+        }
+      }
+    }
+  ]
+}

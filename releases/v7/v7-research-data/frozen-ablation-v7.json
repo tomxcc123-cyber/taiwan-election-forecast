@@ -1,0 +1,1795 @@
+{
+  "schema_version": 1,
+  "scope": "2026_single_cycle_fixed_input_ablation",
+  "frozen_commit": "6a2c98e68e56d31f8c68e7b7973294bd9e11308d",
+  "snapshot": "2026-11-17T07:53:36.430119+00:00",
+  "archive_fingerprint": "8e9bdbc372b48867adceb31683fd4d42ea48f315720d7d1bd6bd8cf430cf1a43",
+  "rebuilt_product_fingerprint": "fb19a9f8dd30392ad08ce489458600b79082f10d4f6ff3db80e8e583e8c797c5",
+  "full_product_fingerprint_matched": false,
+  "matched_snapshot_fields": [
+    "generated_at",
+    "model_version",
+    "inputs",
+    "poll_ids",
+    "counties"
+  ],
+  "input_hashes": {
+    "feed_hash": "e714e4bfac4d21c2c909b05469332d21606363bc9e54c007157d547a1a99a969",
+    "candidate_set_version": "e8a709c8f820c6c2ebf4aeafc20184ccf4f197b72dd7545b3ad680e9bb5dce66",
+    "training_data_hash": "80f0a76b750bbddc80b4785b64d305e18bb1825f277e656dcdf67514b27ce127",
+    "historical_poll_hash": "5f6347d13d2fff7ce7c596502e85e1f38814084ef26c2cdd57f97fdabd68ce4e",
+    "context_hash": "b09f2f9166e39dd137b045e623cdf01abe274dd4cdb35926ed994305d606d325"
+  },
+  "scenarios": {
+    "frozen_replay": {
+      "hits": 18,
+      "races_scored": 22,
+      "candidate_mae_pp": 6.764278740828349,
+      "nonmajor_mae_pp_where_present": 9.405622134809656,
+      "multiclass_brier": 0.3754203181818182,
+      "races": [
+        {
+          "county": "彰化縣",
+          "race_id": "local-executive-2026-county-1175fce2e312",
+          "top_pick": "魏平政",
+          "winner": "陳素月",
+          "hit": false,
+          "candidate_errors_pp": [
+            -9.00315685503378,
+            -2.323504928112193,
+            9.883726013009557,
+            1.4429357701364254
+          ],
+          "nonmajor_signed_error_pp": -7.560221084897354,
+          "multiparty_roster": true,
+          "winner_brier": 0.6311355
+        },
+        {
+          "county": "澎湖縣",
+          "race_id": "local-executive-2026-county-1fa460ca48ae",
+          "top_pick": "陳振中",
+          "winner": "陳振中",
+          "hit": true,
+          "candidate_errors_pp": [
+            -7.946103898181395,
+            8.3437933237115,
+            4.854623119919515,
+            -9.815947346494347,
+            7.484116020058815,
+            -2.920481219014089
+          ],
+          "nonmajor_signed_error_pp": 12.736428565508437,
+          "multiparty_roster": true,
+          "winner_brier": 0.45548500000000003
+        },
+        {
+          "county": "臺南市",
+          "race_id": "local-executive-2026-county-2555d8a05557",
+          "top_pick": "陳亭妃",
+          "winner": "陳亭妃",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.726412837046488,
+            -10.315928373064281,
+            2.523321137824944,
+            7.066194398192849
+          ],
+          "nonmajor_signed_error_pp": 3.249733974871432,
+          "multiparty_roster": true,
+          "winner_brier": 0.07549749999999998
+        },
+        {
+          "county": "連江縣",
+          "race_id": "local-executive-2026-county-2a330ebd3aa7",
+          "top_pick": "王忠銘",
+          "winner": "王忠銘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -32.42358540811162,
+            32.42358540811161
+          ],
+          "nonmajor_signed_error_pp": -32.42358540811162,
+          "multiparty_roster": true,
+          "winner_brier": 0.0010124999999999984
+        },
+        {
+          "county": "臺東縣",
+          "race_id": "local-executive-2026-county-2f29ef121b19",
+          "top_pick": "吳秀華",
+          "winner": "吳秀華",
+          "hit": true,
+          "candidate_errors_pp": [
+            1.2942129573828345,
+            1.2048323406574994,
+            -7.282660556866404,
+            4.7836152588260745
+          ],
+          "nonmajor_signed_error_pp": 2.499045298040334,
+          "multiparty_roster": true,
+          "winner_brier": 0.30303749999999996
+        },
+        {
+          "county": "宜蘭縣",
+          "race_id": "local-executive-2026-county-2f3ede12c290",
+          "top_pick": "吳宗憲",
+          "winner": "林國漳",
+          "hit": false,
+          "candidate_errors_pp": [
+            -11.069138818391444,
+            3.9499690751443204,
+            3.995888706943674,
+            -0.38973259661295856,
+            3.513013632916409
+          ],
+          "nonmajor_signed_error_pp": 11.458871415004403,
+          "multiparty_roster": true,
+          "winner_brier": 0.5224840000000001
+        },
+        {
+          "county": "雲林縣",
+          "race_id": "local-executive-2026-county-343b71f65d13",
+          "top_pick": "劉建國",
+          "winner": "劉建國",
+          "hit": true,
+          "candidate_errors_pp": [
+            -5.318408310191373,
+            2.719280925194566,
+            2.733373488009452,
+            -0.13424610301263584
+          ],
+          "nonmajor_signed_error_pp": 5.452654413204018,
+          "multiparty_roster": true,
+          "winner_brier": 0.3983565
+        },
+        {
+          "county": "嘉義縣",
+          "race_id": "local-executive-2026-county-364b2e14f33d",
+          "top_pick": "蔡易餘",
+          "winner": "蔡易餘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.408968569514734,
+            3.408968569514741
+          ],
+          "nonmajor_signed_error_pp": 3.408968569514741,
+          "multiparty_roster": true,
+          "winner_brier": 0.4399219999999999
+        },
+        {
+          "county": "臺中市",
+          "race_id": "local-executive-2026-county-39a14e2e8228",
+          "top_pick": "何欣純",
+          "winner": "何欣純",
+          "hit": true,
+          "candidate_errors_pp": [
+            -0.2936508555698012,
+            0.17178015666743107,
+            0.1218706989023629
+          ],
+          "nonmajor_signed_error_pp": 0.1218706989023629,
+          "multiparty_roster": true,
+          "winner_brier": 0.43898450000000006
+        },
+        {
+          "county": "新竹市",
+          "race_id": "local-executive-2026-county-3bbf653c4d64",
+          "top_pick": "高虹安",
+          "winner": "高虹安",
+          "hit": true,
+          "candidate_errors_pp": [
+            -6.715336091169789,
+            2.09307007105434,
+            4.622266020115461
+          ],
+          "nonmajor_signed_error_pp": -4.622266020115449,
+          "multiparty_roster": true,
+          "winner_brier": 0.40639650000000005
+        },
+        {
+          "county": "新竹縣",
+          "race_id": "local-executive-2026-county-3db00425a6dd",
+          "top_pick": "徐欣瑩",
+          "winner": "鄭朝方",
+          "hit": false,
+          "candidate_errors_pp": [
+            14.827401736726664,
+            -15.74029446892704,
+            0.9128927322003761
+          ],
+          "nonmajor_signed_error_pp": 0.9128927322003761,
+          "multiparty_roster": true,
+          "winner_brier": 0.7515395
+        },
+        {
+          "county": "金門縣",
+          "race_id": "local-executive-2026-county-70749066df2a",
+          "top_pick": "陳玉珍",
+          "winner": "陳玉珍",
+          "hit": true,
+          "candidate_errors_pp": [
+            4.682215150625041,
+            6.4005699999845405,
+            5.014336477849681,
+            -1.741793428927501,
+            4.80149858440599,
+            -23.32950916141308,
+            4.1726823774753194
+          ],
+          "nonmajor_signed_error_pp": 1.741793428927493,
+          "multiparty_roster": true,
+          "winner_brier": 0.013933999999999997
+        },
+        {
+          "county": "屏東縣",
+          "race_id": "local-executive-2026-county-780b480cd047",
+          "top_pick": "周春米",
+          "winner": "周春米",
+          "hit": true,
+          "candidate_errors_pp": [
+            -9.032922593348786,
+            9.03292259334878
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.44368199999999997
+        },
+        {
+          "county": "高雄市",
+          "race_id": "local-executive-2026-county-800c9be4cf11",
+          "top_pick": "賴瑞隆",
+          "winner": "賴瑞隆",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.919522913074424,
+            1.734558450558957,
+            1.837301860180316,
+            -1.6218476301576104,
+            1.9695102324927585
+          ],
+          "nonmajor_signed_error_pp": 5.5413705432320315,
+          "multiparty_roster": true,
+          "winner_brier": 0.29034499999999996
+        },
+        {
+          "county": "花蓮縣",
+          "race_id": "local-executive-2026-county-a0b9b4804c8c",
+          "top_pick": "游淑貞",
+          "winner": "游淑貞",
+          "hit": true,
+          "candidate_errors_pp": [
+            37.94482152180488,
+            -16.828677992871576,
+            -29.108331707801465,
+            7.992188178868156
+          ],
+          "nonmajor_signed_error_pp": -37.94482152180488,
+          "multiparty_roster": true,
+          "winner_brier": 0.004291499999999999
+        },
+        {
+          "county": "新北市",
+          "race_id": "local-executive-2026-county-a46602cecd9b",
+          "top_pick": "李四川",
+          "winner": "李四川",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.2630293616280639,
+            -2.3783651823608807,
+            2.1153358207328283
+          ],
+          "nonmajor_signed_error_pp": 2.1153358207328283,
+          "multiparty_roster": true,
+          "winner_brier": 0.474338
+        },
+        {
+          "county": "基隆市",
+          "race_id": "local-executive-2026-county-b1067dd41531",
+          "top_pick": "謝國樑",
+          "winner": "謝國樑",
+          "hit": true,
+          "candidate_errors_pp": [
+            -4.514563832556888,
+            0.2746251670608828,
+            4.239938665496011
+          ],
+          "nonmajor_signed_error_pp": 4.239938665496011,
+          "multiparty_roster": true,
+          "winner_brier": 0.38026550000000003
+        },
+        {
+          "county": "嘉義市",
+          "race_id": "local-executive-2026-county-c7cf2c480cf8",
+          "top_pick": "張啓楷",
+          "winner": "王美惠",
+          "hit": false,
+          "candidate_errors_pp": [
+            3.797911939192118,
+            -13.392660616027896,
+            0.9222403572385791,
+            2.5212584177053285,
+            6.15124990189188
+          ],
+          "nonmajor_signed_error_pp": 13.392660616027905,
+          "multiparty_roster": true,
+          "winner_brier": 0.6363635
+        },
+        {
+          "county": "苗栗縣",
+          "race_id": "local-executive-2026-county-cff72749bf92",
+          "top_pick": "鍾東錦",
+          "winner": "鍾東錦",
+          "hit": true,
+          "candidate_errors_pp": [
+            8.65690877704921,
+            -8.656908777049196
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.4095125
+        },
+        {
+          "county": "臺北市",
+          "race_id": "local-executive-2026-county-e35db3914937",
+          "top_pick": "蔣萬安",
+          "winner": "蔣萬安",
+          "hit": true,
+          "candidate_errors_pp": [
+            5.175496350895485,
+            -12.596038009749122,
+            5.143741725098872,
+            -7.282701640233007,
+            5.116304438178283,
+            4.443197135809485
+          ],
+          "nonmajor_signed_error_pp": 19.878739649982126,
+          "multiparty_roster": true,
+          "winner_brier": 0.3105915
+        },
+        {
+          "county": "桃園市",
+          "race_id": "local-executive-2026-county-eed891611f5f",
+          "top_pick": "張善政",
+          "winner": "張善政",
+          "hit": true,
+          "candidate_errors_pp": [
+            4.793013797777334,
+            -4.793013797777334
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.45984050000000004
+        },
+        {
+          "county": "南投縣",
+          "race_id": "local-executive-2026-county-f86a4b628d2b",
+          "top_pick": "許淑華",
+          "winner": "許淑華",
+          "hit": true,
+          "candidate_errors_pp": [
+            9.655287321931453,
+            -9.655287321931453
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.412232
+        }
+      ]
+    },
+    "no_poll_likelihood_or_gate": {
+      "hits": 17,
+      "races_scored": 22,
+      "candidate_mae_pp": 6.342535826955286,
+      "nonmajor_mae_pp_where_present": 8.8802810292541,
+      "multiclass_brier": 0.40345970454545454,
+      "races": [
+        {
+          "county": "彰化縣",
+          "race_id": "local-executive-2026-county-1175fce2e312",
+          "top_pick": "魏平政",
+          "winner": "陳素月",
+          "hit": false,
+          "candidate_errors_pp": [
+            -9.00662975503378,
+            -0.7079667781122012,
+            8.509695463009557,
+            1.2049010701364253
+          ],
+          "nonmajor_signed_error_pp": -7.801728684897355,
+          "multiparty_roster": true,
+          "winner_brier": 0.542886
+        },
+        {
+          "county": "澎湖縣",
+          "race_id": "local-executive-2026-county-1fa460ca48ae",
+          "top_pick": "陳振中",
+          "winner": "陳振中",
+          "hit": true,
+          "candidate_errors_pp": [
+            -8.710337048181398,
+            7.6015048237115,
+            4.617628719919517,
+            -10.09052169649435,
+            7.935955070058814,
+            -1.354229869014084
+          ],
+          "nonmajor_signed_error_pp": 11.444751565508433,
+          "multiparty_roster": true,
+          "winner_brier": 0.505075
+        },
+        {
+          "county": "臺南市",
+          "race_id": "local-executive-2026-county-2555d8a05557",
+          "top_pick": "陳亭妃",
+          "winner": "陳亭妃",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.1758034870464873,
+            1.365659876935723,
+            2.2321872878249436,
+            -3.773650651807152
+          ],
+          "nonmajor_signed_error_pp": 2.407990774871431,
+          "multiparty_roster": true,
+          "winner_brier": 0.45840349999999996
+        },
+        {
+          "county": "連江縣",
+          "race_id": "local-executive-2026-county-2a330ebd3aa7",
+          "top_pick": "王忠銘",
+          "winner": "王忠銘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -33.161582258111615,
+            33.161582258111615
+          ],
+          "nonmajor_signed_error_pp": -33.161582258111615,
+          "multiparty_roster": true,
+          "winner_brier": 0.0004804999999999987
+        },
+        {
+          "county": "臺東縣",
+          "race_id": "local-executive-2026-county-2f29ef121b19",
+          "top_pick": "吳秀華",
+          "winner": "吳秀華",
+          "hit": true,
+          "candidate_errors_pp": [
+            1.4038949573828343,
+            1.1394775906574994,
+            -7.46339025686639,
+            4.920017708826073
+          ],
+          "nonmajor_signed_error_pp": 2.5433725480403337,
+          "multiparty_roster": true,
+          "winner_brier": 0.3156215
+        },
+        {
+          "county": "宜蘭縣",
+          "race_id": "local-executive-2026-county-2f3ede12c290",
+          "top_pick": "吳宗憲",
+          "winner": "林國漳",
+          "hit": false,
+          "candidate_errors_pp": [
+            -10.678772968391442,
+            3.3858610251443197,
+            3.7829691569436736,
+            0.2432637033870364,
+            3.2666790829164087
+          ],
+          "nonmajor_signed_error_pp": 10.435509265004402,
+          "multiparty_roster": true,
+          "winner_brier": 0.5153615
+        },
+        {
+          "county": "雲林縣",
+          "race_id": "local-executive-2026-county-343b71f65d13",
+          "top_pick": "劉建國",
+          "winner": "劉建國",
+          "hit": true,
+          "candidate_errors_pp": [
+            -4.000323110191374,
+            2.850195525194566,
+            2.9630909380094517,
+            -1.8129633530126412
+          ],
+          "nonmajor_signed_error_pp": 5.813286463204017,
+          "multiparty_roster": true,
+          "winner_brier": 0.49061850000000007
+        },
+        {
+          "county": "嘉義縣",
+          "race_id": "local-executive-2026-county-364b2e14f33d",
+          "top_pick": "蔡易餘",
+          "winner": "蔡易餘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -4.316221569514731,
+            4.316221569514738
+          ],
+          "nonmajor_signed_error_pp": 4.316221569514738,
+          "multiparty_roster": true,
+          "winner_brier": 0.45315199999999994
+        },
+        {
+          "county": "臺中市",
+          "race_id": "local-executive-2026-county-39a14e2e8228",
+          "top_pick": "江啟臣",
+          "winner": "何欣純",
+          "hit": false,
+          "candidate_errors_pp": [
+            -2.8708909555697915,
+            2.728812456667427,
+            0.1420784989023628
+          ],
+          "nonmajor_signed_error_pp": 0.1420784989023628,
+          "multiparty_roster": true,
+          "winner_brier": 0.5735205
+        },
+        {
+          "county": "新竹市",
+          "race_id": "local-executive-2026-county-3bbf653c4d64",
+          "top_pick": "高虹安",
+          "winner": "高虹安",
+          "hit": true,
+          "candidate_errors_pp": [
+            -5.984039191169799,
+            1.8171613710543406,
+            4.166877820115467
+          ],
+          "nonmajor_signed_error_pp": -4.166877820115459,
+          "multiparty_roster": true,
+          "winner_brier": 0.3864165
+        },
+        {
+          "county": "新竹縣",
+          "race_id": "local-executive-2026-county-3db00425a6dd",
+          "top_pick": "徐欣瑩",
+          "winner": "鄭朝方",
+          "hit": false,
+          "candidate_errors_pp": [
+            13.93443118672667,
+            -14.953867018927042,
+            1.0194358322003767
+          ],
+          "nonmajor_signed_error_pp": 1.0194358322003767,
+          "multiparty_roster": true,
+          "winner_brier": 0.7266184999999998
+        },
+        {
+          "county": "金門縣",
+          "race_id": "local-executive-2026-county-70749066df2a",
+          "top_pick": "陳玉珍",
+          "winner": "陳玉珍",
+          "hit": true,
+          "candidate_errors_pp": [
+            4.865859150625042,
+            6.46435669998454,
+            4.743495427849681,
+            -2.7276732789275044,
+            5.135445034405989,
+            -22.70584801141308,
+            4.224364977475318
+          ],
+          "nonmajor_signed_error_pp": 2.7276732789274885,
+          "multiparty_roster": true,
+          "winner_brier": 0.01642300000000001
+        },
+        {
+          "county": "屏東縣",
+          "race_id": "local-executive-2026-county-780b480cd047",
+          "top_pick": "周春米",
+          "winner": "周春米",
+          "hit": true,
+          "candidate_errors_pp": [
+            -9.266782543348782,
+            9.266782543348782
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.438048
+        },
+        {
+          "county": "高雄市",
+          "race_id": "local-executive-2026-county-800c9be4cf11",
+          "top_pick": "賴瑞隆",
+          "winner": "賴瑞隆",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.5770868130744233,
+            1.5310905005589563,
+            1.423003460180316,
+            -0.917989280157606,
+            1.5409821324927588
+          ],
+          "nonmajor_signed_error_pp": 4.495076093232031,
+          "multiparty_roster": true,
+          "winner_brier": 0.4403915
+        },
+        {
+          "county": "花蓮縣",
+          "race_id": "local-executive-2026-county-a0b9b4804c8c",
+          "top_pick": "游淑貞",
+          "winner": "游淑貞",
+          "hit": true,
+          "candidate_errors_pp": [
+            37.95378117180488,
+            -16.309042142871576,
+            -29.462980357801467,
+            7.8182413288681545
+          ],
+          "nonmajor_signed_error_pp": -37.95378117180489,
+          "multiparty_roster": true,
+          "winner_brier": 0.005295499999999994
+        },
+        {
+          "county": "新北市",
+          "race_id": "local-executive-2026-county-a46602cecd9b",
+          "top_pick": "李四川",
+          "winner": "李四川",
+          "hit": true,
+          "candidate_errors_pp": [
+            -0.41994718837193545,
+            0.38508906763912165,
+            0.03485812073282757
+          ],
+          "nonmajor_signed_error_pp": 0.03485812073282757,
+          "multiparty_roster": true,
+          "winner_brier": 0.45984050000000004
+        },
+        {
+          "county": "基隆市",
+          "race_id": "local-executive-2026-county-b1067dd41531",
+          "top_pick": "謝國樑",
+          "winner": "謝國樑",
+          "hit": true,
+          "candidate_errors_pp": [
+            -5.289765732556887,
+            1.7759619170608758,
+            3.5138038154960114
+          ],
+          "nonmajor_signed_error_pp": 3.5138038154960114,
+          "multiparty_roster": true,
+          "winner_brier": 0.35076650000000004
+        },
+        {
+          "county": "嘉義市",
+          "race_id": "local-executive-2026-county-c7cf2c480cf8",
+          "top_pick": "張啓楷",
+          "winner": "王美惠",
+          "hit": false,
+          "candidate_errors_pp": [
+            3.8013196391921182,
+            -11.643609616027888,
+            1.1470037572385792,
+            2.319402767705329,
+            4.375883451891873
+          ],
+          "nonmajor_signed_error_pp": 11.643609616027899,
+          "multiparty_roster": true,
+          "winner_brier": 0.628447
+        },
+        {
+          "county": "苗栗縣",
+          "race_id": "local-executive-2026-county-cff72749bf92",
+          "top_pick": "鍾東錦",
+          "winner": "鍾東錦",
+          "hit": true,
+          "candidate_errors_pp": [
+            9.180411777049208,
+            -9.180411777049216
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.4023045
+        },
+        {
+          "county": "臺北市",
+          "race_id": "local-executive-2026-county-e35db3914937",
+          "top_pick": "蔣萬安",
+          "winner": "蔣萬安",
+          "hit": true,
+          "candidate_errors_pp": [
+            4.189255700895486,
+            -8.613521609749121,
+            4.219233975098872,
+            -7.609899540233002,
+            4.521820288178283,
+            3.293111185809484
+          ],
+          "nonmajor_signed_error_pp": 16.223421149982123,
+          "multiparty_roster": true,
+          "winner_brier": 0.386025
+        },
+        {
+          "county": "桃園市",
+          "race_id": "local-executive-2026-county-eed891611f5f",
+          "top_pick": "張善政",
+          "winner": "張善政",
+          "hit": true,
+          "candidate_errors_pp": [
+            2.5286880477773366,
+            -2.5286880477773366
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.41405
+        },
+        {
+          "county": "南投縣",
+          "race_id": "local-executive-2026-county-f86a4b628d2b",
+          "top_pick": "許淑華",
+          "winner": "許淑華",
+          "hit": true,
+          "candidate_errors_pp": [
+            7.734068571931459,
+            -7.734068571931452
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.366368
+        }
+      ]
+    },
+    "replace_t3_with_previous_nonmajor_share": {
+      "hits": 13,
+      "races_scored": 22,
+      "candidate_mae_pp": 12.805452285223732,
+      "nonmajor_mae_pp_where_present": 18.81255032226917,
+      "multiclass_brier": 0.5744777272727273,
+      "races": [
+        {
+          "county": "彰化縣",
+          "race_id": "local-executive-2026-county-1175fce2e312",
+          "top_pick": "魏平政",
+          "winner": "陳素月",
+          "hit": false,
+          "candidate_errors_pp": [
+            -9.45127750503378,
+            -7.938522978112196,
+            14.812407663009559,
+            2.577392820136426
+          ],
+          "nonmajor_signed_error_pp": -6.873884684897353,
+          "multiparty_roster": true,
+          "winner_brier": 0.826922
+        },
+        {
+          "county": "澎湖縣",
+          "race_id": "local-executive-2026-county-1fa460ca48ae",
+          "top_pick": "葉竹林",
+          "winner": "陳振中",
+          "hit": false,
+          "candidate_errors_pp": [
+            18.233805901818606,
+            27.711914523711496,
+            6.014104419919518,
+            -29.901863096494345,
+            1.5822792700588146,
+            -23.640241019014088
+          ],
+          "nonmajor_signed_error_pp": 53.54210411550844,
+          "multiparty_roster": true,
+          "winner_brier": 1.2078045
+        },
+        {
+          "county": "臺南市",
+          "race_id": "local-executive-2026-county-2555d8a05557",
+          "top_pick": "陳亭妃",
+          "winner": "陳亭妃",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.8155436870464876,
+            -16.22103582306428,
+            7.337377537824944,
+            8.06811459819285
+          ],
+          "nonmajor_signed_error_pp": 8.152921224871431,
+          "multiparty_roster": true,
+          "winner_brier": 0.030213499999999987
+        },
+        {
+          "county": "連江縣",
+          "race_id": "local-executive-2026-county-2a330ebd3aa7",
+          "top_pick": "王忠銘",
+          "winner": "王忠銘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -19.670721308111617,
+            19.670721308111617
+          ],
+          "nonmajor_signed_error_pp": -19.670721308111617,
+          "multiparty_roster": true,
+          "winner_brier": 0.02668050000000001
+        },
+        {
+          "county": "臺東縣",
+          "race_id": "local-executive-2026-county-2f29ef121b19",
+          "top_pick": "吳秀華",
+          "winner": "吳秀華",
+          "hit": true,
+          "candidate_errors_pp": [
+            -0.04645444261716558,
+            1.641796790657499,
+            -0.3494985068664107,
+            -1.2458438411739223
+          ],
+          "nonmajor_signed_error_pp": 1.5953423480403335,
+          "multiparty_roster": true,
+          "winner_brier": 0.172878
+        },
+        {
+          "county": "宜蘭縣",
+          "race_id": "local-executive-2026-county-2f3ede12c290",
+          "top_pick": "吳宗憲",
+          "winner": "林國漳",
+          "hit": false,
+          "candidate_errors_pp": [
+            -23.017878068391454,
+            15.457269225144321,
+            9.423261106943675,
+            -8.810756246612968,
+            6.948103982916408
+          ],
+          "nonmajor_signed_error_pp": 31.828634315004404,
+          "multiparty_roster": true,
+          "winner_brier": 0.6399925000000001
+        },
+        {
+          "county": "雲林縣",
+          "race_id": "local-executive-2026-county-343b71f65d13",
+          "top_pick": "劉建國",
+          "winner": "劉建國",
+          "hit": true,
+          "candidate_errors_pp": [
+            -22.144052810191376,
+            0.02107152519456612,
+            -0.2047269619905483,
+            22.327708246987363
+          ],
+          "nonmajor_signed_error_pp": -0.18365543679598217,
+          "multiparty_roster": true,
+          "winner_brier": 0.06771200000000002
+        },
+        {
+          "county": "嘉義縣",
+          "race_id": "local-executive-2026-county-364b2e14f33d",
+          "top_pick": "蔡易餘",
+          "winner": "蔡易餘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -4.388394019514735,
+            4.3883940195147275
+          ],
+          "nonmajor_signed_error_pp": 4.3883940195147275,
+          "multiparty_roster": true,
+          "winner_brier": 0.4522005
+        },
+        {
+          "county": "臺中市",
+          "race_id": "local-executive-2026-county-39a14e2e8228",
+          "top_pick": "何欣純",
+          "winner": "何欣純",
+          "hit": true,
+          "candidate_errors_pp": [
+            -0.4952656555697956,
+            -0.2409700933325709,
+            0.7362357489023631
+          ],
+          "nonmajor_signed_error_pp": 0.7362357489023631,
+          "multiparty_roster": true,
+          "winner_brier": 0.43245
+        },
+        {
+          "county": "新竹市",
+          "race_id": "local-executive-2026-county-3bbf653c4d64",
+          "top_pick": "莊競程",
+          "winner": "高虹安",
+          "hit": false,
+          "candidate_errors_pp": [
+            -23.818100691169796,
+            8.28622997105434,
+            15.53187072011545
+          ],
+          "nonmajor_signed_error_pp": -15.531870720115457,
+          "multiparty_roster": true,
+          "winner_brier": 0.8827714999999999
+        },
+        {
+          "county": "新竹縣",
+          "race_id": "local-executive-2026-county-3db00425a6dd",
+          "top_pick": "鄭朝方",
+          "winner": "鄭朝方",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.398065963273339,
+            -0.9876732189270427,
+            4.385739182200376
+          ],
+          "nonmajor_signed_error_pp": 4.385739182200376,
+          "multiparty_roster": true,
+          "winner_brier": 0.24872850000000002
+        },
+        {
+          "county": "金門縣",
+          "race_id": "local-executive-2026-county-70749066df2a",
+          "top_pick": "陳玉珍",
+          "winner": "陳玉珍",
+          "hit": true,
+          "candidate_errors_pp": [
+            1.2532838506250414,
+            6.49454834998454,
+            7.7157490778496785,
+            5.338900321072508,
+            1.49217023440599,
+            -25.94839261141308,
+            3.653740777475318
+          ],
+          "nonmajor_signed_error_pp": -5.338900321072512,
+          "multiparty_roster": true,
+          "winner_brier": 0.008513500000000002
+        },
+        {
+          "county": "屏東縣",
+          "race_id": "local-executive-2026-county-780b480cd047",
+          "top_pick": "蘇清泉",
+          "winner": "周春米",
+          "hit": false,
+          "candidate_errors_pp": [
+            -16.73620854334878,
+            16.736208543348774
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.6716405000000001
+        },
+        {
+          "county": "高雄市",
+          "race_id": "local-executive-2026-county-800c9be4cf11",
+          "top_pick": "賴瑞隆",
+          "winner": "賴瑞隆",
+          "hit": true,
+          "candidate_errors_pp": [
+            -2.9148297130744254,
+            0.802255850558957,
+            1.246607310180316,
+            -1.0261702301576037,
+            1.8921367824927589
+          ],
+          "nonmajor_signed_error_pp": 3.9409999432320317,
+          "multiparty_roster": true,
+          "winner_brier": 0.2808825
+        },
+        {
+          "county": "花蓮縣",
+          "race_id": "local-executive-2026-county-a0b9b4804c8c",
+          "top_pick": "游淑貞",
+          "winner": "游淑貞",
+          "hit": true,
+          "candidate_errors_pp": [
+            50.525749671804874,
+            -22.252108942871573,
+            -32.12986925780147,
+            3.856228528868155
+          ],
+          "nonmajor_signed_error_pp": -50.52574967180488,
+          "multiparty_roster": true,
+          "winner_brier": 0.00028850000000000034
+        },
+        {
+          "county": "新北市",
+          "race_id": "local-executive-2026-county-a46602cecd9b",
+          "top_pick": "李四川",
+          "winner": "李四川",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.35735996162806316,
+            0.13090271763911687,
+            -0.4882626792671725
+          ],
+          "nonmajor_signed_error_pp": -0.4882626792671725,
+          "multiparty_roster": true,
+          "winner_brier": 0.35112200000000005
+        },
+        {
+          "county": "基隆市",
+          "race_id": "local-executive-2026-county-b1067dd41531",
+          "top_pick": "魏造文",
+          "winner": "謝國樑",
+          "hit": false,
+          "candidate_errors_pp": [
+            -22.522769882556883,
+            -28.596847532939126,
+            51.119617415496016
+          ],
+          "nonmajor_signed_error_pp": 51.119617415496016,
+          "multiparty_roster": true,
+          "winner_brier": 1.1267645
+        },
+        {
+          "county": "嘉義市",
+          "race_id": "local-executive-2026-county-c7cf2c480cf8",
+          "top_pick": "張啓楷",
+          "winner": "王美惠",
+          "hit": false,
+          "candidate_errors_pp": [
+            7.7458195391921185,
+            -26.149523416027893,
+            2.5063762572385797,
+            4.972944217705328,
+            10.924383401891866
+          ],
+          "nonmajor_signed_error_pp": 26.149523416027893,
+          "multiparty_roster": true,
+          "winner_brier": 1.0245324999999998
+        },
+        {
+          "county": "苗栗縣",
+          "race_id": "local-executive-2026-county-cff72749bf92",
+          "top_pick": "鍾東錦",
+          "winner": "鍾東錦",
+          "hit": true,
+          "candidate_errors_pp": [
+            -5.1622950229507865,
+            5.1622950229507865
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.12004999999999999
+        },
+        {
+          "county": "臺北市",
+          "race_id": "local-executive-2026-county-e35db3914937",
+          "top_pick": "蔣萬安",
+          "winner": "蔣萬安",
+          "hit": true,
+          "candidate_errors_pp": [
+            17.21612330089549,
+            -30.306000709749117,
+            12.955301975098871,
+            -23.867348540233007,
+            15.527902988178282,
+            8.474020985809485
+          ],
+          "nonmajor_signed_error_pp": 54.173349249982124,
+          "multiparty_roster": true,
+          "winner_brier": 0.637722
+        },
+        {
+          "county": "桃園市",
+          "race_id": "local-executive-2026-county-eed891611f5f",
+          "top_pick": "黃世杰",
+          "winner": "張善政",
+          "hit": false,
+          "candidate_errors_pp": [
+            42.175384147777336,
+            -42.175384147777336
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 1.8355279999999998
+        },
+        {
+          "county": "南投縣",
+          "race_id": "local-executive-2026-county-f86a4b628d2b",
+          "top_pick": "温世政",
+          "winner": "許淑華",
+          "hit": false,
+          "candidate_errors_pp": [
+            42.37346407193146,
+            -42.37346407193145
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 1.5931125
+        }
+      ]
+    },
+    "no_candidate_residual_offset": {
+      "hits": 17,
+      "races_scored": 22,
+      "candidate_mae_pp": 6.964696667567586,
+      "nonmajor_mae_pp_where_present": 9.415400587587433,
+      "multiclass_brier": 0.3894231818181818,
+      "races": [
+        {
+          "county": "彰化縣",
+          "race_id": "local-executive-2026-county-1175fce2e312",
+          "top_pick": "魏平政",
+          "winner": "陳素月",
+          "hit": false,
+          "candidate_errors_pp": [
+            -8.99553790503378,
+            -2.1187775781122014,
+            9.674510213009562,
+            1.4398052701364248
+          ],
+          "nonmajor_signed_error_pp": -7.555732634897355,
+          "multiparty_roster": true,
+          "winner_brier": 0.6244125
+        },
+        {
+          "county": "澎湖縣",
+          "race_id": "local-executive-2026-county-1fa460ca48ae",
+          "top_pick": "陳振中",
+          "winner": "陳振中",
+          "hit": true,
+          "candidate_errors_pp": [
+            -7.814265798181395,
+            8.3404047737115,
+            4.865849869919516,
+            -9.836659396494348,
+            7.4628304700588135,
+            -3.018159919014085
+          ],
+          "nonmajor_signed_error_pp": 12.854819315508433,
+          "multiparty_roster": true,
+          "winner_brier": 0.4541245
+        },
+        {
+          "county": "臺南市",
+          "race_id": "local-executive-2026-county-2555d8a05557",
+          "top_pick": "陳亭妃",
+          "winner": "陳亭妃",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.7210603870464878,
+            -10.692918473064282,
+            2.512979487824944,
+            7.45887859819284
+          ],
+          "nonmajor_signed_error_pp": 3.234039874871432,
+          "multiparty_roster": true,
+          "winner_brier": 0.06792750000000002
+        },
+        {
+          "county": "連江縣",
+          "race_id": "local-executive-2026-county-2a330ebd3aa7",
+          "top_pick": "王忠銘",
+          "winner": "王忠銘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -32.43389360811162,
+            32.43389360811161
+          ],
+          "nonmajor_signed_error_pp": -32.43389360811162,
+          "multiparty_roster": true,
+          "winner_brier": 0.0010124999999999984
+        },
+        {
+          "county": "臺東縣",
+          "race_id": "local-executive-2026-county-2f29ef121b19",
+          "top_pick": "吳秀華",
+          "winner": "吳秀華",
+          "hit": true,
+          "candidate_errors_pp": [
+            1.2810855573828344,
+            1.2017964906574992,
+            -7.568923956866406,
+            5.0860419088260755
+          ],
+          "nonmajor_signed_error_pp": 2.4828820480403335,
+          "multiparty_roster": true,
+          "winner_brier": 0.3140345
+        },
+        {
+          "county": "宜蘭縣",
+          "race_id": "local-executive-2026-county-2f3ede12c290",
+          "top_pick": "吳宗憲",
+          "winner": "林國漳",
+          "hit": false,
+          "candidate_errors_pp": [
+            -10.925324918391446,
+            3.99405922514432,
+            3.997042056943675,
+            -0.5663902466129613,
+            3.500613882916408
+          ],
+          "nonmajor_signed_error_pp": 11.491715165004404,
+          "multiparty_roster": true,
+          "winner_brier": 0.5168634999999999
+        },
+        {
+          "county": "雲林縣",
+          "race_id": "local-executive-2026-county-343b71f65d13",
+          "top_pick": "劉建國",
+          "winner": "劉建國",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.8931643601913706,
+            2.7449565751945655,
+            2.744058888009452,
+            -1.5958511030126346
+          ],
+          "nonmajor_signed_error_pp": 5.489015463204018,
+          "multiparty_roster": true,
+          "winner_brier": 0.44001100000000004
+        },
+        {
+          "county": "嘉義縣",
+          "race_id": "local-executive-2026-county-364b2e14f33d",
+          "top_pick": "蔡易餘",
+          "winner": "蔡易餘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.5490281195147375,
+            3.5490281195147304
+          ],
+          "nonmajor_signed_error_pp": 3.5490281195147304,
+          "multiparty_roster": true,
+          "winner_brier": 0.44179999999999997
+        },
+        {
+          "county": "臺中市",
+          "race_id": "local-executive-2026-county-39a14e2e8228",
+          "top_pick": "何欣純",
+          "winner": "何欣純",
+          "hit": true,
+          "candidate_errors_pp": [
+            -0.22313200556980206,
+            0.09998805666743493,
+            0.12314394890236302
+          ],
+          "nonmajor_signed_error_pp": 0.12314394890236302,
+          "multiparty_roster": true,
+          "winner_brier": 0.43338050000000006
+        },
+        {
+          "county": "新竹市",
+          "race_id": "local-executive-2026-county-3bbf653c4d64",
+          "top_pick": "高虹安",
+          "winner": "高虹安",
+          "hit": true,
+          "candidate_errors_pp": [
+            -6.552276491169799,
+            2.11830737105434,
+            4.433969120115464
+          ],
+          "nonmajor_signed_error_pp": -4.433969120115459,
+          "multiparty_roster": true,
+          "winner_brier": 0.39921650000000003
+        },
+        {
+          "county": "新竹縣",
+          "race_id": "local-executive-2026-county-3db00425a6dd",
+          "top_pick": "徐欣瑩",
+          "winner": "鄭朝方",
+          "hit": false,
+          "candidate_errors_pp": [
+            14.378182386726664,
+            -15.298422268927041,
+            0.9202398822003772
+          ],
+          "nonmajor_signed_error_pp": 0.9202398822003772,
+          "multiparty_roster": true,
+          "winner_brier": 0.7284259999999999
+        },
+        {
+          "county": "金門縣",
+          "race_id": "local-executive-2026-county-70749066df2a",
+          "top_pick": "陳玉珍",
+          "winner": "陳玉珍",
+          "hit": true,
+          "candidate_errors_pp": [
+            4.6977929506250415,
+            6.39135049998454,
+            5.000256427849681,
+            -1.730536028927503,
+            4.79341288440599,
+            -23.33644811141308,
+            4.184171377475319
+          ],
+          "nonmajor_signed_error_pp": 1.7305360289274914,
+          "multiparty_roster": true,
+          "winner_brier": 0.013933999999999997
+        },
+        {
+          "county": "屏東縣",
+          "race_id": "local-executive-2026-county-780b480cd047",
+          "top_pick": "周春米",
+          "winner": "周春米",
+          "hit": true,
+          "candidate_errors_pp": [
+            -10.203612493348786,
+            10.203612493348786
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.476288
+        },
+        {
+          "county": "高雄市",
+          "race_id": "local-executive-2026-county-800c9be4cf11",
+          "top_pick": "賴瑞隆",
+          "winner": "賴瑞隆",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.8064576630744256,
+            1.7365917005589573,
+            1.8355381101803157,
+            -1.73337288015761,
+            1.9677007324927582
+          ],
+          "nonmajor_signed_error_pp": 5.539830543232031,
+          "multiparty_roster": true,
+          "winner_brier": 0.28202350000000004
+        },
+        {
+          "county": "花蓮縣",
+          "race_id": "local-executive-2026-county-a0b9b4804c8c",
+          "top_pick": "游淑貞",
+          "winner": "游淑貞",
+          "hit": true,
+          "candidate_errors_pp": [
+            37.99796017180488,
+            -16.847257592871575,
+            -29.147421707801463,
+            7.996719128868156
+          ],
+          "nonmajor_signed_error_pp": -37.997960171804884,
+          "multiparty_roster": true,
+          "winner_brier": 0.004214500000000006
+        },
+        {
+          "county": "新北市",
+          "race_id": "local-executive-2026-county-a46602cecd9b",
+          "top_pick": "李四川",
+          "winner": "李四川",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.31264956162806357,
+            -2.427614232360881,
+            2.114964670732828
+          ],
+          "nonmajor_signed_error_pp": 2.114964670732828,
+          "multiparty_roster": true,
+          "winner_brier": 0.48019999999999996
+        },
+        {
+          "county": "基隆市",
+          "race_id": "local-executive-2026-county-b1067dd41531",
+          "top_pick": "謝國樑",
+          "winner": "謝國樑",
+          "hit": true,
+          "candidate_errors_pp": [
+            -1.946266132556886,
+            -2.253648032939118,
+            4.199914165496011
+          ],
+          "nonmajor_signed_error_pp": 4.199914165496011,
+          "multiparty_roster": true,
+          "winner_brier": 0.4508205
+        },
+        {
+          "county": "嘉義市",
+          "race_id": "local-executive-2026-county-c7cf2c480cf8",
+          "top_pick": "張啓楷",
+          "winner": "王美惠",
+          "hit": false,
+          "candidate_errors_pp": [
+            3.823740139192118,
+            -13.481992566027898,
+            0.9325398072385793,
+            2.528625717705329,
+            6.197086901891872
+          ],
+          "nonmajor_signed_error_pp": 13.481992566027898,
+          "multiparty_roster": true,
+          "winner_brier": 0.6363635
+        },
+        {
+          "county": "苗栗縣",
+          "race_id": "local-executive-2026-county-cff72749bf92",
+          "top_pick": "鍾東錦",
+          "winner": "鍾東錦",
+          "hit": true,
+          "candidate_errors_pp": [
+            10.303384077049209,
+            -10.303384077049216
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.456968
+        },
+        {
+          "county": "臺北市",
+          "race_id": "local-executive-2026-county-e35db3914937",
+          "top_pick": "蔣萬安",
+          "winner": "蔣萬安",
+          "hit": true,
+          "candidate_errors_pp": [
+            5.152808550895485,
+            -12.66956095974912,
+            5.132727375098872,
+            -7.173972290233003,
+            5.1214705881782825,
+            4.436526735809483
+          ],
+          "nonmajor_signed_error_pp": 19.843533249982123,
+          "multiparty_roster": true,
+          "winner_brier": 0.31532250000000006
+        },
+        {
+          "county": "桃園市",
+          "race_id": "local-executive-2026-county-eed891611f5f",
+          "top_pick": "黃世杰",
+          "winner": "張善政",
+          "hit": false,
+          "candidate_errors_pp": [
+            7.538530397777336,
+            -7.538530397777336
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.5428820000000001
+        },
+        {
+          "county": "南投縣",
+          "race_id": "local-executive-2026-county-f86a4b628d2b",
+          "top_pick": "許淑華",
+          "winner": "許淑華",
+          "hit": true,
+          "candidate_errors_pp": [
+            12.387413721931452,
+            -12.387413721931438
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.48708450000000003
+        }
+      ]
+    },
+    "neutral_major_party_split_on_integrated_races": {
+      "hits": 15,
+      "races_scored": 22,
+      "candidate_mae_pp": 7.064577610777463,
+      "nonmajor_mae_pp_where_present": 9.425215070920768,
+      "multiclass_brier": 0.40031738636363634,
+      "races": [
+        {
+          "county": "彰化縣",
+          "race_id": "local-executive-2026-county-1175fce2e312",
+          "top_pick": "魏平政",
+          "winner": "陳素月",
+          "hit": false,
+          "candidate_errors_pp": [
+            -9.00425535503378,
+            -0.3575536281121998,
+            7.927329013009562,
+            1.4344799701364253
+          ],
+          "nonmajor_signed_error_pp": -7.569775384897356,
+          "multiparty_roster": true,
+          "winner_brier": 0.5676545
+        },
+        {
+          "county": "澎湖縣",
+          "race_id": "local-executive-2026-county-1fa460ca48ae",
+          "top_pick": "陳振中",
+          "winner": "陳振中",
+          "hit": true,
+          "candidate_errors_pp": [
+            -7.916186398181397,
+            8.3552537237115,
+            4.861945169919518,
+            -10.714651046494346,
+            7.532113420058813,
+            -2.1184748690140935
+          ],
+          "nonmajor_signed_error_pp": 12.833125915508436,
+          "multiparty_roster": true,
+          "winner_brier": 0.49620149999999996
+        },
+        {
+          "county": "臺南市",
+          "race_id": "local-executive-2026-county-2555d8a05557",
+          "top_pick": "陳亭妃",
+          "winner": "陳亭妃",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.7230316370464878,
+            -10.033476223064277,
+            2.5419003378249436,
+            6.768544248192853
+          ],
+          "nonmajor_signed_error_pp": 3.2649319748714314,
+          "multiparty_roster": true,
+          "winner_brier": 0.07903450000000001
+        },
+        {
+          "county": "連江縣",
+          "race_id": "local-executive-2026-county-2a330ebd3aa7",
+          "top_pick": "王忠銘",
+          "winner": "王忠銘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -32.44727595811162,
+            32.4472759581116
+          ],
+          "nonmajor_signed_error_pp": -32.44727595811162,
+          "multiparty_roster": true,
+          "winner_brier": 0.0010124999999999984
+        },
+        {
+          "county": "臺東縣",
+          "race_id": "local-executive-2026-county-2f29ef121b19",
+          "top_pick": "吳秀華",
+          "winner": "吳秀華",
+          "hit": true,
+          "candidate_errors_pp": [
+            1.2743558573828342,
+            1.1916640406574996,
+            -13.598065256866406,
+            11.132045358826076
+          ],
+          "nonmajor_signed_error_pp": 2.466019898040334,
+          "multiparty_roster": true,
+          "winner_brier": 0.48020399999999996
+        },
+        {
+          "county": "宜蘭縣",
+          "race_id": "local-executive-2026-county-2f3ede12c290",
+          "top_pick": "吳宗憲",
+          "winner": "林國漳",
+          "hit": false,
+          "candidate_errors_pp": [
+            -11.067067868391447,
+            3.9948760751443206,
+            3.9736136069436743,
+            -0.4034811966129652,
+            3.502059382916409
+          ],
+          "nonmajor_signed_error_pp": 11.470549065004404,
+          "multiparty_roster": true,
+          "winner_brier": 0.5224840000000001
+        },
+        {
+          "county": "雲林縣",
+          "race_id": "local-executive-2026-county-343b71f65d13",
+          "top_pick": "劉建國",
+          "winner": "劉建國",
+          "hit": true,
+          "candidate_errors_pp": [
+            -4.3634644601913735,
+            2.726677975194567,
+            2.757978938009452,
+            -1.1211924530126325
+          ],
+          "nonmajor_signed_error_pp": 5.484656913204018,
+          "multiparty_roster": true,
+          "winner_brier": 0.42189950000000004
+        },
+        {
+          "county": "嘉義縣",
+          "race_id": "local-executive-2026-county-364b2e14f33d",
+          "top_pick": "蔡易餘",
+          "winner": "蔡易餘",
+          "hit": true,
+          "candidate_errors_pp": [
+            -3.605249719514731,
+            3.605249719514738
+          ],
+          "nonmajor_signed_error_pp": 3.605249719514738,
+          "multiparty_roster": true,
+          "winner_brier": 0.44179999999999997
+        },
+        {
+          "county": "臺中市",
+          "race_id": "local-executive-2026-county-39a14e2e8228",
+          "top_pick": "何欣純",
+          "winner": "何欣純",
+          "hit": true,
+          "candidate_errors_pp": [
+            -0.17152420556979564,
+            0.049021706667431886,
+            0.1225024989023632
+          ],
+          "nonmajor_signed_error_pp": 0.1225024989023632,
+          "multiparty_roster": true,
+          "winner_brier": 0.43245
+        },
+        {
+          "county": "新竹市",
+          "race_id": "local-executive-2026-county-3bbf653c4d64",
+          "top_pick": "高虹安",
+          "winner": "高虹安",
+          "hit": true,
+          "candidate_errors_pp": [
+            -6.783112841169803,
+            2.1140498710543403,
+            4.669062970115462
+          ],
+          "nonmajor_signed_error_pp": -4.669062970115463,
+          "multiparty_roster": true,
+          "winner_brier": 0.40639650000000005
+        },
+        {
+          "county": "新竹縣",
+          "race_id": "local-executive-2026-county-3db00425a6dd",
+          "top_pick": "徐欣瑩",
+          "winner": "鄭朝方",
+          "hit": false,
+          "candidate_errors_pp": [
+            8.756632586726667,
+            -9.670350818927048,
+            0.9137182322003765
+          ],
+          "nonmajor_signed_error_pp": 0.9137182322003765,
+          "multiparty_roster": true,
+          "winner_brier": 0.5366494999999999
+        },
+        {
+          "county": "金門縣",
+          "race_id": "local-executive-2026-county-70749066df2a",
+          "top_pick": "陳玉珍",
+          "winner": "陳玉珍",
+          "hit": true,
+          "candidate_errors_pp": [
+            4.666027700625041,
+            6.37932474998454,
+            4.974514627849682,
+            -1.5974703289274998,
+            4.78804458440599,
+            -23.35598356141308,
+            4.1455422274753175
+          ],
+          "nonmajor_signed_error_pp": 1.59747032892749,
+          "multiparty_roster": true,
+          "winner_brier": 0.013419499999999997
+        },
+        {
+          "county": "屏東縣",
+          "race_id": "local-executive-2026-county-780b480cd047",
+          "top_pick": "周春米",
+          "winner": "周春米",
+          "hit": true,
+          "candidate_errors_pp": [
+            -10.915542993348787,
+            10.915542993348787
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.504008
+        },
+        {
+          "county": "高雄市",
+          "race_id": "local-executive-2026-county-800c9be4cf11",
+          "top_pick": "賴瑞隆",
+          "winner": "賴瑞隆",
+          "hit": true,
+          "candidate_errors_pp": [
+            -4.01235871307442,
+            1.729108300558957,
+            1.8374190101803158,
+            -1.524694330157601,
+            1.9705257324927583
+          ],
+          "nonmajor_signed_error_pp": 5.5370530432320315,
+          "multiparty_roster": true,
+          "winner_brier": 0.298015
+        },
+        {
+          "county": "花蓮縣",
+          "race_id": "local-executive-2026-county-a0b9b4804c8c",
+          "top_pick": "游淑貞",
+          "winner": "游淑貞",
+          "hit": true,
+          "candidate_errors_pp": [
+            38.13292357180488,
+            -16.904071992871575,
+            -29.186718157801465,
+            7.957866578868154
+          ],
+          "nonmajor_signed_error_pp": -38.13292357180489,
+          "multiparty_roster": true,
+          "winner_brier": 0.004144999999999999
+        },
+        {
+          "county": "新北市",
+          "race_id": "local-executive-2026-county-a46602cecd9b",
+          "top_pick": "李四川",
+          "winner": "李四川",
+          "hit": true,
+          "candidate_errors_pp": [
+            0.34190096162806327,
+            -2.4579563323608795,
+            2.116055370732828
+          ],
+          "nonmajor_signed_error_pp": 2.116055370732828,
+          "multiparty_roster": true,
+          "winner_brier": 0.48314450000000003
+        },
+        {
+          "county": "基隆市",
+          "race_id": "local-executive-2026-county-b1067dd41531",
+          "top_pick": "童子瑋",
+          "winner": "謝國樑",
+          "hit": false,
+          "candidate_errors_pp": [
+            -0.23803448255688409,
+            -3.9793499329391224,
+            4.217384415496011
+          ],
+          "nonmajor_signed_error_pp": 4.217384415496011,
+          "multiparty_roster": true,
+          "winner_brier": 0.5116295
+        },
+        {
+          "county": "嘉義市",
+          "race_id": "local-executive-2026-county-c7cf2c480cf8",
+          "top_pick": "張啓楷",
+          "winner": "王美惠",
+          "hit": false,
+          "candidate_errors_pp": [
+            3.810585839192118,
+            -13.397841666027894,
+            0.9034912072385795,
+            2.5345063677053288,
+            6.149258251891872
+          ],
+          "nonmajor_signed_error_pp": 13.3978416660279,
+          "multiparty_roster": true,
+          "winner_brier": 0.6363635
+        },
+        {
+          "county": "苗栗縣",
+          "race_id": "local-executive-2026-county-cff72749bf92",
+          "top_pick": "鍾東錦",
+          "winner": "鍾東錦",
+          "hit": true,
+          "candidate_errors_pp": [
+            11.311949427049207,
+            -11.311949427049207
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.49104050000000005
+        },
+        {
+          "county": "臺北市",
+          "race_id": "local-executive-2026-county-e35db3914937",
+          "top_pick": "蔣萬安",
+          "winner": "蔣萬安",
+          "hit": true,
+          "candidate_errors_pp": [
+            5.152808500895485,
+            -12.64696925974912,
+            5.141620125098872,
+            -7.161305090233007,
+            5.099675938178283,
+            4.414169785809484
+          ],
+          "nonmajor_signed_error_pp": 19.808274349982124,
+          "multiparty_roster": true,
+          "winner_brier": 0.31409800000000004
+        },
+        {
+          "county": "桃園市",
+          "race_id": "local-executive-2026-county-eed891611f5f",
+          "top_pick": "黃世杰",
+          "winner": "張善政",
+          "hit": false,
+          "candidate_errors_pp": [
+            8.739266697777339,
+            -8.739266697777339
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.5864444999999999
+        },
+        {
+          "county": "南投縣",
+          "race_id": "local-executive-2026-county-f86a4b628d2b",
+          "top_pick": "温世政",
+          "winner": "許淑華",
+          "hit": false,
+          "candidate_errors_pp": [
+            15.310497971931468,
+            -15.310497971931454
+          ],
+          "nonmajor_signed_error_pp": 0,
+          "multiparty_roster": false,
+          "winner_brier": 0.5788880000000001
+        }
+      ]
+    }
+  }
+}

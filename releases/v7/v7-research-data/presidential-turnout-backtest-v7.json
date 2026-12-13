@@ -1,0 +1,2694 @@
+{
+  "schema_version": 1,
+  "model_version": "v7-presidential-participation-ar-1",
+  "scope": "rolling_historical_research_only",
+  "promotion_status": "shadow_only",
+  "geography": "Counties mapped to 22 present-day groups by exact rename or documented merger.",
+  "national_weight_policy": "Previous cycle electorate for turnout, ballots cast for valid-ballot rate.",
+  "prior_strength_in_transitions": 2.0,
+  "metrics": {
+    "turnout": {
+      "folds": [
+        {
+          "test_year": 2004,
+          "train_years": [
+            1996,
+            2000
+          ],
+          "national_weight_year": 2000,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": 0.11679741494089364,
+            "fitted_persistence": 1.0074021867759435
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.7796723031599339,
+              "predicted": {
+                "persistence": 0.8116736814106676,
+                "county_history_mean": 0.7782341175667282,
+                "pooled_logit_ar": 0.8289501217488855
+              }
+            },
+            "嘉義市": {
+              "actual": 0.8052548873657331,
+              "predicted": {
+                "persistence": 0.8199536342561026,
+                "county_history_mean": 0.7811662288457352,
+                "pooled_logit_ar": 0.8366791409246959
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.7802936212977359,
+              "predicted": {
+                "persistence": 0.7823141840068956,
+                "county_history_mean": 0.740269206110717,
+                "pooled_logit_ar": 0.8014117215870938
+              }
+            },
+            "基隆市": {
+              "actual": 0.783507035900826,
+              "predicted": {
+                "persistence": 0.8265069607928619,
+                "county_history_mean": 0.7969979155771008,
+                "pooled_logit_ar": 0.8427846268876452
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.7845663922151258,
+              "predicted": {
+                "persistence": 0.8102864371444098,
+                "county_history_mean": 0.7752216199490096,
+                "pooled_logit_ar": 0.8276535630957388
+              }
+            },
+            "屏東縣": {
+              "actual": 0.789222962580229,
+              "predicted": {
+                "persistence": 0.8023115745516769,
+                "county_history_mean": 0.7745413557948057,
+                "pooled_logit_ar": 0.8201910555412861
+              }
+            },
+            "彰化縣": {
+              "actual": 0.8017848586740628,
+              "predicted": {
+                "persistence": 0.8408269397092877,
+                "county_history_mean": 0.8063071051355326,
+                "pooled_logit_ar": 0.8560894013979026
+              }
+            },
+            "新北市": {
+              "actual": 0.8131081571149961,
+              "predicted": {
+                "persistence": 0.8377012754281513,
+                "county_history_mean": 0.8022813233599804,
+                "pooled_logit_ar": 0.8531896403098849
+              }
+            },
+            "新竹市": {
+              "actual": 0.8121757419098641,
+              "predicted": {
+                "persistence": 0.8365404278353615,
+                "county_history_mean": 0.8086106766362628,
+                "pooled_logit_ar": 0.8521120760452373
+              }
+            },
+            "新竹縣": {
+              "actual": 0.8180152747347964,
+              "predicted": {
+                "persistence": 0.8510223854304995,
+                "county_history_mean": 0.8231495704638488,
+                "pooled_logit_ar": 0.8655310945598522
+              }
+            },
+            "桃園市": {
+              "actual": 0.8132559743477352,
+              "predicted": {
+                "persistence": 0.8415982538987123,
+                "county_history_mean": 0.8103547738416246,
+                "pooled_logit_ar": 0.8568045974580533
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.6616435401538572,
+              "predicted": {
+                "persistence": 0.6965802086704579,
+                "county_history_mean": 0.6715630491040891,
+                "pooled_logit_ar": 0.7198435958352452
+              }
+            },
+            "臺中市": {
+              "actual": 0.8120377314430188,
+              "predicted": {
+                "persistence": 0.8447362282543307,
+                "county_history_mean": 0.816044683182962,
+                "pooled_logit_ar": 0.859712739661835
+              }
+            },
+            "臺北市": {
+              "actual": 0.8170513968273514,
+              "predicted": {
+                "persistence": 0.8353451719789129,
+                "county_history_mean": 0.798984191673993,
+                "pooled_logit_ar": 0.8510022245234324
+              }
+            },
+            "臺南市": {
+              "actual": 0.8106253060891827,
+              "predicted": {
+                "persistence": 0.8238509936758729,
+                "county_history_mean": 0.7898877639145834,
+                "pooled_logit_ar": 0.8403114235631532
+              }
+            },
+            "臺東縣": {
+              "actual": 0.6645197081911736,
+              "predicted": {
+                "persistence": 0.6894646213408664,
+                "county_history_mean": 0.6571596416102958,
+                "pooled_logit_ar": 0.7129981650780673
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.7097603862200869,
+              "predicted": {
+                "persistence": 0.7484244632493443,
+                "county_history_mean": 0.7117801456714337,
+                "pooled_logit_ar": 0.7693714774424463
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.7981522640407817,
+              "predicted": {
+                "persistence": 0.8359332616817646,
+                "county_history_mean": 0.8080115348588758,
+                "pooled_logit_ar": 0.8515483376319368
+              }
+            },
+            "連江縣": {
+              "actual": 0.6566256121086215,
+              "predicted": {
+                "persistence": 0.6892294593444018,
+                "county_history_mean": 0.6883887989918415,
+                "pooled_logit_ar": 0.7127717360934223
+              }
+            },
+            "金門縣": {
+              "actual": 0.64390448261416,
+              "predicted": {
+                "persistence": 0.6883657283288651,
+                "county_history_mean": 0.6897990867658238,
+                "pooled_logit_ar": 0.7119399735609159
+              }
+            },
+            "雲林縣": {
+              "actual": 0.7593827729990322,
+              "predicted": {
+                "persistence": 0.7722581484372096,
+                "county_history_mean": 0.7342555792263503,
+                "pooled_logit_ar": 0.7919324902606627
+              }
+            },
+            "高雄市": {
+              "actual": 0.8169419521996253,
+              "predicted": {
+                "persistence": 0.8401568707641972,
+                "county_history_mean": 0.8096080542729664,
+                "pooled_logit_ar": 0.8554679645497046
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 2.698084309104185,
+              "county_rmse_pp": 2.910012145944805,
+              "county_signed_bias_pp": 2.698084309104185,
+              "national_mae_pp": 2.4155309471729836,
+              "national_forecast": 0.8269405097776089,
+              "national_actual": 0.8027852003058791
+            },
+            "county_history_mean": {
+              "county_mae_pp": 1.418669760708921,
+              "county_rmse_pp": 1.8685283821254066,
+              "county_signed_bias_pp": -0.2676633619698589,
+              "national_mae_pp": 0.8801456543181541,
+              "national_forecast": 0.7939837437626975,
+              "national_actual": 0.8027852003058791
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 4.485430934405309,
+              "county_rmse_pp": 4.63531846988548,
+              "county_signed_bias_pp": 4.485430934405309,
+              "national_mae_pp": 4.0312151672895595,
+              "national_forecast": 0.8430973519787747,
+              "national_actual": 0.8027852003058791
+            }
+          }
+        },
+        {
+          "test_year": 2008,
+          "train_years": [
+            1996,
+            2000,
+            2004
+          ],
+          "national_weight_year": 2004,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": 0.04646485822122223,
+            "fitted_persistence": 1.0040480092251027
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.7211730309555323,
+              "predicted": {
+                "persistence": 0.7796723031599339,
+                "county_history_mean": 0.7787135127644634,
+                "pooled_logit_ar": 0.7875726931588741
+              }
+            },
+            "嘉義市": {
+              "actual": 0.7633617813716801,
+              "predicted": {
+                "persistence": 0.8052548873657331,
+                "county_history_mean": 0.7891957816857345,
+                "pooled_logit_ar": 0.8125546253080301
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.7231561822125814,
+              "predicted": {
+                "persistence": 0.7802936212977359,
+                "county_history_mean": 0.7536106778397234,
+                "pooled_logit_ar": 0.7881802320173898
+              }
+            },
+            "基隆市": {
+              "actual": 0.7608951154153543,
+              "predicted": {
+                "persistence": 0.783507035900826,
+                "county_history_mean": 0.7925009556850092,
+                "pooled_logit_ar": 0.7913217442234857
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.7397707259001329,
+              "predicted": {
+                "persistence": 0.7845663922151258,
+                "county_history_mean": 0.778336544037715,
+                "pooled_logit_ar": 0.7923571623028914
+              }
+            },
+            "屏東縣": {
+              "actual": 0.737513710882576,
+              "predicted": {
+                "persistence": 0.789222962580229,
+                "county_history_mean": 0.7794352247232801,
+                "pooled_logit_ar": 0.7969071251546217
+              }
+            },
+            "彰化縣": {
+              "actual": 0.7504540071866637,
+              "predicted": {
+                "persistence": 0.8017848586740628,
+                "county_history_mean": 0.804799689648376,
+                "pooled_logit_ar": 0.8091701053704377
+              }
+            },
+            "新北市": {
+              "actual": 0.7807958861578537,
+              "predicted": {
+                "persistence": 0.8131081571149961,
+                "county_history_mean": 0.8058902679449856,
+                "pooled_logit_ar": 0.8202096283571502
+              }
+            },
+            "新竹市": {
+              "actual": 0.7852012336905148,
+              "predicted": {
+                "persistence": 0.8121757419098641,
+                "county_history_mean": 0.8097990317274633,
+                "pooled_logit_ar": 0.8193010992984975
+              }
+            },
+            "新竹縣": {
+              "actual": 0.7933030719827694,
+              "predicted": {
+                "persistence": 0.8180152747347964,
+                "county_history_mean": 0.8214381385541647,
+                "pooled_logit_ar": 0.8249894920674824
+              }
+            },
+            "桃園市": {
+              "actual": 0.7758205085971684,
+              "predicted": {
+                "persistence": 0.8132559743477352,
+                "county_history_mean": 0.8113218406769948,
+                "pooled_logit_ar": 0.8203536502876692
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.6038658722460857,
+              "predicted": {
+                "persistence": 0.6616435401538572,
+                "county_history_mean": 0.6682565461206785,
+                "pooled_logit_ar": 0.6714662300525904
+              }
+            },
+            "臺中市": {
+              "actual": 0.7698716592753481,
+              "predicted": {
+                "persistence": 0.8120377314430188,
+                "county_history_mean": 0.814709032602981,
+                "pooled_logit_ar": 0.8191666163681164
+              }
+            },
+            "臺北市": {
+              "actual": 0.791856785155705,
+              "predicted": {
+                "persistence": 0.8170513968273514,
+                "county_history_mean": 0.8050065933917792,
+                "pooled_logit_ar": 0.8240508154579997
+              }
+            },
+            "臺南市": {
+              "actual": 0.754305190104154,
+              "predicted": {
+                "persistence": 0.8106253060891827,
+                "county_history_mean": 0.7968002779727832,
+                "pooled_logit_ar": 0.8177901748332247
+              }
+            },
+            "臺東縣": {
+              "actual": 0.6317875879286786,
+              "predicted": {
+                "persistence": 0.6645197081911736,
+                "county_history_mean": 0.6596129971372551,
+                "pooled_logit_ar": 0.6743114487582808
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.6885093167701863,
+              "predicted": {
+                "persistence": 0.7097603862200869,
+                "county_history_mean": 0.7111068925209847,
+                "pooled_logit_ar": 0.7189628449962738
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.7683399337420509,
+              "predicted": {
+                "persistence": 0.7981522640407817,
+                "county_history_mean": 0.8047251112528444,
+                "pooled_logit_ar": 0.8056256576878037
+              }
+            },
+            "連江縣": {
+              "actual": 0.5811704834605598,
+              "predicted": {
+                "persistence": 0.6566256121086215,
+                "county_history_mean": 0.6778010700307682,
+                "pooled_logit_ar": 0.6665004578555435
+              }
+            },
+            "金門縣": {
+              "actual": 0.5378210211675716,
+              "predicted": {
+                "persistence": 0.64390448261416,
+                "county_history_mean": 0.6745008853819359,
+                "pooled_logit_ar": 0.653901118858747
+              }
+            },
+            "雲林縣": {
+              "actual": 0.7005759327528581,
+              "predicted": {
+                "persistence": 0.7593827729990322,
+                "county_history_mean": 0.742631310483911,
+                "pooled_logit_ar": 0.7677114009211182
+              }
+            },
+            "高雄市": {
+              "actual": 0.7792637859468079,
+              "predicted": {
+                "persistence": 0.8169419521996253,
+                "county_history_mean": 0.8120526869151861,
+                "pooled_logit_ar": 0.8239442259770196
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 4.512225178568621,
+              "county_rmse_pp": 4.9180628526857815,
+              "county_signed_bias_pp": 4.512225178568621,
+              "national_mae_pp": 3.948433852746136,
+              "national_forecast": 0.8027852003058791,
+              "national_actual": 0.7633008617784177
+            },
+            "county_history_mean": {
+              "county_mae_pp": 4.333782937255382,
+              "county_rmse_pp": 5.089932547572987,
+              "county_signed_bias_pp": 4.333782937255382,
+              "national_mae_pp": 3.3879752280651543,
+              "national_forecast": 0.7971806140590693,
+              "national_actual": 0.7633008617784177
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 5.306980574592794,
+              "county_rmse_pp": 5.676048184943197,
+              "county_signed_bias_pp": 5.306980574592794,
+              "national_mae_pp": 4.6808543047811675,
+              "national_forecast": 0.8101094048262294,
+              "national_actual": 0.7633008617784177
+            }
+          }
+        },
+        {
+          "test_year": 2012,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008
+          ],
+          "national_weight_year": 2008,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": -0.010990005661350406,
+            "fitted_persistence": 1.0065005197480668
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.7112607598874313,
+              "predicted": {
+                "persistence": 0.7211730309555323,
+                "county_history_mean": 0.7643283923122306,
+                "pooled_logit_ar": 0.7189055611474965
+              }
+            },
+            "嘉義市": {
+              "actual": 0.7353082722849046,
+              "predicted": {
+                "persistence": 0.7633617813716801,
+                "county_history_mean": 0.7827372816072209,
+                "pooled_logit_ar": 0.7615846966767112
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.7248232110253298,
+              "predicted": {
+                "persistence": 0.7231561822125814,
+                "county_history_mean": 0.7459970539329379,
+                "pooled_logit_ar": 0.7209115257059335
+              }
+            },
+            "基隆市": {
+              "actual": 0.7208701955060419,
+              "predicted": {
+                "persistence": 0.7608951154153543,
+                "county_history_mean": 0.7845994956175955,
+                "pooled_logit_ar": 0.7590891779215411
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.725413968089058,
+              "predicted": {
+                "persistence": 0.7397707259001329,
+                "county_history_mean": 0.7686950895033194,
+                "pooled_logit_ar": 0.7377183318211163
+              }
+            },
+            "屏東縣": {
+              "actual": 0.726681733251329,
+              "predicted": {
+                "persistence": 0.737513710882576,
+                "county_history_mean": 0.7689548462631041,
+                "pooled_logit_ar": 0.7354350946479692
+              }
+            },
+            "彰化縣": {
+              "actual": 0.7346094416504095,
+              "predicted": {
+                "persistence": 0.7504540071866637,
+                "county_history_mean": 0.7912132690329479,
+                "pooled_logit_ar": 0.7485260655411051
+              }
+            },
+            "新北市": {
+              "actual": 0.7589667004786251,
+              "predicted": {
+                "persistence": 0.7807958861578537,
+                "county_history_mean": 0.7996166724982026,
+                "pooled_logit_ar": 0.7792226988274763
+              }
+            },
+            "新竹市": {
+              "actual": 0.7567778852869748,
+              "predicted": {
+                "persistence": 0.7852012336905148,
+                "county_history_mean": 0.8036495822182261,
+                "pooled_logit_ar": 0.7836794763779477
+              }
+            },
+            "新竹縣": {
+              "actual": 0.7607147225453533,
+              "predicted": {
+                "persistence": 0.7933030719827694,
+                "county_history_mean": 0.8144043719113159,
+                "pooled_logit_ar": 0.7918756884802884
+              }
+            },
+            "桃園市": {
+              "actual": 0.7468550651226739,
+              "predicted": {
+                "persistence": 0.7758205085971684,
+                "county_history_mean": 0.8024465076570382,
+                "pooled_logit_ar": 0.7741891706590363
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.5901152704421913,
+              "predicted": {
+                "persistence": 0.6038658722460857,
+                "county_history_mean": 0.6521588776520303,
+                "pooled_logit_ar": 0.6003477113738408
+              }
+            },
+            "臺中市": {
+              "actual": 0.7576478154832278,
+              "predicted": {
+                "persistence": 0.7698716592753481,
+                "county_history_mean": 0.8034996892710727,
+                "pooled_logit_ar": 0.7681707381975433
+              }
+            },
+            "臺北市": {
+              "actual": 0.767787435367705,
+              "predicted": {
+                "persistence": 0.791856785155705,
+                "county_history_mean": 0.8017191413327606,
+                "pooled_logit_ar": 0.7904125788678017
+              }
+            },
+            "臺南市": {
+              "actual": 0.7418364536610625,
+              "predicted": {
+                "persistence": 0.754305190104154,
+                "county_history_mean": 0.7861765060056258,
+                "pooled_logit_ar": 0.7524222181802743
+              }
+            },
+            "臺東縣": {
+              "actual": 0.6179347036403671,
+              "predicted": {
+                "persistence": 0.6317875879286786,
+                "county_history_mean": 0.652656644835111,
+                "pooled_logit_ar": 0.628544347941491
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.6464447038137392,
+              "predicted": {
+                "persistence": 0.6885093167701863,
+                "county_history_mean": 0.7054574985832851,
+                "pooled_logit_ar": 0.6858718167048873
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.7463246671969813,
+              "predicted": {
+                "persistence": 0.7683399337420509,
+                "county_history_mean": 0.795628816875146,
+                "pooled_logit_ar": 0.7666210916521056
+              }
+            },
+            "連江縣": {
+              "actual": 0.6579441592587956,
+              "predicted": {
+                "persistence": 0.5811704834605598,
+                "county_history_mean": 0.653643423388216,
+                "pooled_logit_ar": 0.5774426335315164
+              }
+            },
+            "金門縣": {
+              "actual": 0.4666523722736423,
+              "predicted": {
+                "persistence": 0.5378210211675716,
+                "county_history_mean": 0.6403309193283448,
+                "pooled_logit_ar": 0.5337319780221409
+              }
+            },
+            "雲林縣": {
+              "actual": 0.6891981656525183,
+              "predicted": {
+                "persistence": 0.7005759327528581,
+                "county_history_mean": 0.7321174660511478,
+                "pooled_logit_ar": 0.698073728657426
+              }
+            },
+            "高雄市": {
+              "actual": 0.7591369545233702,
+              "predicted": {
+                "persistence": 0.7792637859468079,
+                "county_history_mean": 0.8038554616730915,
+                "pooled_logit_ar": 0.7776726981892594
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 2.510861707650316,
+              "county_rmse_pp": 3.1088545776447476,
+              "county_signed_bias_pp": 1.797764393005005,
+              "national_mae_pp": 1.9538969246133187,
+              "national_forecast": 0.7633008617784177,
+              "national_actual": 0.7437618925322845
+            },
+            "county_history_mean": {
+              "county_mae_pp": 5.087199194769991,
+              "county_rmse_pp": 5.895870659583015,
+              "county_signed_bias_pp": 5.048101595946541,
+              "national_mae_pp": 4.515699661860362,
+              "national_forecast": 0.7889188891508881,
+              "national_actual": 0.7437618925322845
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 2.3453217944387617,
+              "county_rmse_pp": 3.001488430320356,
+              "county_signed_bias_pp": 1.577928966741712,
+              "national_mae_pp": 1.7764411905288546,
+              "national_forecast": 0.7615263044375731,
+              "national_actual": 0.7437618925322845
+            }
+          }
+        },
+        {
+          "test_year": 2016,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008,
+            2012
+          ],
+          "national_weight_year": 2012,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": -0.024826827817409733,
+            "fitted_persistence": 1.0010435460183047
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.6364996314336508,
+              "predicted": {
+                "persistence": 0.7112607598874313,
+                "county_history_mean": 0.7537148658272708,
+                "pooled_logit_ar": 0.70613667242128
+              }
+            },
+            "嘉義市": {
+              "actual": 0.6660862221125651,
+              "predicted": {
+                "persistence": 0.7353082722849046,
+                "county_history_mean": 0.7732514797427577,
+                "pooled_logit_ar": 0.7304739095270337
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.6593453009503696,
+              "predicted": {
+                "persistence": 0.7248232110253298,
+                "county_history_mean": 0.7417622853514162,
+                "pooled_logit_ar": 0.7198591059967443
+              }
+            },
+            "基隆市": {
+              "actual": 0.6398541174628443,
+              "predicted": {
+                "persistence": 0.7208701955060419,
+                "county_history_mean": 0.7718536355952847,
+                "pooled_logit_ar": 0.7158585456048332
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.6405280449390728,
+              "predicted": {
+                "persistence": 0.725413968089058,
+                "county_history_mean": 0.7600388652204672,
+                "pooled_logit_ar": 0.7204570329142748
+              }
+            },
+            "屏東縣": {
+              "actual": 0.6601433608543611,
+              "predicted": {
+                "persistence": 0.726681733251329,
+                "county_history_mean": 0.7605002236607491,
+                "pooled_logit_ar": 0.7217402411756222
+              }
+            },
+            "彰化縣": {
+              "actual": 0.666281836470954,
+              "predicted": {
+                "persistence": 0.7346094416504095,
+                "county_history_mean": 0.7798925035564402,
+                "pooled_logit_ar": 0.729766267789121
+              }
+            },
+            "新北市": {
+              "actual": 0.6722791115998885,
+              "predicted": {
+                "persistence": 0.7589667004786251,
+                "county_history_mean": 0.7914866780942871,
+                "pooled_logit_ar": 0.7544443485789906
+              }
+            },
+            "新竹市": {
+              "actual": 0.683221742041512,
+              "predicted": {
+                "persistence": 0.7567778852869748,
+                "county_history_mean": 0.7942752428319758,
+                "pooled_logit_ar": 0.7522255529064882
+              }
+            },
+            "新竹縣": {
+              "actual": 0.6588770894359764,
+              "predicted": {
+                "persistence": 0.7607147225453533,
+                "county_history_mean": 0.8036664420381233,
+                "pooled_logit_ar": 0.756216475875596
+              }
+            },
+            "桃園市": {
+              "actual": 0.6666277545192363,
+              "predicted": {
+                "persistence": 0.7468550651226739,
+                "county_history_mean": 0.7913282191501653,
+                "pooled_logit_ar": 0.7421696615746937
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.5137137565006767,
+              "predicted": {
+                "persistence": 0.5901152704421913,
+                "county_history_mean": 0.6397501562100625,
+                "pooled_logit_ar": 0.5839622552952252
+              }
+            },
+            "臺中市": {
+              "actual": 0.6836020629229855,
+              "predicted": {
+                "persistence": 0.7576478154832278,
+                "county_history_mean": 0.7943293145135037,
+                "pooled_logit_ar": 0.7531073715636757
+              }
+            },
+            "臺北市": {
+              "actual": 0.6802516192659328,
+              "predicted": {
+                "persistence": 0.767787435367705,
+                "county_history_mean": 0.7949328001397494,
+                "pooled_logit_ar": 0.7633881899291886
+              }
+            },
+            "臺南市": {
+              "actual": 0.658070101279506,
+              "predicted": {
+                "persistence": 0.7418364536610625,
+                "county_history_mean": 0.7773084955367132,
+                "pooled_logit_ar": 0.7370855270150384
+              }
+            },
+            "臺東縣": {
+              "actual": 0.550669184113352,
+              "predicted": {
+                "persistence": 0.6179347036403671,
+                "county_history_mean": 0.6457122565961622,
+                "pooled_logit_ar": 0.6119535009535628
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.5868133591177547,
+              "predicted": {
+                "persistence": 0.6464447038137392,
+                "county_history_mean": 0.693654939629376,
+                "pooled_logit_ar": 0.6406797386511719
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.6480870418264515,
+              "predicted": {
+                "persistence": 0.7463246671969813,
+                "county_history_mean": 0.7857679869395131,
+                "pooled_logit_ar": 0.7416322821564757
+              }
+            },
+            "連江縣": {
+              "actual": 0.44462890625,
+              "predicted": {
+                "persistence": 0.6579441592587956,
+                "county_history_mean": 0.654503570562332,
+                "pooled_logit_ar": 0.6522778373405396
+              }
+            },
+            "金門縣": {
+              "actual": 0.3358052178909378,
+              "predicted": {
+                "persistence": 0.4666523722736423,
+                "county_history_mean": 0.6055952099174043,
+                "pooled_logit_ar": 0.46021178028148113
+              }
+            },
+            "雲林縣": {
+              "actual": 0.6183639552319204,
+              "predicted": {
+                "persistence": 0.6891981656525183,
+                "county_history_mean": 0.7235336059714219,
+                "pooled_logit_ar": 0.6838328538919681
+              }
+            },
+            "高雄市": {
+              "actual": 0.6764214017151039,
+              "predicted": {
+                "persistence": 0.7591369545233702,
+                "county_history_mean": 0.7949117602431472,
+                "pooled_logit_ar": 0.7546169440933825
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 8.623335629575816,
+              "county_rmse_pp": 9.182004956503171,
+              "county_signed_bias_pp": 8.623335629575816,
+              "national_mae_pp": 8.101856267603324,
+              "national_forecast": 0.7437618925322845,
+              "national_actual": 0.6627433298562513
+            },
+            "county_history_mean": {
+              "county_mae_pp": 12.661816906333048,
+              "county_rmse_pp": 13.256451169744096,
+              "county_signed_bias_pp": 12.661816906333048,
+              "national_mae_pp": 11.728544564999332,
+              "national_forecast": 0.7800287755062446,
+              "national_actual": 0.6627433298562513
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 8.117842170915159,
+              "county_rmse_pp": 8.70385987613536,
+              "county_signed_bias_pp": 8.117842170915159,
+              "national_mae_pp": 7.631884440958714,
+              "national_forecast": 0.7390621742658384,
+              "national_actual": 0.6627433298562513
+            }
+          }
+        },
+        {
+          "test_year": 2020,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008,
+            2012,
+            2016
+          ],
+          "national_weight_year": 2016,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": -0.07803356491676817,
+            "fitted_persistence": 1.0029921111165305
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.7320870164576708,
+              "predicted": {
+                "persistence": 0.6364996314336508,
+                "county_history_mean": 0.7341789934283341,
+                "pooled_logit_ar": 0.6183035454575014
+              }
+            },
+            "嘉義市": {
+              "actual": 0.7598149310641463,
+              "predicted": {
+                "persistence": 0.6660862221125651,
+                "county_history_mean": 0.7553906034710589,
+                "pooled_logit_ar": 0.6486422956002351
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.7256392310563643,
+              "predicted": {
+                "persistence": 0.6593453009503696,
+                "county_history_mean": 0.7280261212845751,
+                "pooled_logit_ar": 0.6417178847519444
+              }
+            },
+            "基隆市": {
+              "actual": 0.7333587769121972,
+              "predicted": {
+                "persistence": 0.6398541174628443,
+                "county_history_mean": 0.7498537159065447,
+                "pooled_logit_ar": 0.621736378399447
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.738629102681519,
+              "predicted": {
+                "persistence": 0.6405280449390728,
+                "county_history_mean": 0.7401203951735681,
+                "pooled_logit_ar": 0.6224262601554237
+              }
+            },
+            "屏東縣": {
+              "actual": 0.7491975092662092,
+              "predicted": {
+                "persistence": 0.6601433608543611,
+                "county_history_mean": 0.7437740798596844,
+                "pooled_logit_ar": 0.6425372952556214
+              }
+            },
+            "彰化縣": {
+              "actual": 0.7469848103392831,
+              "predicted": {
+                "persistence": 0.666281836470954,
+                "county_history_mean": 0.7609573923755258,
+                "pooled_logit_ar": 0.6488433412567899
+              }
+            },
+            "新北市": {
+              "actual": 0.750943485980107,
+              "predicted": {
+                "persistence": 0.6722791115998885,
+                "county_history_mean": 0.7716187503452206,
+                "pooled_logit_ar": 0.6550100490992721
+              }
+            },
+            "新竹市": {
+              "actual": 0.7659731572775051,
+              "predicted": {
+                "persistence": 0.683221742041512,
+                "county_history_mean": 0.7757663260335652,
+                "pooled_logit_ar": 0.6662763674432496
+              }
+            },
+            "新竹縣": {
+              "actual": 0.7510780757403852,
+              "predicted": {
+                "persistence": 0.6588770894359764,
+                "county_history_mean": 0.7795348832710989,
+                "pooled_logit_ar": 0.6412371937360496
+              }
+            },
+            "桃園市": {
+              "actual": 0.7441826640947239,
+              "predicted": {
+                "persistence": 0.6666277545192363,
+                "county_history_mean": 0.7705448083783438,
+                "pooled_logit_ar": 0.6491988785495044
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.582911163379772,
+              "predicted": {
+                "persistence": 0.5137137565006767,
+                "county_history_mean": 0.6187440895918316,
+                "pooled_logit_ar": 0.4938770764336713
+              }
+            },
+            "臺中市": {
+              "actual": 0.7636477683442141,
+              "predicted": {
+                "persistence": 0.6836020629229855,
+                "county_history_mean": 0.7758747725817507,
+                "pooled_logit_ar": 0.6666682758386355
+              }
+            },
+            "臺北市": {
+              "actual": 0.7630976198561873,
+              "predicted": {
+                "persistence": 0.6802516192659328,
+                "county_history_mean": 0.7758192699941133,
+                "pooled_logit_ar": 0.6632165311731576
+              }
+            },
+            "臺南市": {
+              "actual": 0.7576791523883238,
+              "predicted": {
+                "persistence": 0.658070101279506,
+                "county_history_mean": 0.7574354298271787,
+                "pooled_logit_ar": 0.6404087774063961
+              }
+            },
+            "臺東縣": {
+              "actual": 0.6504934943409678,
+              "predicted": {
+                "persistence": 0.550669184113352,
+                "county_history_mean": 0.6298717445156938,
+                "pooled_logit_ar": 0.5310742688665389
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.6948152160202999,
+              "predicted": {
+                "persistence": 0.5868133591177547,
+                "county_history_mean": 0.6758480095441057,
+                "pooled_logit_ar": 0.5676651168325586
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.7379587950525455,
+              "predicted": {
+                "persistence": 0.6480870418264515,
+                "county_history_mean": 0.7628211627540028,
+                "pooled_logit_ar": 0.6301691113417252
+              }
+            },
+            "連江縣": {
+              "actual": 0.5733613675838742,
+              "predicted": {
+                "persistence": 0.44462890625,
+                "county_history_mean": 0.6195244598436099,
+                "pooled_logit_ar": 0.4249249896546097
+              }
+            },
+            "金門縣": {
+              "actual": 0.4014463100868946,
+              "predicted": {
+                "persistence": 0.3358052178909378,
+                "county_history_mean": 0.5606302112463265,
+                "pooled_logit_ar": 0.31786283602593235
+              }
+            },
+            "雲林縣": {
+              "actual": 0.7164571204152359,
+              "predicted": {
+                "persistence": 0.6183639552319204,
+                "county_history_mean": 0.7060053308481716,
+                "pooled_logit_ar": 0.5997750631453227
+              }
+            },
+            "高雄市": {
+              "actual": 0.7744236066235337,
+              "predicted": {
+                "persistence": 0.6764214017151039,
+                "county_history_mean": 0.77516336715514,
+                "pooled_logit_ar": 0.6592726616642002
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 8.945497986485945,
+              "county_rmse_pp": 9.05723885844577,
+              "county_signed_bias_pp": -8.945497986485945,
+              "national_mae_pp": 8.628532489965213,
+              "national_forecast": 0.6627433298562513,
+              "national_actual": 0.7490286547559034
+            },
+            "county_history_mean": {
+              "county_mae_pp": 2.152672696936655,
+              "county_rmse_pp": 3.880932795725229,
+              "county_signed_bias_pp": 1.6060161021249293,
+              "national_mae_pp": 1.1471613306410222,
+              "national_forecast": 0.7605002680623136,
+              "national_actual": 0.7490286547559034
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 10.742437167609879,
+              "county_rmse_pp": 10.840803071059442,
+              "county_signed_bias_pp": -10.742437167609879,
+              "national_mae_pp": 10.372654652109736,
+              "national_forecast": 0.645302108234806,
+              "national_actual": 0.7490286547559034
+            }
+          }
+        },
+        {
+          "test_year": 2024,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008,
+            2012,
+            2016,
+            2020
+          ],
+          "national_weight_year": 2020,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": -0.016011073391266895,
+            "fitted_persistence": 1.005454472769195
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.7110762890244112,
+              "predicted": {
+                "persistence": 0.7320870164576708,
+                "county_history_mean": 0.7338801395753822,
+                "pooled_logit_ar": 0.7290302277398251
+              }
+            },
+            "嘉義市": {
+              "actual": 0.7290081774680647,
+              "predicted": {
+                "persistence": 0.7598149310641463,
+                "county_history_mean": 0.7560226502700713,
+                "pooled_logit_ar": 0.7571163857913891
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.6970668645247271,
+              "predicted": {
+                "persistence": 0.7256392310563643,
+                "county_history_mean": 0.7276851369662592,
+                "pooled_logit_ar": 0.7225010773610853
+              }
+            },
+            "基隆市": {
+              "actual": 0.7058297860073605,
+              "predicted": {
+                "persistence": 0.7333587769121972,
+                "county_history_mean": 0.7474972960502093,
+                "pooled_logit_ar": 0.7303181294411379
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.7098563159255565,
+              "predicted": {
+                "persistence": 0.738629102681519,
+                "county_history_mean": 0.7399073533889897,
+                "pooled_logit_ar": 0.735655661732215
+              }
+            },
+            "屏東縣": {
+              "actual": 0.7032822744270727,
+              "predicted": {
+                "persistence": 0.7491975092662092,
+                "county_history_mean": 0.7445488554891879,
+                "pooled_logit_ar": 0.7463602953217997
+              }
+            },
+            "彰化縣": {
+              "actual": 0.724124473677075,
+              "predicted": {
+                "persistence": 0.7469848103392831,
+                "county_history_mean": 0.7589613092274912,
+                "pooled_logit_ar": 0.7441189197217194
+              }
+            },
+            "新北市": {
+              "actual": 0.7278161139825706,
+              "predicted": {
+                "persistence": 0.750943485980107,
+                "county_history_mean": 0.7686651411502045,
+                "pooled_logit_ar": 0.7481289557002042
+              }
+            },
+            "新竹市": {
+              "actual": 0.7459057210020447,
+              "predicted": {
+                "persistence": 0.7659731572775051,
+                "county_history_mean": 0.7743673019255566,
+                "pooled_logit_ar": 0.7633557971771208
+              }
+            },
+            "新竹縣": {
+              "actual": 0.7346396375155929,
+              "predicted": {
+                "persistence": 0.7510780757403852,
+                "county_history_mean": 0.7754696250524254,
+                "pooled_logit_ar": 0.7482652960594107
+              }
+            },
+            "桃園市": {
+              "actual": 0.7222430563818395,
+              "predicted": {
+                "persistence": 0.7441826640947239,
+                "county_history_mean": 0.7667787877663981,
+                "pooled_logit_ar": 0.7412805733096356
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.537013449623281,
+              "predicted": {
+                "persistence": 0.582911163379772,
+                "county_history_mean": 0.6136251001329659,
+                "pooled_logit_ar": 0.5782391542047594
+              }
+            },
+            "臺中市": {
+              "actual": 0.738511724010003,
+              "predicted": {
+                "persistence": 0.7636477683442141,
+                "county_history_mean": 0.774128057690674,
+                "pooled_logit_ar": 0.7609996905200677
+              }
+            },
+            "臺北市": {
+              "actual": 0.7428449490972038,
+              "predicted": {
+                "persistence": 0.7630976198561873,
+                "county_history_mean": 0.774001891402981,
+                "pooled_logit_ar": 0.7604422855217001
+              }
+            },
+            "臺南市": {
+              "actual": 0.7197856111142301,
+              "predicted": {
+                "persistence": 0.7576791523883238,
+                "county_history_mean": 0.7574702473359137,
+                "pooled_logit_ar": 0.7549525761707288
+              }
+            },
+            "臺東縣": {
+              "actual": 0.620137863121615,
+              "predicted": {
+                "persistence": 0.6504934943409678,
+                "county_history_mean": 0.6328177087764473,
+                "pooled_logit_ar": 0.6464761216093763
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.6572151860923592,
+              "predicted": {
+                "persistence": 0.6948152160202999,
+                "county_history_mean": 0.6785576104692763,
+                "pooled_logit_ar": 0.6912999641718561
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.7168706045778273,
+              "predicted": {
+                "persistence": 0.7379587950525455,
+                "county_history_mean": 0.7592693959395089,
+                "pooled_logit_ar": 0.7349767786703063
+              }
+            },
+            "連江縣": {
+              "actual": 0.5132003641479765,
+              "predicted": {
+                "persistence": 0.5733613675838742,
+                "county_history_mean": 0.6129297323779335,
+                "pooled_logit_ar": 0.5686091541311216
+              }
+            },
+            "金門縣": {
+              "actual": 0.36371043014665166,
+              "predicted": {
+                "persistence": 0.4014463100868946,
+                "county_history_mean": 0.5378896539378363,
+                "pooled_logit_ar": 0.3958867646820288
+              }
+            },
+            "雲林縣": {
+              "actual": 0.6854180647372103,
+              "predicted": {
+                "persistence": 0.7164571204152359,
+                "county_history_mean": 0.7074984436434665,
+                "pooled_logit_ar": 0.7132045107324031
+              }
+            },
+            "高雄市": {
+              "actual": 0.7124784251890863,
+              "predicted": {
+                "persistence": 0.7744236066235337,
+                "county_history_mean": 0.7750576870791962,
+                "pooled_logit_ar": 0.7719184661208538
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 3.1642954234918204,
+              "county_rmse_pp": 3.392570561782229,
+              "county_signed_bias_pp": 3.1642954234918204,
+              "national_mae_pp": 3.0390972978178055,
+              "national_forecast": 0.7490286547559034,
+              "national_actual": 0.7186376817777254
+            },
+            "county_history_mean": {
+              "county_mae_pp": 4.540880653884615,
+              "county_rmse_pp": 5.660992045693652,
+              "county_signed_bias_pp": 4.540880653884615,
+              "national_mae_pp": 4.03576327697337,
+              "national_forecast": 0.758995314547459,
+              "national_actual": 0.7186376817777254
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 2.841370018622659,
+              "county_rmse_pp": 3.081536648041211,
+              "county_signed_bias_pp": 2.841370018622659,
+              "national_mae_pp": 2.75673209483116,
+              "national_forecast": 0.746205002726037,
+              "national_actual": 0.7186376817777254
+            }
+          }
+        }
+      ],
+      "equal_cycle_scores": {
+        "persistence": {
+          "county_mae_pp": 5.075716705812784,
+          "county_rmse_pp": 5.428123992167751,
+          "county_signed_bias_pp": 1.9750344912099171,
+          "national_mae_pp": 4.681224629986463
+        },
+        "county_history_mean": {
+          "county_mae_pp": 5.032503691648102,
+          "county_rmse_pp": 5.942117933407397,
+          "county_signed_bias_pp": 4.653822472262442,
+          "national_mae_pp": 4.282548286142899
+        },
+        "pooled_logit_ar": {
+          "county_mae_pp": 5.639897110097427,
+          "county_rmse_pp": 5.989842446730841,
+          "county_signed_bias_pp": 1.931185916277959,
+          "national_mae_pp": 5.208296975083199
+        }
+      }
+    },
+    "valid_ballot_rate": {
+      "folds": [
+        {
+          "test_year": 2004,
+          "train_years": [
+            1996,
+            2000
+          ],
+          "national_weight_year": 2000,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": 0.0895382198984107,
+            "fitted_persistence": 0.9742096153626169
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.9715831155050596,
+              "predicted": {
+                "persistence": 0.9915761471957437,
+                "county_history_mean": 0.9907553409649543,
+                "pooled_logit_ar": 0.992277920804684
+              }
+            },
+            "嘉義市": {
+              "actual": 0.9813522656515794,
+              "predicted": {
+                "persistence": 0.9924559932942163,
+                "county_history_mean": 0.9918824444927911,
+                "pooled_logit_ar": 0.9930652575197529
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.9649037541500992,
+              "predicted": {
+                "persistence": 0.9906441994659164,
+                "county_history_mean": 0.9897404987032832,
+                "pooled_logit_ar": 0.9914461270779242
+              }
+            },
+            "基隆市": {
+              "actual": 0.9780454471548288,
+              "predicted": {
+                "persistence": 0.9913934444244201,
+                "county_history_mean": 0.9912207698873794,
+                "pooled_logit_ar": 0.9921146850712268
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.9664835869540616,
+              "predicted": {
+                "persistence": 0.992311569023467,
+                "county_history_mean": 0.9917142393793483,
+                "pooled_logit_ar": 0.9929358717059489
+              }
+            },
+            "屏東縣": {
+              "actual": 0.9746773888363293,
+              "predicted": {
+                "persistence": 0.9922851269258309,
+                "county_history_mean": 0.9910372008983732,
+                "pooled_logit_ar": 0.9929121893912983
+              }
+            },
+            "彰化縣": {
+              "actual": 0.965397413756792,
+              "predicted": {
+                "persistence": 0.9893860724884663,
+                "county_history_mean": 0.9882152909801025,
+                "pooled_logit_ar": 0.9903263216067624
+              }
+            },
+            "新北市": {
+              "actual": 0.9757545008123351,
+              "predicted": {
+                "persistence": 0.9888772981497262,
+                "county_history_mean": 0.9892990793851397,
+                "pooled_logit_ar": 0.9898743994176692
+              }
+            },
+            "新竹市": {
+              "actual": 0.9767163908821332,
+              "predicted": {
+                "persistence": 0.9895268634753558,
+                "county_history_mean": 0.9890223161917207,
+                "pooled_logit_ar": 0.9904514695790253
+              }
+            },
+            "新竹縣": {
+              "actual": 0.9745138836347129,
+              "predicted": {
+                "persistence": 0.989622434966065,
+                "county_history_mean": 0.9877163636356265,
+                "pooled_logit_ar": 0.9905364449895523
+              }
+            },
+            "桃園市": {
+              "actual": 0.9702133496120916,
+              "predicted": {
+                "persistence": 0.9878205128205129,
+                "county_history_mean": 0.987426679950947,
+                "pooled_logit_ar": 0.988937229584072
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.9736384578606511,
+              "predicted": {
+                "persistence": 0.9914157392862674,
+                "county_history_mean": 0.9888548862217543,
+                "pooled_logit_ar": 0.9921345998870793
+              }
+            },
+            "臺中市": {
+              "actual": 0.9779923820847649,
+              "predicted": {
+                "persistence": 0.9895765358695352,
+                "county_history_mean": 0.9890271873705374,
+                "pooled_logit_ar": 0.9904956324538368
+              }
+            },
+            "臺北市": {
+              "actual": 0.9809831517234309,
+              "predicted": {
+                "persistence": 0.9922175023364997,
+                "county_history_mean": 0.9916523679918972,
+                "pooled_logit_ar": 0.9928516318110547
+              }
+            },
+            "臺南市": {
+              "actual": 0.9752593015510514,
+              "predicted": {
+                "persistence": 0.991760902570546,
+                "county_history_mean": 0.9910675499601158,
+                "pooled_logit_ar": 0.9924430775730015
+              }
+            },
+            "臺東縣": {
+              "actual": 0.973301720611439,
+              "predicted": {
+                "persistence": 0.9884265682897765,
+                "county_history_mean": 0.9864570891734804,
+                "pooled_logit_ar": 0.9894744427859764
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.9754271588840898,
+              "predicted": {
+                "persistence": 0.9883655777566339,
+                "county_history_mean": 0.9870576283813641,
+                "pooled_logit_ar": 0.9894203510145022
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.9665963842460827,
+              "predicted": {
+                "persistence": 0.989904061028696,
+                "county_history_mean": 0.9884928298553224,
+                "pooled_logit_ar": 0.9907869556659784
+              }
+            },
+            "連江縣": {
+              "actual": 0.9735593220338983,
+              "predicted": {
+                "persistence": 0.9950586781964176,
+                "county_history_mean": 0.987633894736745,
+                "pooled_logit_ar": 0.9954087999804356
+              }
+            },
+            "金門縣": {
+              "actual": 0.9633941718316611,
+              "predicted": {
+                "persistence": 0.9913181062112053,
+                "county_history_mean": 0.9861413468490756,
+                "pooled_logit_ar": 0.9920473986436439
+              }
+            },
+            "雲林縣": {
+              "actual": 0.9601031961751667,
+              "predicted": {
+                "persistence": 0.9920641604685466,
+                "county_history_mean": 0.9900526221441752,
+                "pooled_logit_ar": 0.9927143619715464
+              }
+            },
+            "高雄市": {
+              "actual": 0.9778180376038794,
+              "predicted": {
+                "persistence": 0.9913360081560983,
+                "county_history_mean": 0.9908221467231243,
+                "pooled_logit_ar": 0.9920633860336318
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 1.8164960038354783,
+              "county_rmse_pp": 1.9099356887826022,
+              "county_signed_bias_pp": 1.8164960038354783,
+              "national_mae_pp": 1.5890148287437844,
+              "national_forecast": 0.9904370731052672,
+              "national_actual": 0.9745469248178293
+            },
+            "county_history_mean": {
+              "county_mae_pp": 1.6707972378232714,
+              "county_rmse_pp": 1.7562512048957546,
+              "county_signed_bias_pp": 1.6707972378232714,
+              "national_mae_pp": 1.5284782157129362,
+              "national_forecast": 0.9898317069749587,
+              "national_actual": 0.9745469248178293
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 1.8954735136930245,
+              "county_rmse_pp": 1.9838986887723045,
+              "county_signed_bias_pp": 1.8954735136930245,
+              "national_mae_pp": 1.671708851087983,
+              "national_forecast": 0.9912640133287092,
+              "national_actual": 0.9745469248178293
+            }
+          }
+        },
+        {
+          "test_year": 2008,
+          "train_years": [
+            1996,
+            2000,
+            2004
+          ],
+          "national_weight_year": 2004,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": -0.2091432127093621,
+            "fitted_persistence": 0.9569508518400812
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.9915528741457,
+              "predicted": {
+                "persistence": 0.9715831155050596,
+                "county_history_mean": 0.9843645991449894,
+                "pooled_logit_ar": 0.9652886551764376
+              }
+            },
+            "嘉義市": {
+              "actual": 0.992472718496631,
+              "predicted": {
+                "persistence": 0.9813522656515794,
+                "county_history_mean": 0.9883723848790539,
+                "pooled_logit_ar": 0.9767530197234706
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.9905098069637847,
+              "predicted": {
+                "persistence": 0.9649037541500992,
+                "county_history_mean": 0.9814615838522218,
+                "pooled_logit_ar": 0.9575778576427024
+              }
+            },
+            "基隆市": {
+              "actual": 0.9924930491195552,
+              "predicted": {
+                "persistence": 0.9780454471548288,
+                "county_history_mean": 0.9868289956431958,
+                "pooled_logit_ar": 0.9728434902933212
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.9922421115795544,
+              "predicted": {
+                "persistence": 0.9664835869540616,
+                "county_history_mean": 0.9833040219042527,
+                "pooled_logit_ar": 0.9593936971297065
+              }
+            },
+            "屏東縣": {
+              "actual": 0.9923680885086131,
+              "predicted": {
+                "persistence": 0.9746773888363293,
+                "county_history_mean": 0.9855839302110252,
+                "pooled_logit_ar": 0.9688931491656122
+              }
+            },
+            "彰化縣": {
+              "actual": 0.9897364447196602,
+              "predicted": {
+                "persistence": 0.965397413756792,
+                "county_history_mean": 0.9806093319056657,
+                "pooled_logit_ar": 0.9581447636164818
+              }
+            },
+            "新北市": {
+              "actual": 0.9905811026726105,
+              "predicted": {
+                "persistence": 0.9757545008123351,
+                "county_history_mean": 0.9847842198608715,
+                "pooled_logit_ar": 0.9701532678742129
+              }
+            },
+            "新竹市": {
+              "actual": 0.9910544815465729,
+              "predicted": {
+                "persistence": 0.9767163908821332,
+                "county_history_mean": 0.9849203410885249,
+                "pooled_logit_ar": 0.9712810941305241
+              }
+            },
+            "新竹縣": {
+              "actual": 0.9904236388062431,
+              "predicted": {
+                "persistence": 0.9745138836347129,
+                "county_history_mean": 0.9833155369686553,
+                "pooled_logit_ar": 0.9687021158185302
+              }
+            },
+            "桃園市": {
+              "actual": 0.9904647444773056,
+              "predicted": {
+                "persistence": 0.9702133496120916,
+                "county_history_mean": 0.9816889031713285,
+                "pooled_logit_ar": 0.9636999303057986
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.9916706821780134,
+              "predicted": {
+                "persistence": 0.9736384578606511,
+                "county_history_mean": 0.9837827434347199,
+                "pooled_logit_ar": 0.9676804036445145
+              }
+            },
+            "臺中市": {
+              "actual": 0.9900479365336929,
+              "predicted": {
+                "persistence": 0.9779923820847649,
+                "county_history_mean": 0.9853489189419465,
+                "pooled_logit_ar": 0.9727810155815058
+              }
+            },
+            "臺北市": {
+              "actual": 0.9920827591834616,
+              "predicted": {
+                "persistence": 0.9809831517234309,
+                "county_history_mean": 0.9880959625690751,
+                "pooled_logit_ar": 0.9763149617557707
+              }
+            },
+            "臺南市": {
+              "actual": 0.9912472951485748,
+              "predicted": {
+                "persistence": 0.9752593015510514,
+                "county_history_mean": 0.985798133823761,
+                "pooled_logit_ar": 0.9695735702202705
+              }
+            },
+            "臺東縣": {
+              "actual": 0.9913046573928213,
+              "predicted": {
+                "persistence": 0.973301720611439,
+                "county_history_mean": 0.9820719663194666,
+                "pooled_logit_ar": 0.9672878834376291
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.9890297755280465,
+              "predicted": {
+                "persistence": 0.9754271588840898,
+                "county_history_mean": 0.983180805215606,
+                "pooled_logit_ar": 0.9697700003334724
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.9907879493739894,
+              "predicted": {
+                "persistence": 0.9665963842460827,
+                "county_history_mean": 0.9811940146522424,
+                "pooled_logit_ar": 0.9595235248014206
+              }
+            },
+            "連江縣": {
+              "actual": 0.9958406304728546,
+              "predicted": {
+                "persistence": 0.9735593220338983,
+                "county_history_mean": 0.9829423705024628,
+                "pooled_logit_ar": 0.9675881343473207
+              }
+            },
+            "金門縣": {
+              "actual": 0.995122781148982,
+              "predicted": {
+                "persistence": 0.9633941718316611,
+                "county_history_mean": 0.9785589551766041,
+                "pooled_logit_ar": 0.9558470391303375
+              }
+            },
+            "雲林縣": {
+              "actual": 0.9911674524076435,
+              "predicted": {
+                "persistence": 0.9601031961751667,
+                "county_history_mean": 0.9800694801545058,
+                "pooled_logit_ar": 0.9520875062172441
+              }
+            },
+            "高雄市": {
+              "actual": 0.9921379444946519,
+              "predicted": {
+                "persistence": 0.9778180376038794,
+                "county_history_mean": 0.986487443683376,
+                "pooled_logit_ar": 0.9725758112104761
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 1.8937479242855655,
+              "county_rmse_pp": 1.9841703773858483,
+              "county_signed_bias_pp": -1.8937479242855655,
+              "national_mae_pp": 1.6555065870293428,
+              "national_forecast": 0.9745469248178293,
+              "national_actual": 0.9911019906881228
+            },
+            "county_history_mean": {
+              "county_mae_pp": 0.779883099070052,
+              "county_rmse_pp": 0.8332929770035497,
+              "county_signed_bias_pp": -0.779883099070052,
+              "national_mae_pp": 0.6375430289614958,
+              "national_forecast": 0.9847265603985078,
+              "national_actual": 0.9911019906881228
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 2.5026274242827387,
+              "county_rmse_pp": 2.5937069164773976,
+              "county_signed_bias_pp": -2.5026274242827387,
+              "national_mae_pp": 2.2329367270062517,
+              "national_forecast": 0.9687726234180603,
+              "national_actual": 0.9911019906881228
+            }
+          }
+        },
+        {
+          "test_year": 2012,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008
+          ],
+          "national_weight_year": 2008,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": 0.07188288506317408,
+            "fitted_persistence": 0.9365796075662424
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.992602615223237,
+              "predicted": {
+                "persistence": 0.9915528741457,
+                "county_history_mean": 0.986161667895167,
+                "pooled_logit_ar": 0.9921450219541014
+              }
+            },
+            "嘉義市": {
+              "actual": 0.9935674099734896,
+              "predicted": {
+                "persistence": 0.992472718496631,
+                "county_history_mean": 0.9893974682834481,
+                "pooled_logit_ar": 0.9929494257613503
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.9902437465036362,
+              "predicted": {
+                "persistence": 0.9905098069637847,
+                "county_history_mean": 0.9837236396301126,
+                "pooled_logit_ar": 0.9912393641672993
+              }
+            },
+            "基隆市": {
+              "actual": 0.9935078947489245,
+              "predicted": {
+                "persistence": 0.9924930491195552,
+                "county_history_mean": 0.9882450090122856,
+                "pooled_logit_ar": 0.992967271177786
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.9906175767399062,
+              "predicted": {
+                "persistence": 0.9922421115795544,
+                "county_history_mean": 0.9855385443230782,
+                "pooled_logit_ar": 0.9927472153313819
+              }
+            },
+            "屏東縣": {
+              "actual": 0.9908106934498799,
+              "predicted": {
+                "persistence": 0.9923680885086131,
+                "county_history_mean": 0.9872799697854222,
+                "pooled_logit_ar": 0.9928576327951826
+              }
+            },
+            "彰化縣": {
+              "actual": 0.9900285189501453,
+              "predicted": {
+                "persistence": 0.9897364447196602,
+                "county_history_mean": 0.9828911101091643,
+                "pooled_logit_ar": 0.9905718643776181
+              }
+            },
+            "新北市": {
+              "actual": 0.9934803325865961,
+              "predicted": {
+                "persistence": 0.9905811026726105,
+                "county_history_mean": 0.9862334405638062,
+                "pooled_logit_ar": 0.9913010647004523
+              }
+            },
+            "新竹市": {
+              "actual": 0.9931076527069821,
+              "predicted": {
+                "persistence": 0.9910544815465729,
+                "county_history_mean": 0.9864538762030369,
+                "pooled_logit_ar": 0.991711474868527
+              }
+            },
+            "新竹縣": {
+              "actual": 0.9925559246424209,
+              "predicted": {
+                "persistence": 0.9904236388062431,
+                "county_history_mean": 0.9850925624280522,
+                "pooled_logit_ar": 0.9911648307366481
+              }
+            },
+            "桃園市": {
+              "actual": 0.993235531504112,
+              "predicted": {
+                "persistence": 0.9904647444773056,
+                "county_history_mean": 0.9838828634978227,
+                "pooled_logit_ar": 0.9912003810149588
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.9881753446135755,
+              "predicted": {
+                "persistence": 0.9916706821780134,
+                "county_history_mean": 0.9857547281205432,
+                "pooled_logit_ar": 0.9922477296196192
+              }
+            },
+            "臺中市": {
+              "actual": 0.9934907423091286,
+              "predicted": {
+                "persistence": 0.9900479365336929,
+                "county_history_mean": 0.9865236733398832,
+                "pooled_logit_ar": 0.9908403329137797
+              }
+            },
+            "臺北市": {
+              "actual": 0.9940107742881407,
+              "predicted": {
+                "persistence": 0.9920827591834616,
+                "county_history_mean": 0.9890926617226716,
+                "pooled_logit_ar": 0.9926077034701352
+              }
+            },
+            "臺南市": {
+              "actual": 0.9926565498310734,
+              "predicted": {
+                "persistence": 0.9912472951485748,
+                "county_history_mean": 0.9871604241549644,
+                "pooled_logit_ar": 0.991879020258642
+              }
+            },
+            "臺東縣": {
+              "actual": 0.9907842853525305,
+              "predicted": {
+                "persistence": 0.9913046573928213,
+                "county_history_mean": 0.9843801390878053,
+                "pooled_logit_ar": 0.9919289088942099
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.99079659298079,
+              "predicted": {
+                "persistence": 0.9890297755280465,
+                "county_history_mean": 0.9846430477937161,
+                "pooled_logit_ar": 0.9899646217212464
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.9920137854349876,
+              "predicted": {
+                "persistence": 0.9907879493739894,
+                "county_history_mean": 0.9835924983326791,
+                "pooled_logit_ar": 0.991480236743094
+              }
+            },
+            "連江縣": {
+              "actual": 0.9902949571836346,
+              "predicted": {
+                "persistence": 0.9958406304728546,
+                "county_history_mean": 0.9861669354950607,
+                "pooled_logit_ar": 0.9959552995050214
+              }
+            },
+            "金門縣": {
+              "actual": 0.9919336311423101,
+              "predicted": {
+                "persistence": 0.995122781148982,
+                "county_history_mean": 0.9826999116696986,
+                "pooled_logit_ar": 0.9953047850817401
+              }
+            },
+            "雲林縣": {
+              "actual": 0.9887950273424011,
+              "predicted": {
+                "persistence": 0.9911674524076435,
+                "county_history_mean": 0.9828439732177902,
+                "pooled_logit_ar": 0.9918096135886975
+              }
+            },
+            "高雄市": {
+              "actual": 0.9934232033999346,
+              "predicted": {
+                "persistence": 0.9921379444946519,
+                "county_history_mean": 0.987900068886195,
+                "pooled_logit_ar": 0.9926559979410614
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 0.19516255753481754,
+              "county_rmse_pp": 0.22989123787448634,
+              "county_signed_bias_pp": -0.026335754585792393,
+              "national_mae_pp": 0.16343396879339167,
+              "national_forecast": 0.9911019906881228,
+              "national_actual": 0.9927363303760567
+            },
+            "county_history_mean": {
+              "county_mae_pp": 0.6112480788883323,
+              "county_rmse_pp": 0.634273982448938,
+              "county_signed_bias_pp": -0.6112480788883323,
+              "national_mae_pp": 0.6412670781444807,
+              "national_forecast": 0.9863236595946119,
+              "national_actual": 0.9927363303760567
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 0.17527390204902288,
+              "county_rmse_pp": 0.2186950162577789,
+              "county_signed_bias_pp": 0.03362275324870818,
+              "national_mae_pp": 0.09810355550481376,
+              "national_forecast": 0.9917552948210085,
+              "national_actual": 0.9927363303760567
+            }
+          }
+        },
+        {
+          "test_year": 2016,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008,
+            2012
+          ],
+          "national_weight_year": 2012,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": 0.06497360917583943,
+            "fitted_persistence": 0.9144407383736554
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.9861898003595421,
+              "predicted": {
+                "persistence": 0.992602615223237,
+                "county_history_mean": 0.9874498573607811,
+                "pooled_logit_ar": 0.9930166294422783
+              }
+            },
+            "嘉義市": {
+              "actual": 0.9893719324989493,
+              "predicted": {
+                "persistence": 0.9935674099734896,
+                "county_history_mean": 0.9902314566214564,
+                "pooled_logit_ar": 0.9938546577403033
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.9848821901992946,
+              "predicted": {
+                "persistence": 0.9902437465036362,
+                "county_history_mean": 0.9850276610048173,
+                "pooled_logit_ar": 0.9910040071503012
+              }
+            },
+            "基隆市": {
+              "actual": 0.9876010726703578,
+              "predicted": {
+                "persistence": 0.9935078947489245,
+                "county_history_mean": 0.9892975861596135,
+                "pooled_logit_ar": 0.9938026700875845
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.9865195145672121,
+              "predicted": {
+                "persistence": 0.9906175767399062,
+                "county_history_mean": 0.9865543508064438,
+                "pooled_logit_ar": 0.9913199671669566
+              }
+            },
+            "屏東縣": {
+              "actual": 0.9877019723003136,
+              "predicted": {
+                "persistence": 0.9908106934498799,
+                "county_history_mean": 0.9879861145183138,
+                "pooled_logit_ar": 0.9914835980705557
+              }
+            },
+            "彰化縣": {
+              "actual": 0.9839769594516279,
+              "predicted": {
+                "persistence": 0.9900285189501453,
+                "county_history_mean": 0.9843185918773605,
+                "pooled_logit_ar": 0.9908225572402934
+              }
+            },
+            "新北市": {
+              "actual": 0.9877074350034282,
+              "predicted": {
+                "persistence": 0.9934803325865961,
+                "county_history_mean": 0.9876828189683642,
+                "pooled_logit_ar": 0.9937786076840012
+              }
+            },
+            "新竹市": {
+              "actual": 0.9860218358701608,
+              "predicted": {
+                "persistence": 0.9931076527069821,
+                "county_history_mean": 0.9877846315038259,
+                "pooled_logit_ar": 0.9934540767498686
+              }
+            },
+            "新竹縣": {
+              "actual": 0.9860152460662134,
+              "predicted": {
+                "persistence": 0.9925559246424209,
+                "county_history_mean": 0.986585234870926,
+                "pooled_logit_ar": 0.9929763171277056
+              }
+            },
+            "桃園市": {
+              "actual": 0.9890341215960893,
+              "predicted": {
+                "persistence": 0.993235531504112,
+                "county_history_mean": 0.9857533970990806,
+                "pooled_logit_ar": 0.9935652630558727
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.9851384458928489,
+              "predicted": {
+                "persistence": 0.9881753446135755,
+                "county_history_mean": 0.9862388514191497,
+                "pooled_logit_ar": 0.989272933535463
+              }
+            },
+            "臺中市": {
+              "actual": 0.9864559448825361,
+              "predicted": {
+                "persistence": 0.9934907423091286,
+                "county_history_mean": 0.9879170871337323,
+                "pooled_logit_ar": 0.9937876946003792
+              }
+            },
+            "臺北市": {
+              "actual": 0.9847725132379149,
+              "predicted": {
+                "persistence": 0.9940107742881407,
+                "county_history_mean": 0.9900762842357654,
+                "pooled_logit_ar": 0.9942432533287476
+              }
+            },
+            "臺南市": {
+              "actual": 0.9876135162519775,
+              "predicted": {
+                "persistence": 0.9926565498310734,
+                "county_history_mean": 0.9882596492901863,
+                "pooled_logit_ar": 0.9930632228698468
+              }
+            },
+            "臺東縣": {
+              "actual": 0.9877820594512041,
+              "predicted": {
+                "persistence": 0.9907842853525305,
+                "county_history_mean": 0.9856609683407503,
+                "pooled_logit_ar": 0.9914612052464727
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.9851003594490568,
+              "predicted": {
+                "persistence": 0.99079659298079,
+                "county_history_mean": 0.9858737568311309,
+                "pooled_logit_ar": 0.9914716408684309
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.9874363561304528,
+              "predicted": {
+                "persistence": 0.9920137854349876,
+                "county_history_mean": 0.9852767557531409,
+                "pooled_logit_ar": 0.9925097582081828
+              }
+            },
+            "連江縣": {
+              "actual": 0.9813309905556776,
+              "predicted": {
+                "persistence": 0.9902949571836346,
+                "county_history_mean": 0.9869925398327755,
+                "pooled_logit_ar": 0.9910472297189983
+              }
+            },
+            "金門縣": {
+              "actual": 0.9839856699818201,
+              "predicted": {
+                "persistence": 0.9919336311423101,
+                "county_history_mean": 0.9845466555642208,
+                "pooled_logit_ar": 0.9924410083257627
+              }
+            },
+            "雲林縣": {
+              "actual": 0.9857278320128412,
+              "predicted": {
+                "persistence": 0.9887950273424011,
+                "county_history_mean": 0.9840341840427124,
+                "pooled_logit_ar": 0.9897887041594003
+              }
+            },
+            "高雄市": {
+              "actual": 0.9881190105667816,
+              "predicted": {
+                "persistence": 0.9934232033999346,
+                "county_history_mean": 0.9890046957889429,
+                "pooled_logit_ar": 0.9937287598920844
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 0.5529455086888003,
+              "county_rmse_pp": 0.5808994486072065,
+              "county_signed_bias_pp": 0.5529455086888003,
+              "national_mae_pp": 0.5857156011553011,
+              "national_forecast": 0.9927363303760567,
+              "national_actual": 0.9868791743645037
+            },
+            "county_history_mean": {
+              "county_mae_pp": 0.1483077727596543,
+              "county_rmse_pp": 0.21029814158010487,
+              "county_signed_bias_pp": 0.06394704557813476,
+              "national_mae_pp": 0.07201270086945044,
+              "national_forecast": 0.9875993013731982,
+              "national_actual": 0.9868791743645037
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 0.6064044694235876,
+              "county_rmse_pp": 0.6295376185239436,
+              "county_signed_bias_pp": 0.6064044694235876,
+              "national_mae_pp": 0.6261506852820564,
+              "national_forecast": 0.9931406812173242,
+              "national_actual": 0.9868791743645037
+            }
+          }
+        },
+        {
+          "test_year": 2020,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008,
+            2012,
+            2016
+          ],
+          "national_weight_year": 2016,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": -0.020443715306801242,
+            "fitted_persistence": 0.9042543707370146
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.9882559702947075,
+              "predicted": {
+                "persistence": 0.9861898003595421,
+                "county_history_mean": 0.9872398478605745,
+                "pooled_logit_ar": 0.9859304431878553
+              }
+            },
+            "嘉義市": {
+              "actual": 0.9898165261135115,
+              "predicted": {
+                "persistence": 0.9893719324989493,
+                "county_history_mean": 0.9900882026010386,
+                "pooled_logit_ar": 0.9888963746855841
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.9879500253988258,
+              "predicted": {
+                "persistence": 0.9848821901992946,
+                "county_history_mean": 0.9850034158705635,
+                "pooled_logit_ar": 0.9847313674948179
+              }
+            },
+            "基隆市": {
+              "actual": 0.9892505094856163,
+              "predicted": {
+                "persistence": 0.9876010726703578,
+                "county_history_mean": 0.9890148339114042,
+                "pooled_logit_ar": 0.9872367742435767
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.9890821273451439,
+              "predicted": {
+                "persistence": 0.9865195145672121,
+                "county_history_mean": 0.9865485447665718,
+                "pooled_logit_ar": 0.986234455097097
+              }
+            },
+            "屏東縣": {
+              "actual": 0.9903263687839362,
+              "predicted": {
+                "persistence": 0.9877019723003136,
+                "county_history_mean": 0.9879387574819805,
+                "pooled_logit_ar": 0.987330695745064
+              }
+            },
+            "彰化縣": {
+              "actual": 0.9867137767159486,
+              "predicted": {
+                "persistence": 0.9839769594516279,
+                "county_history_mean": 0.9842616531397385,
+                "pooled_logit_ar": 0.9839070574048195
+              }
+            },
+            "新北市": {
+              "actual": 0.9887576436476537,
+              "predicted": {
+                "persistence": 0.9877074350034282,
+                "county_history_mean": 0.9876869216408749,
+                "pooled_logit_ar": 0.987335782741336
+              }
+            },
+            "新竹市": {
+              "actual": 0.9870598242132124,
+              "predicted": {
+                "persistence": 0.9860218358701608,
+                "county_history_mean": 0.9874908322315484,
+                "pooled_logit_ar": 0.9857758377341457
+              }
+            },
+            "新竹縣": {
+              "actual": 0.987933460786787,
+              "predicted": {
+                "persistence": 0.9860152460662134,
+                "county_history_mean": 0.9864902367368072,
+                "pooled_logit_ar": 0.9857697756549988
+              }
+            },
+            "桃園市": {
+              "actual": 0.9893858091603802,
+              "predicted": {
+                "persistence": 0.9890341215960893,
+                "county_history_mean": 0.9863001845152487,
+                "pooled_logit_ar": 0.9885778717550162
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.9875067897881586,
+              "predicted": {
+                "persistence": 0.9851384458928489,
+                "county_history_mean": 0.9860554504980996,
+                "pooled_logit_ar": 0.9849655524726525
+              }
+            },
+            "臺中市": {
+              "actual": 0.9880455143046619,
+              "predicted": {
+                "persistence": 0.9864559448825361,
+                "county_history_mean": 0.9876735634251995,
+                "pooled_logit_ar": 0.9861757864649446
+              }
+            },
+            "臺北市": {
+              "actual": 0.9870718584815646,
+              "predicted": {
+                "persistence": 0.9847725132379149,
+                "county_history_mean": 0.9891923224027903,
+                "pooled_logit_ar": 0.984631251790597
+              }
+            },
+            "臺南市": {
+              "actual": 0.9895378814146283,
+              "predicted": {
+                "persistence": 0.9876135162519775,
+                "county_history_mean": 0.9881519604504848,
+                "pooled_logit_ar": 0.9872483532923096
+              }
+            },
+            "臺東縣": {
+              "actual": 0.9904184541087621,
+              "predicted": {
+                "persistence": 0.9877820594512041,
+                "county_history_mean": 0.986014483525826,
+                "pooled_logit_ar": 0.98740529636842
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.9888890668631503,
+              "predicted": {
+                "persistence": 0.9851003594490568,
+                "county_history_mean": 0.9857448572674519,
+                "pooled_logit_ar": 0.9849307223139036
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.9891634537629589,
+              "predicted": {
+                "persistence": 0.9874363561304528,
+                "county_history_mean": 0.9856366891493595,
+                "pooled_logit_ar": 0.9870836053592644
+              }
+            },
+            "連江縣": {
+              "actual": 0.9869260204081632,
+              "predicted": {
+                "persistence": 0.9813309905556776,
+                "county_history_mean": 0.9860489482865925,
+                "pooled_logit_ar": 0.9815217907918286
+              }
+            },
+            "金門縣": {
+              "actual": 0.9912716918061202,
+              "predicted": {
+                "persistence": 0.9839856699818201,
+                "county_history_mean": 0.984453157967154,
+                "pooled_logit_ar": 0.9839149679427931
+              }
+            },
+            "雲林縣": {
+              "actual": 0.9871528009264403,
+              "predicted": {
+                "persistence": 0.9857278320128412,
+                "county_history_mean": 0.9843164587044005,
+                "pooled_logit_ar": 0.985505639895821
+              }
+            },
+            "高雄市": {
+              "actual": 0.990450530987763,
+              "predicted": {
+                "persistence": 0.9881190105667816,
+                "county_history_mean": 0.9888570815852493,
+                "pooled_logit_ar": 0.9877196784559403
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 0.2385514809172449,
+              "county_rmse_pp": 0.28348310313184905,
+              "county_signed_bias_pp": -0.2385514809172449,
+              "national_mae_pp": 0.18082882640112485,
+              "national_forecast": 0.9868791743645037,
+              "national_actual": 0.9886874626285149
+            },
+            "county_history_mean": {
+              "county_mae_pp": 0.21092726196960623,
+              "county_rmse_pp": 0.26036663395689646,
+              "county_signed_bias_pp": -0.1852622762687984,
+              "national_mae_pp": 0.12119016904452717,
+              "national_forecast": 0.9874755609380697,
+              "national_actual": 0.9886874626285149
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 0.2642591995695846,
+              "county_rmse_pp": 0.3002715780676293,
+              "county_signed_bias_pp": -0.2642591995695846,
+              "national_mae_pp": 0.21135133530455485,
+              "national_forecast": 0.9865739492754694,
+              "national_actual": 0.9886874626285149
+            }
+          }
+        },
+        {
+          "test_year": 2024,
+          "train_years": [
+            1996,
+            2000,
+            2004,
+            2008,
+            2012,
+            2016,
+            2020
+          ],
+          "national_weight_year": 2020,
+          "county_count": 22,
+          "fitted": {
+            "fitted_drift": 0.006057304659750588,
+            "fitted_persistence": 0.9009174944977418
+          },
+          "counties": {
+            "南投縣": {
+              "actual": 0.9923388851661751,
+              "predicted": {
+                "persistence": 0.9882559702947075,
+                "county_history_mean": 0.9873850082083078,
+                "pooled_logit_ar": 0.9883760938600773
+              }
+            },
+            "嘉義市": {
+              "actual": 0.994079258488603,
+              "predicted": {
+                "persistence": 0.9898165261135115,
+                "county_history_mean": 0.990049391674249,
+                "pooled_logit_ar": 0.9897773350055868
+              }
+            },
+            "嘉義縣": {
+              "actual": 0.9916474009993288,
+              "predicted": {
+                "persistence": 0.9879500253988258,
+                "county_history_mean": 0.9854243600888867,
+                "pooled_logit_ar": 0.9881035926775592
+              }
+            },
+            "基隆市": {
+              "actual": 0.9928119256687769,
+              "predicted": {
+                "persistence": 0.9892505094856163,
+                "county_history_mean": 0.9890485018505774,
+                "pooled_logit_ar": 0.9892668261999236
+              }
+            },
+            "宜蘭縣": {
+              "actual": 0.9928453024299955,
+              "predicted": {
+                "persistence": 0.9890821273451439,
+                "county_history_mean": 0.9869104851349393,
+                "pooled_logit_ar": 0.9891154711019886
+              }
+            },
+            "屏東縣": {
+              "actual": 0.9927990170616569,
+              "predicted": {
+                "persistence": 0.9903263687839362,
+                "county_history_mean": 0.9882798448108312,
+                "pooled_logit_ar": 0.9902395651905801
+              }
+            },
+            "彰化縣": {
+              "actual": 0.9914557804206446,
+              "predicted": {
+                "persistence": 0.9867137767159486,
+                "county_history_mean": 0.9846119565077684,
+                "pooled_logit_ar": 0.9870091602525931
+              }
+            },
+            "新北市": {
+              "actual": 0.9928931935476967,
+              "predicted": {
+                "persistence": 0.9887576436476537,
+                "county_history_mean": 0.9878398819275576,
+                "pooled_logit_ar": 0.9888244404896581
+              }
+            },
+            "新竹市": {
+              "actual": 0.9935179970685534,
+              "predicted": {
+                "persistence": 0.9870598242132124,
+                "county_history_mean": 0.9874292596575004,
+                "pooled_logit_ar": 0.9873144704824632
+              }
+            },
+            "新竹縣": {
+              "actual": 0.9928753150966296,
+              "predicted": {
+                "persistence": 0.987933460786787,
+                "county_history_mean": 0.98669641160109,
+                "pooled_logit_ar": 0.9880888582127171
+              }
+            },
+            "桃園市": {
+              "actual": 0.9934565919118269,
+              "predicted": {
+                "persistence": 0.9893858091603802,
+                "county_history_mean": 0.9867409880359818,
+                "pooled_logit_ar": 0.9893886124320279
+              }
+            },
+            "澎湖縣": {
+              "actual": 0.9904924623115577,
+              "predicted": {
+                "persistence": 0.9875067897881586,
+                "county_history_mean": 0.9862627846823937,
+                "pooled_logit_ar": 0.9877099997301865
+              }
+            },
+            "臺中市": {
+              "actual": 0.9926077828174267,
+              "predicted": {
+                "persistence": 0.9880455143046619,
+                "county_history_mean": 0.9877266992651228,
+                "pooled_logit_ar": 0.9881885700977004
+              }
+            },
+            "臺北市": {
+              "actual": 0.9931849449179179,
+              "predicted": {
+                "persistence": 0.9870718584815646,
+                "county_history_mean": 0.9888893989854725,
+                "pooled_logit_ar": 0.9873251022340946
+              }
+            },
+            "臺南市": {
+              "actual": 0.9929295391392599,
+              "predicted": {
+                "persistence": 0.9895378814146283,
+                "county_history_mean": 0.9883499491596481,
+                "pooled_logit_ar": 0.989525677884025
+              }
+            },
+            "臺東縣": {
+              "actual": 0.9919250063156375,
+              "predicted": {
+                "persistence": 0.9904184541087621,
+                "county_history_mean": 0.9866436221805311,
+                "pooled_logit_ar": 0.9903233028527069
+              }
+            },
+            "花蓮縣": {
+              "actual": 0.98942721767092,
+              "predicted": {
+                "persistence": 0.9888890668631503,
+                "county_history_mean": 0.9861940300668374,
+                "pooled_logit_ar": 0.9889422140362051
+              }
+            },
+            "苗栗縣": {
+              "actual": 0.9927536909134524,
+              "predicted": {
+                "persistence": 0.9891634537629589,
+                "county_history_mean": 0.986140512665588,
+                "pooled_logit_ar": 0.9891885449089654
+              }
+            },
+            "連江縣": {
+              "actual": 0.9932268988872762,
+              "predicted": {
+                "persistence": 0.9869260204081632,
+                "county_history_mean": 0.9861742443039597,
+                "pooled_logit_ar": 0.9871963252448163
+              }
+            },
+            "金門縣": {
+              "actual": 0.9919749461734194,
+              "predicted": {
+                "persistence": 0.9912716918061202,
+                "county_history_mean": 0.9854272342298636,
+                "pooled_logit_ar": 0.9911030750878843
+              }
+            },
+            "雲林縣": {
+              "actual": 0.9910998159031552,
+              "predicted": {
+                "persistence": 0.9871528009264403,
+                "county_history_mean": 0.9847216504504062,
+                "pooled_logit_ar": 0.9873966364340975
+              }
+            },
+            "高雄市": {
+              "actual": 0.9936241476303608,
+              "predicted": {
+                "persistence": 0.990450530987763,
+                "county_history_mean": 0.9890847172141799,
+                "pooled_logit_ar": 0.9903524904609098
+              }
+            }
+          },
+          "scores": {
+            "persistence": {
+              "county_mae_pp": 0.3772773442826202,
+              "county_rmse_pp": 0.4065702505429343,
+              "county_signed_bias_pp": -0.3772773442826202,
+              "national_mae_pp": 0.41369416717600416,
+              "national_forecast": 0.9886874626285149,
+              "national_actual": 0.992824404300275
+            },
+            "county_history_mean": {
+              "county_mae_pp": 0.5360735810844482,
+              "county_rmse_pp": 0.5473739510090784,
+              "county_signed_bias_pp": -0.5360735810844482,
+              "national_mae_pp": 0.5180950160890374,
+              "national_forecast": 0.9876434541393846,
+              "national_actual": 0.992824404300275
+            },
+            "pooled_logit_ar": {
+              "county_mae_pp": 0.36913979847047373,
+              "county_rmse_pp": 0.3956124864155395,
+              "county_signed_bias_pp": -0.36913979847047373,
+              "national_mae_pp": 0.4057518113727787,
+              "national_forecast": 0.9887668861865472,
+              "national_actual": 0.992824404300275
+            }
+          }
+        }
+      ],
+      "equal_cycle_scores": {
+        "persistence": {
+          "county_mae_pp": 0.8456968032574211,
+          "county_rmse_pp": 0.8991583510541544,
+          "county_signed_bias_pp": -0.02774516525782407,
+          "national_mae_pp": 0.7646989965498249
+        },
+        "county_history_mean": {
+          "county_mae_pp": 0.6595395052658941,
+          "county_rmse_pp": 0.706976148482387,
+          "county_signed_bias_pp": -0.06295379198503748,
+          "national_mae_pp": 0.5864310348036547
+        },
+        "pooled_logit_ar": {
+          "county_mae_pp": 0.968863051248072,
+          "county_rmse_pp": 1.0202870507524322,
+          "county_signed_bias_pp": -0.10008761432624612,
+          "national_mae_pp": 0.8743338275930731
+        }
+      }
+    }
+  },
+  "source_json_lf_sha256": "cc48e3689e2e9c195387cdc8a2381e8719f2f1d8c0cdfe8d92193ebb19ee1888"
+}
