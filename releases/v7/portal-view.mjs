@@ -1,3 +1,4 @@
+import {showProfile} from './portal-profile.mjs'
 import {chamber,evidence} from './portal-evidence.mjs'
 import {project,rank} from './portal-engine.mjs'
 const $=id=>document.getElementById(id),leg=new URLSearchParams(location.search).get('race')==='legislature'
@@ -50,14 +51,15 @@ async function main(){
   const shape=k>=0&&f.geometry.type==='MultiPolygon'
    ?{type:'Polygon',coordinates:[...f.geometry.coordinates].sort((a,b)=>d3.geoArea({type:'Polygon',coordinates:b})-d3.geoArea({type:'Polygon',coordinates:a}))[0]}:f
   const p=k<0?path:pathFor([{type:"Feature",geometry:shape.geometry||shape}],[[24,y+7],[90,y+60]])
-  const a=g.append('path').datum(n).attr('d',p(shape)).attr('tabindex',0).attr('role','button').attr('aria-label',n).on('click',()=>select(n)).on('keydown',e=>{if(e.key==='Enter')select(n)})
+  const a=g.append('path').datum(n).attr('d',p(shape)).attr('tabindex',0).attr('role','button').attr('aria-label',n).on('click',()=>inspect(n)).on('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();inspect(n)}})
   a.append('title')
   if(k>=0||anchors[n]){
    const [x,t]=k>=0?[57,y+78]:anchors[n]
    if(k<0){const [u,v]=p.centroid(f);g.append('line').attr('x1',u).attr('y1',v).attr('x2',x).attr('y2',t-5).attr('stroke','#526b7c')}
-   g.append('text').attr('x',x).attr('y',t).text(n).on('click',()=>select(n))
+   g.append('text').attr('x',x).attr('y',t).text(n).on('click',()=>inspect(n))
   }
  }
+ function inspect(n,district){select(n);showProfile(n,leg?'legislature':'president',district)}
  function select(n){active=n;$('county').value=n;render()}
  function render(){
   result=project(data,leg,weights,party)
@@ -82,7 +84,7 @@ async function main(){
   $('races').replaceChildren(...[...rows].sort((a,b)=>(a.margin-b.margin)*($('sort').selectedIndex?-1:1)).map(r=>{
    const b=document.createElement('button')
    b.innerHTML='<b>'+r.name+'</b><span>'+dot(r.win)+'</span><span>'+r.margin.toFixed(2)+' pp</span>'
-   b.onclick=()=>{select(r.county);document.querySelector('.detail').scrollIntoView({block:'center'})}
+   b.onclick=()=>inspect(r.county,r.name)
    return b
   }))
  }
