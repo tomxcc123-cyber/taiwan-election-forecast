@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "scope": "descriptive_same_question_event_window",
+  "event": {
+    "event_id": "presidential-debate-2023-12-30",
+    "name": "2024 總統候選人電視辯論",
+    "start_at": "2023-12-30T14:00:00+08:00",
+    "announced_on": "2023-12-08",
+    "announcement_source": "https://about.pts.org.tw/pr/latestnews/article/5332",
+    "event_source": "https://news.pts.org.tw/live/51",
+    "concurrent_event_at": "2024-01-01T14:00:00+08:00",
+    "topic_scope": "five_media_question_blocks_only_manual_coding",
+    "topic_source": "https://news.pts.org.tw/video/4146",
+    "blocks": [
+      {
+        "offset": "00:30:39",
+        "topics": [
+          "外交與美中臺關係"
+        ]
+      },
+      {
+        "offset": "00:38:00",
+        "topics": [
+          "兩岸關係",
+          "國家安全"
+        ]
+      },
+      {
+        "offset": "00:45:36",
+        "topics": [
+          "居住與分配",
+          "國會與治理"
+        ]
+      },
+      {
+        "offset": "00:53:10",
+        "topics": [
+          "兩岸關係",
+          "憲政"
+        ]
+      },
+      {
+        "offset": "01:00:45",
+        "topics": [
+          "國家安全",
+          "法律與治理"
+        ]
+      }
+    ]
+  },
+  "waves": [
+    {
+      "field_end": "2023-12-21",
+      "question_n": 1660,
+      "shares": {
+        "賴清德": 33,
+        "侯友宜": 32,
+        "柯文哲": 24
+      },
+      "phase": "before",
+      "source_url": "https://cc.tvbs.com.tw/portal/file/poll_center/2023/20231230/889894c038a34ffd88e5b82b361baf8f.pdf#page=3",
+      "publication_evidence": "original_time_not_verified_in_retrospective_table"
+    },
+    {
+      "field_end": "2023-12-28",
+      "question_n": 951,
+      "shares": {
+        "賴清德": 37,
+        "侯友宜": 33,
+        "柯文哲": 22
+      },
+      "phase": "before",
+      "source_url": "https://cc.tvbs.com.tw/portal/file/poll_center/2023/20231230/889894c038a34ffd88e5b82b361baf8f.pdf#page=3",
+      "publication_evidence": "original_time_not_verified_in_retrospective_table",
+      "change_since_previous_pp": {
+        "賴清德": 4,
+        "侯友宜": 1,
+        "柯文哲": -2
+      }
+    },
+    {
+      "field_end": "2023-12-30",
+      "phase": "after",
+      "question_n": 1121,
+      "fieldwork_started_at": "2023-12-30T16:30:00+08:00",
+      "shares": {
+        "柯文哲": 24,
+        "賴清德": 33,
+        "侯友宜": 30
+      },
+      "source_url": "https://cc.tvbs.com.tw/portal/file/poll_center/2023/20231230/889894c038a34ffd88e5b82b361baf8f.pdf",
+      "publication_evidence": "2023-12-30",
+      "change_since_previous_pp": {
+        "賴清德": -4,
+        "侯友宜": -3,
+        "柯文哲": 2
+      }
+    },
+    {
+      "field_end": "2024-01-01",
+      "phase": "after_second_debate",
+      "question_n": 1102,
+      "fieldwork_started_at": "2024-01-01T16:30:00+08:00",
+      "shares": {
+        "柯文哲": 22,
+        "賴清德": 33,
+        "侯友宜": 30
+      },
+      "source_url": "https://news.tvbs.com.tw/politics/2353891",
+      "publication_evidence": "2024-01-01T21:09:00+08:00",
+      "change_since_previous_pp": {
+        "賴清德": 0,
+        "侯友宜": 0,
+        "柯文哲": -2
+      }
+    }
+  ],
+  "topic_block_counts": {
+    "外交與美中臺關係": 1,
+    "兩岸關係": 2,
+    "國家安全": 2,
+    "居住與分配": 1,
+    "國會與治理": 1,
+    "憲政": 1,
+    "法律與治理": 1
+  },
+  "environment_release_gate": [
+    {
+      "days_before_election": 180,
+      "available_economy_release_ids": []
+    },
+    {
+      "days_before_election": 90,
+      "available_economy_release_ids": []
+    },
+    {
+      "days_before_election": 30,
+      "available_economy_release_ids": []
+    },
+    {
+      "days_before_election": 14,
+      "available_economy_release_ids": [
+        "ndc-monitor-2023-11"
+      ]
+    },
+    {
+      "days_before_election": 7,
+      "available_economy_release_ids": [
+        "ndc-monitor-2023-11"
+      ]
+    },
+    {
+      "days_before_election": 1,
+      "available_economy_release_ids": [
+        "ndc-monitor-2023-11"
+      ]
+    }
+  ],
+  "interrupted_time_series": {
+    "status": "not_identified_with_available_waves",
+    "before": 2,
+    "after_before_concurrent_event": 1,
+    "after_concurrent_event": 1
+  },
+  "election_model_feature_eligible": false
+}

@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "scope": "historical_scoring_audit_and_cycle_sensitivity",
+  "modules": {
+    "presidential_national": {
+      "cycles": [
+        {
+          "year": 2000,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 18.860274904331575,
+              "coverage_90": 0,
+              "width_90_pp": 15.943148043571636
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 18.860274904331575,
+              "coverage_90": 0,
+              "width_90_pp": 15.943148043571636
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.0
+        },
+        {
+          "year": 2004,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 12.868947778426044,
+              "coverage_90": 1,
+              "width_90_pp": 37.03675291865653
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 0.9237010749876156,
+              "coverage_90": 1,
+              "width_90_pp": 39.50159390960646
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -11.945246703438428
+        },
+        {
+          "year": 2008,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 8.562357153359066,
+              "coverage_90": 1,
+              "width_90_pp": 37.97882788196835
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 8.958275368929641,
+              "coverage_90": 1,
+              "width_90_pp": 37.96250270865466
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.3959182155705747
+        },
+        {
+          "year": 2012,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 4.037867879424487,
+              "coverage_90": 1,
+              "width_90_pp": 25.4715498103757
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 17.41092675425819,
+              "coverage_90": 0.6666666666666666,
+              "width_90_pp": 28.791072459018157
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 13.373058874833701
+        },
+        {
+          "year": 2016,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 12.956428520012532,
+              "coverage_90": 0.3333333333333333,
+              "width_90_pp": 26.917299479121553
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 13.276901379980119,
+              "coverage_90": 0.3333333333333333,
+              "width_90_pp": 26.93396506851691
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.32047285996758745
+        },
+        {
+          "year": 2020,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 5.720065555301699,
+              "coverage_90": 0.6666666666666666,
+              "width_90_pp": 26.57278281233636
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 5.642724865061596,
+              "coverage_90": 0.6666666666666666,
+              "width_90_pp": 27.522637298962223
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.07734069024010282
+        },
+        {
+          "year": 2024,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 14.331086107596578,
+              "coverage_90": 0.6666666666666666,
+              "width_90_pp": 25.89264441381968
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 14.211929144016539,
+              "coverage_90": 0.6666666666666666,
+              "width_90_pp": 26.215417234711932
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.11915696358003913
+        }
+      ],
+      "paired_cycle_average_mae_delta_pp": 0.27824365615904184,
+      "leave_one_cycle_out_delta_pp": [
+        -1.9042255469534013,
+        2.315492049425287
+      ],
+      "log_ratio_coverage_90": 0.6190476190476191
+    },
+    "presidential_county": {
+      "cycles": [
+        {
+          "year": 2000,
+          "races_scored": 22,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 20.479071273506705,
+              "coverage_90": 0.09090909090909091,
+              "width_90_pp": 15.190545980953905
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 20.370539409246508,
+              "coverage_90": 0.1090909090909091,
+              "width_90_pp": 15.371367064158653
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.1085318642601969
+        },
+        {
+          "year": 2004,
+          "races_scored": 22,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 12.196476059751232,
+              "coverage_90": 0.8636363636363636,
+              "width_90_pp": 34.66115644160666
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 5.387974911023052,
+              "coverage_90": 0.9545454545454546,
+              "width_90_pp": 36.517665235245715
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -6.80850114872818
+        },
+        {
+          "year": 2008,
+          "races_scored": 22,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 7.976266401018952,
+              "coverage_90": 1,
+              "width_90_pp": 34.5121765561885
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 8.967382009400746,
+              "coverage_90": 0.9090909090909091,
+              "width_90_pp": 35.89971455165626
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.9911156083817936
+        },
+        {
+          "year": 2012,
+          "races_scored": 22,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 3.8755227826809575,
+              "coverage_90": 0.9545454545454546,
+              "width_90_pp": 23.40974305562355
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 18.78861922227013,
+              "coverage_90": 0.4848484848484848,
+              "width_90_pp": 29.31076409027416
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 14.913096439589172
+        },
+        {
+          "year": 2016,
+          "races_scored": 22,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 13.379859996683408,
+              "coverage_90": 0.40909090909090906,
+              "width_90_pp": 24.544312920973002
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 13.264744469226592,
+              "coverage_90": 0.40909090909090906,
+              "width_90_pp": 25.154870673468544
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.11511552745681541
+        },
+        {
+          "year": 2020,
+          "races_scored": 22,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 7.036602920205978,
+              "coverage_90": 0.6666666666666666,
+              "width_90_pp": 26.46805145894583
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 6.70209743408086,
+              "coverage_90": 0.6666666666666666,
+              "width_90_pp": 27.317895438494322
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.334505486125118
+        },
+        {
+          "year": 2024,
+          "races_scored": 22,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 14.513348858968074,
+              "coverage_90": 0.6060606060606061,
+              "width_90_pp": 25.23152672654133
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 14.339370549468523,
+              "coverage_90": 0.6212121212121212,
+              "width_90_pp": 25.721529433941594
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.1739783094995513
+        }
+      ],
+      "paired_cycle_average_mae_delta_pp": 1.1947971017001577,
+      "leave_one_cycle_out_delta_pp": [
+        -1.0915861212813447,
+        2.528680143438214
+      ],
+      "log_ratio_coverage_90": 0.5935064935064935
+    },
+    "legislative_district": {
+      "cycles": [
+        {
+          "year": 2012,
+          "races_scored": 51,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 7.632578811055502,
+              "coverage_90": 0.6506380329909741,
+              "width_90_pp": 21.505264420467157
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 7.6325788110555015,
+              "coverage_90": 0.6506380329909741,
+              "width_90_pp": 21.505264420467153
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -8.881784197001252e-16
+        },
+        {
+          "year": 2016,
+          "races_scored": 73,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 7.764293600824834,
+              "coverage_90": 0.5909708632311372,
+              "width_90_pp": 17.90109742211714
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 8.203313453948754,
+              "coverage_90": 0.5829038921504675,
+              "width_90_pp": 17.841869313683706
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.43901985312392
+        },
+        {
+          "year": 2020,
+          "races_scored": 47,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 6.185425906501609,
+              "coverage_90": 0.5286896318811213,
+              "width_90_pp": 15.094042580423304
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 4.514873509914755,
+              "coverage_90": 0.6052684903748734,
+              "width_90_pp": 16.155350570343412
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -1.6705523965868547
+        },
+        {
+          "year": 2024,
+          "races_scored": 73,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 8.373773514472266,
+              "coverage_90": 0.5757664709719504,
+              "width_90_pp": 18.13768264587916
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 7.955660445509393,
+              "coverage_90": 0.6041095890410959,
+              "width_90_pp": 18.363784981522603
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.4181130689628727
+        }
+      ],
+      "paired_cycle_average_mae_delta_pp": -0.4124114031064521,
+      "leave_one_cycle_out_delta_pp": [
+        -0.6962218218499094,
+        0.006968928053682137
+      ],
+      "log_ratio_coverage_90": 0.6107300011393527
+    },
+    "legislative_party_list": {
+      "cycles": [
+        {
+          "year": 2012,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 2.327426714908513,
+              "coverage_90": 0.36363636363636365,
+              "width_90_pp": 7.524723571729583
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 2.327426714908513,
+              "coverage_90": 0.36363636363636365,
+              "width_90_pp": 7.524723571729583
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.0
+        },
+        {
+          "year": 2016,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 2.7373989889945607,
+              "coverage_90": 0.4444444444444444,
+              "width_90_pp": 5.144285354823659
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 2.6378720818157833,
+              "coverage_90": 0.4444444444444444,
+              "width_90_pp": 5.086094755143363
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.09952690717877744
+        },
+        {
+          "year": 2020,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 2.4077021654739394,
+              "coverage_90": 0.3157894736842105,
+              "width_90_pp": 4.952503049058949
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 1.7838889990290092,
+              "coverage_90": 0.3157894736842105,
+              "width_90_pp": 4.9645026201584255
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.6238131664449302
+        },
+        {
+          "year": 2024,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 1.6621860825282937,
+              "coverage_90": 0.5625,
+              "width_90_pp": 5.838943340060465
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 1.783111573165615,
+              "coverage_90": 0.375,
+              "width_90_pp": 5.869961977582009
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.12092549063732139
+        }
+      ],
+      "paired_cycle_average_mae_delta_pp": -0.15060364574659657,
+      "leave_one_cycle_out_delta_pp": [
+        -0.24111335787456922,
+        0.007132861152847984
+      ],
+      "log_ratio_coverage_90": 0.37471757044125464
+    },
+    "lowland_indigenous": {
+      "cycles": [
+        {
+          "year": 2012,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 4.454356216149671,
+              "coverage_90": 0.4,
+              "width_90_pp": 9.474070057427321
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 4.454356216149671,
+              "coverage_90": 0.4,
+              "width_90_pp": 9.474070057427321
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.0
+        },
+        {
+          "year": 2016,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 4.385219863869725,
+              "coverage_90": 0.3076923076923077,
+              "width_90_pp": 7.592043407223056
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 3.843216329477872,
+              "coverage_90": 0.3076923076923077,
+              "width_90_pp": 7.781036362799155
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.5420035343918532
+        },
+        {
+          "year": 2020,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 2.158087536174267,
+              "coverage_90": 0.7,
+              "width_90_pp": 9.411855840983153
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 2.386719996108318,
+              "coverage_90": 0.7,
+              "width_90_pp": 9.364971861491899
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.228632459934051
+        },
+        {
+          "year": 2024,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 3.145176596133627,
+              "coverage_90": 0.4444444444444444,
+              "width_90_pp": 9.924003160070036
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 3.0885685138633887,
+              "coverage_90": 0.5555555555555556,
+              "width_90_pp": 10.257203122163089
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -0.05660808227023839
+        }
+      ],
+      "paired_cycle_average_mae_delta_pp": -0.09249478918201015,
+      "leave_one_cycle_out_delta_pp": [
+        -0.19953720555403054,
+        0.057341459221270874
+      ],
+      "log_ratio_coverage_90": 0.49081196581196584
+    },
+    "highland_indigenous": {
+      "cycles": [
+        {
+          "year": 2012,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 2.016538660742788,
+              "coverage_90": 1,
+              "width_90_pp": 15.851022142404243
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 2.0165386607427873,
+              "coverage_90": 1,
+              "width_90_pp": 15.851022142404243
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": -8.881784197001252e-16
+        },
+        {
+          "year": 2016,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 3.730853821263424,
+              "coverage_90": 0.5,
+              "width_90_pp": 9.557207994932217
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 3.9693311110170506,
+              "coverage_90": 0.3,
+              "width_90_pp": 9.490235865803912
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.23847728975362648
+        },
+        {
+          "year": 2020,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 6.6250800898394235,
+              "coverage_90": 0.2727272727272727,
+              "width_90_pp": 8.742229843788786
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 7.136868098732189,
+              "coverage_90": 0.18181818181818182,
+              "width_90_pp": 8.413789531577443
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.5117880088927658
+        },
+        {
+          "year": 2024,
+          "races_scored": 1,
+          "models": {
+            "previous_cycle": {
+              "candidate_mae_pp": 3.5279595394625853,
+              "coverage_90": 0.4,
+              "width_90_pp": 10.065442883903025
+            },
+            "log_ratio": {
+              "candidate_mae_pp": 4.3096056616903065,
+              "coverage_90": 0.4,
+              "width_90_pp": 9.995676290845024
+            }
+          },
+          "shrinkage_minus_previous_mae_pp": 0.7816461222277211
+        }
+      ],
+      "paired_cycle_average_mae_delta_pp": 0.3829778552185281,
+      "leave_one_cycle_out_delta_pp": [
+        0.25008843288213045,
+        0.5106371402913711
+      ],
+      "log_ratio_coverage_90": 0.47045454545454546
+    }
+  },
+  "locally_validated_calibration": false
+}

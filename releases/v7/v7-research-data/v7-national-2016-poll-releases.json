@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "election_date": "2016-01-16",
+  "retrieved_on": "2026-12-12",
+  "scope": "research_only_first_party_vote_intention",
+  "rosters": {
+    "presidential": {
+      "keys": ["朱立倫", "蔡英文", "宋楚瑜"],
+      "announced_on": "2015-12-18",
+      "source_url": "https://web.cec.gov.tw/api/file/c93afe5e-6884-415a-8089-5d10e5359fa4.pdf#page=30",
+      "source_sha256": "44191a975b56b8b3daaffef01f61305007e6e91e075bf769656b4438bf8d17d4",
+      "source_locator": "PDF 第 30 頁，中選務字第1043150376號",
+      "downloaded_file": "2016-cec-roster.pdf"
+    }
+  },
+  "waves": [
+    {
+      "id": "ltn-20151217",
+      "organization": "自由時報",
+      "field_start": "2015-12-14",
+      "field_end": "2015-12-16",
+      "published_at": "2015-12-17T06:00:00+08:00",
+      "sample_n": 1041,
+      "mode": "landline_telephone",
+      "respondent_scope": "vote intentions as reported by the original pollster",
+      "undecided": null,
+      "presidential": {"朱立倫": 14.22, "蔡英文": 47.55, "宋楚瑜": 7.20},
+      "source_url": "https://election.ltn.com.tw/2016/news/paper/941322",
+      "source_sha256": "9d2b2743fa4442ef9d1c817e7b2364d7919544098f7b2fd9700c500d06cb386b",
+      "source_locator": "發布時間、支持度首段及抽樣說明",
+      "downloaded_file": "2016-ltn-dec17.html"
+    },
+    {
+      "id": "ltn-20160105",
+      "organization": "自由時報",
+      "field_start": "2016-01-02",
+      "field_end": "2016-01-04",
+      "published_on": "2016-01-05",
+      "sample_n": 1088,
+      "mode": "landline_telephone",
+      "respondent_scope": "vote intentions as reported by the original pollster",
+      "undecided": null,
+      "presidential": {"朱立倫": 14.80, "蔡英文": 47.98, "宋楚瑜": 10.29},
+      "source_url": "https://election.ltn.com.tw/2016/news/paper/946407",
+      "source_sha256": "6fd552f29239158f40557fcaa62293963609d7e84c21e004c6c34cafa56c5c96",
+      "source_locator": "發布日、支持度首段及抽樣說明",
+      "downloaded_file": "2016-ltn-jan05.html"
+    }
+  ],
+  "other_sources_considered": [
+    {
+      "source_url": "https://news.tvbs.com.tw/politics/633496",
+      "source_sha256": "d72116ecd64e9c931ff48691a6b38e2754e2ee5907fc7e399a3b573145da8e56",
+      "downloaded_file": "2016-tvbs-jan05.html",
+      "reason": "第一手新聞有三組支持度和首發時間。內文未載明訪期及樣本數，原始方法報告下載失敗，暫不使用。"
+    },
+    {
+      "source_url": "https://news.tvbs.com.tw/politics/632062",
+      "source_sha256": "85826baa16cf88e24506d1852edd21610aeee67d65742d1d75023fef20a94da2",
+      "downloaded_file": "2016-tvbs-dec26.html",
+      "reason": "新聞正文只有一組投票意向數值，另外兩組只描述變化方向。"
+    }
+  ]
+}

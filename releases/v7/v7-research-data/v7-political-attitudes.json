@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "scope": "public_aggregate_research",
+  "esc_publisher_credit": "國立政治大學選舉研究中心重要政治態度分佈趨勢圖",
+  "esc_series": [
+    {
+      "id": "identity",
+      "name": "臺灣人／中國人認同",
+      "source_url": "https://esc.nccu.edu.tw/PageDoc/Detail?fid=7804&id=6960",
+      "public_chart_url": "https://esc.nccu.edu.tw/upload/44/doc/6960/People202606.png",
+      "start_period": "1992-06",
+      "end_period": "2026-06",
+      "chart_published_on": "2026-07-03",
+      "frequency": "annual_with_current_first_half",
+      "machine_readable_series": "publisher_application_required",
+      "original_release_by_point": null,
+      "forecast_feature_eligible": false
+    },
+    {
+      "id": "unification",
+      "name": "統獨立場",
+      "source_url": "https://esc.nccu.edu.tw/PageDoc/Detail?fid=7805&id=6962",
+      "public_chart_url": "https://esc.nccu.edu.tw/upload/44/doc/6962/Tondu202606.png",
+      "start_period": "1994-12",
+      "end_period": "2026-06",
+      "chart_published_on": "2026-07-03",
+      "frequency": "annual_with_current_first_half",
+      "machine_readable_series": "publisher_application_required",
+      "original_release_by_point": null,
+      "forecast_feature_eligible": false
+    },
+    {
+      "id": "party",
+      "name": "政黨偏好",
+      "source_url": "https://esc.nccu.edu.tw/PageDoc/Detail?fid=7806&id=6965",
+      "public_chart_url": "https://esc.nccu.edu.tw/upload/44/doc/6965/Party202606.png",
+      "start_period": "1992-06",
+      "end_period": "2026-06",
+      "chart_published_on": "2026-07-03",
+      "frequency": "annual_with_current_first_half",
+      "machine_readable_series": "publisher_application_required",
+      "original_release_by_point": null,
+      "forecast_feature_eligible": false
+    }
+  ],
+  "teds": {
+    "counts_basis": "as_reported_by_question_catalogue; study designs and weights differ",
+    "stance_codes": [
+      "immediate_unification",
+      "immediate_independence",
+      "status_quo_then_unification",
+      "status_quo_then_independence",
+      "status_quo_decide_later",
+      "status_quo_indefinitely"
+    ],
+    "waves": [
+      {
+        "year": 2016,
+        "id": "TEDS2016-independent",
+        "mode": "face_to_face_independent",
+        "identity_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=14&g_isn=117&g_tid=0",
+        "stance_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=15&g_isn=117&g_tid=0",
+        "party_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=16&g_isn=117&g_tid=0",
+        "identity_counts": {
+          "taiwanese": 1060,
+          "both": 502,
+          "chinese": 69,
+          "refused": 23,
+          "dont_know": 36
+        },
+        "identity_n": 1690,
+        "stance_counts": [
+          27,
+          108,
+          180,
+          380,
+          546,
+          328
+        ],
+        "stance_other_counts": {
+          "refused": 7,
+          "depends": 8,
+          "no_opinion": 22,
+          "dont_know": 84
+        },
+        "available_at": null,
+        "same_election_forecast_eligible": false
+      },
+      {
+        "year": 2020,
+        "id": "TEDS2020",
+        "mode": "face_to_face",
+        "identity_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=13&g_isn=143&g_tid=0",
+        "stance_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=12&g_isn=143&g_tid=0",
+        "party_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=14&g_isn=143&g_tid=0",
+        "identity_counts": {
+          "taiwanese": 1069,
+          "both": 523,
+          "chinese": 67,
+          "refused": 9,
+          "dont_know": 12
+        },
+        "identity_n": 1680,
+        "available_at": null,
+        "same_election_forecast_eligible": false
+      },
+      {
+        "year": 2024,
+        "id": "TEDS2024-T",
+        "mode": "telephone",
+        "identity_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=13&g_isn=169&g_tid=0",
+        "stance_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=11&g_isn=169&g_tid=0",
+        "party_page": "https://teds.nccu.edu.tw/teds_plan/list.php?g_cid=12&g_isn=169&g_tid=0",
+        "identity_counts": {
+          "taiwanese": 1836,
+          "both": 1047,
+          "chinese": 54,
+          "refused": 15,
+          "depends": 9,
+          "no_opinion": 23,
+          "dont_know": 63
+        },
+        "identity_n": 3047,
+        "stance_counts": [
+          25,
+          88,
+          185,
+          610,
+          818,
+          1111
+        ],
+        "stance_other_counts": {
+          "already_independent": 14,
+          "already_united": 0,
+          "refused": 17,
+          "depends": 27,
+          "no_opinion": 26,
+          "dont_know": 126
+        },
+        "available_at": null,
+        "same_election_forecast_eligible": false
+      }
+    ]
+  },
+  "mac": {
+    "pollster": "國立政治大學選舉研究中心",
+    "scope": "selected_comparable_regular_phone_waves_adults_20_plus",
+    "series_start_status": "selected_waves_only",
+    "measures": {
+      "status_quo_broad_pct": "四項維持現狀選項合計",
+      "taiwan_residents_decide_pct": "支持臺灣居民決定臺灣的未來及兩岸關係發展"
+    },
+    "waves": [
+      {
+        "field_start": "2025-08-14",
+        "field_end": "2025-08-18",
+        "published_on": "2025-08-21",
+        "n": 1075,
+        "status_quo_broad_pct": 86.4,
+        "taiwan_residents_decide_pct": 83.1,
+        "source_url": "https://ws.mac.gov.tw/001/Upload/295/relfile/7837/82790/c300455d-3c90-4539-877c-b71fa6f1a407.pdf"
+      },
+      {
+        "field_start": "2025-12-04",
+        "field_end": "2025-12-08",
+        "published_on": "2025-12-11",
+        "n": 1098,
+        "status_quo_broad_pct": 85.1,
+        "taiwan_residents_decide_pct": 84.4,
+        "source_url": "https://ws.mac.gov.tw/001/Upload/295/relfile/7681/6911/803a6f4f-f417-4b81-a579-9583c8d41592.pdf"
+      },
+      {
+        "field_start": "2026-03-19",
+        "field_end": "2026-03-23",
+        "published_on": "2026-03-26",
+        "n": 1138,
+        "status_quo_broad_pct": 84.7,
+        "taiwan_residents_decide_pct": 83.9,
+        "source_url": "https://ws.mac.gov.tw/001/Upload/295/relfile/7681/6918/dd9346c7-a589-4aae-b1cf-c27007bc6bad.pdf"
+      },
+      {
+        "field_start": "2026-08-13",
+        "field_end": "2026-08-17",
+        "published_on": "2026-08-20",
+        "n": 1086,
+        "status_quo_broad_pct": 83.6,
+        "taiwan_residents_decide_pct": 83.9,
+        "source_url": "https://ws.mac.gov.tw/Download.ashx?icon=..pdf&n=MjAyNjA4MjBfU3VtbWFyaXplZCBSZXN1bHRzLnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvMjk3L3JlbGZpbGUvODAxMi84NDQwNS82NTRjYThjYi05NDZmLTRhYjgtOGY1NS1mM2IwNTNkYzVmMjYucGRm"
+      },
+      {
+        "field_start": "2026-11-12",
+        "field_end": "2026-11-16",
+        "published_on": "2026-11-17",
+        "n": 1074,
+        "status_quo_broad_pct": 86.4,
+        "taiwan_residents_decide_pct": 86.2,
+        "source_url": "https://ws.mac.gov.tw/001/Upload/297/relfile/8010/6976/365e5ddf-5983-4d82-8037-292648b8e53e.pdf"
+      }
+    ]
+  }
+}

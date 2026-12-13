@@ -1,0 +1,623 @@
+{
+  "schema_version": 1,
+  "election": "2026-local",
+  "scope": "independent_elected_representative_announcements",
+  "eligible_counties": 17,
+  "eligible_districts": 678,
+  "source_workbook_archive_sha256": "29286e1b43c05b9e9108868ebc34e3b62097d76b38e32d99cde5b185b516ec3d",
+  "verified_counties": 2,
+  "verified_districts": 10,
+  "verified_winners": 68,
+  "sources": [
+    {
+      "county": "金門縣",
+      "kind": "township_representative",
+      "announcement_date": "2026-12-04",
+      "article_url": "https://web.cec.gov.tw/kmec/article/66475",
+      "notice_number": "金選一字第1153150223號",
+      "notice": {
+        "url": "https://web.cec.gov.tw/api/file/bdb8fa70-71e7-4e53-acc8-61b795a4b1c6.pdf",
+        "sha256": "a8cfe08008b0068bd71a2b68c7e26d573cd3e645dce71631572fe36b55e2edc3",
+        "file": "kinmen-notice.pdf"
+      },
+      "results_attachment": {
+        "url": "https://web.cec.gov.tw/api/file/548ecb0e-533f-45c9-a263-87eb0f68509d.pdf",
+        "sha256": "2c3c3a87e5352c665254d3057503dff42a5e42611846a11f15bfb5f0c2ca46fc",
+        "file": "kinmen-winners.pdf"
+      },
+      "attachment_pages": [
+        1,
+        2
+      ],
+      "verification_method": "pdf_text_cross_check",
+      "verified_winners": [
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 11,
+          "name": "蔡宗儒",
+          "recommended_party": "無",
+          "votes": 1246
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 14,
+          "name": "黃意博",
+          "recommended_party": "中國國民黨",
+          "votes": 1152
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 7,
+          "name": "莊嘉銘",
+          "recommended_party": "中國國民黨",
+          "votes": 1045
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 12,
+          "name": "陳天成",
+          "recommended_party": "中國國民黨",
+          "votes": 1010
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 13,
+          "name": "林金英",
+          "recommended_party": "中國國民黨",
+          "votes": 999
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 1,
+          "name": "汪松威",
+          "recommended_party": "台灣民眾黨",
+          "votes": 978
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 3,
+          "name": "郭永隆",
+          "recommended_party": "無",
+          "votes": 974
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 8,
+          "name": "蘇碧浯",
+          "recommended_party": "無",
+          "votes": 914
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 9,
+          "name": "陳勁豪",
+          "recommended_party": "無",
+          "votes": 843
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 10,
+          "name": "李錫瑜",
+          "recommended_party": "無",
+          "votes": 801
+        },
+        {
+          "township": "金城鎮",
+          "district": "金城鎮選舉區",
+          "number": 4,
+          "name": "陳世耀",
+          "recommended_party": "中國國民黨",
+          "votes": 741
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 6,
+          "name": "陳文顧",
+          "recommended_party": "中國國民黨",
+          "votes": 1810
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 4,
+          "name": "蔡建立",
+          "recommended_party": "無",
+          "votes": 1000
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 7,
+          "name": "陳秀卿",
+          "recommended_party": "無",
+          "votes": 984
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 1,
+          "name": "李志鴻",
+          "recommended_party": "無",
+          "votes": 820
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 11,
+          "name": "林麗芬",
+          "recommended_party": "無",
+          "votes": 774
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 9,
+          "name": "陳世宏",
+          "recommended_party": "無",
+          "votes": 720
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 2,
+          "name": "蔡在福",
+          "recommended_party": "無",
+          "votes": 712
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 3,
+          "name": "林嘉森",
+          "recommended_party": "無",
+          "votes": 708
+        },
+        {
+          "township": "金湖鎮",
+          "district": "金湖鎮選舉區",
+          "number": 10,
+          "name": "陳威彰",
+          "recommended_party": "無",
+          "votes": 692
+        },
+        {
+          "township": "金沙鎮",
+          "district": "金沙鎮選舉區",
+          "number": 2,
+          "name": "吳有家",
+          "recommended_party": "無",
+          "votes": 1590
+        },
+        {
+          "township": "金沙鎮",
+          "district": "金沙鎮選舉區",
+          "number": 5,
+          "name": "張成爵",
+          "recommended_party": "無",
+          "votes": 853
+        },
+        {
+          "township": "金沙鎮",
+          "district": "金沙鎮選舉區",
+          "number": 9,
+          "name": "周水土",
+          "recommended_party": "無",
+          "votes": 846
+        },
+        {
+          "township": "金沙鎮",
+          "district": "金沙鎮選舉區",
+          "number": 6,
+          "name": "呂珮瑋",
+          "recommended_party": "無",
+          "votes": 760
+        },
+        {
+          "township": "金沙鎮",
+          "district": "金沙鎮選舉區",
+          "number": 3,
+          "name": "蔡連進",
+          "recommended_party": "中國國民黨",
+          "votes": 669
+        },
+        {
+          "township": "金沙鎮",
+          "district": "金沙鎮選舉區",
+          "number": 8,
+          "name": "呂寶玉",
+          "recommended_party": "中國國民黨",
+          "votes": 586
+        },
+        {
+          "township": "金沙鎮",
+          "district": "金沙鎮選舉區",
+          "number": 7,
+          "name": "黃聰成",
+          "recommended_party": "無",
+          "votes": 548
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 2,
+          "name": "黃文欣",
+          "recommended_party": "中國國民黨",
+          "votes": 1270
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 8,
+          "name": "莊振源",
+          "recommended_party": "中國國民黨",
+          "votes": 1209
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 17,
+          "name": "鍾尚志",
+          "recommended_party": "無",
+          "votes": 1119
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 12,
+          "name": "李俊龍",
+          "recommended_party": "無",
+          "votes": 1086
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 13,
+          "name": "翁明惠",
+          "recommended_party": "台灣民眾黨",
+          "votes": 968
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 1,
+          "name": "陳孝融",
+          "recommended_party": "無",
+          "votes": 953
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 15,
+          "name": "楊水信",
+          "recommended_party": "無",
+          "votes": 831
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 7,
+          "name": "李英",
+          "recommended_party": "無",
+          "votes": 621
+        },
+        {
+          "township": "金寧鄉",
+          "district": "金寧鄉選舉區",
+          "number": 4,
+          "name": "陳尤莉",
+          "recommended_party": "中國國民黨",
+          "votes": 614
+        },
+        {
+          "township": "烈嶼鄉",
+          "district": "烈嶼鄉選舉區",
+          "number": 6,
+          "name": "陳家揚",
+          "recommended_party": "無",
+          "votes": 586
+        },
+        {
+          "township": "烈嶼鄉",
+          "district": "烈嶼鄉選舉區",
+          "number": 7,
+          "name": "林長耕",
+          "recommended_party": "無",
+          "votes": 578
+        },
+        {
+          "township": "烈嶼鄉",
+          "district": "烈嶼鄉選舉區",
+          "number": 1,
+          "name": "吳福全",
+          "recommended_party": "中國國民黨",
+          "votes": 515
+        },
+        {
+          "township": "烈嶼鄉",
+          "district": "烈嶼鄉選舉區",
+          "number": 3,
+          "name": "方駿洋",
+          "recommended_party": "無",
+          "votes": 506
+        },
+        {
+          "township": "烈嶼鄉",
+          "district": "烈嶼鄉選舉區",
+          "number": 2,
+          "name": "洪健中",
+          "recommended_party": "無",
+          "votes": 505
+        },
+        {
+          "township": "烈嶼鄉",
+          "district": "烈嶼鄉選舉區",
+          "number": 4,
+          "name": "林長征",
+          "recommended_party": "無",
+          "votes": 465
+        },
+        {
+          "township": "烈嶼鄉",
+          "district": "烈嶼鄉選舉區",
+          "number": 5,
+          "name": "林宜蘭",
+          "recommended_party": "中國國民黨",
+          "votes": 258
+        },
+        {
+          "township": "烏坵鄉",
+          "district": "烏坵鄉選舉區",
+          "number": 4,
+          "name": "吳逸安",
+          "recommended_party": "無",
+          "votes": 21
+        },
+        {
+          "township": "烏坵鄉",
+          "district": "烏坵鄉選舉區",
+          "number": 2,
+          "name": "蔡福春",
+          "recommended_party": "無",
+          "votes": 20
+        },
+        {
+          "township": "烏坵鄉",
+          "district": "烏坵鄉選舉區",
+          "number": 3,
+          "name": "朱興勇",
+          "recommended_party": "無",
+          "votes": 14
+        }
+      ]
+    },
+    {
+      "county": "連江縣",
+      "kind": "township_representative",
+      "announcement_date": "2026-12-04",
+      "article_url": "https://web.cec.gov.tw/lcec/article/66558",
+      "notice_number": "連選一字第1153150175號",
+      "results_attachment": {
+        "url": "https://web.cec.gov.tw/api/file/9b380c80-3e82-44f1-9b90-ed62ef3356e0.pdf",
+        "sha256": "7cf2b93f74f96042a26e5f78805fec4f5924ff3d0b996033bda5ce87f58b068c",
+        "file": "lienchiang-winners.pdf"
+      },
+      "attachment_pages": [
+        1,
+        2,
+        3
+      ],
+      "verification_method": "visual_transcript_with_pdf_hash",
+      "verified_winners": [
+        {
+          "township": "南竿鄉",
+          "district": "南竿鄉選舉區",
+          "number": 8,
+          "name": "陳彥錡",
+          "recommended_party": "中國國民黨",
+          "votes": 605,
+          "page": 1
+        },
+        {
+          "township": "南竿鄉",
+          "district": "南竿鄉選舉區",
+          "number": 5,
+          "name": "李忠堅",
+          "recommended_party": "中國國民黨",
+          "votes": 492,
+          "page": 2
+        },
+        {
+          "township": "南竿鄉",
+          "district": "南竿鄉選舉區",
+          "number": 3,
+          "name": "曹雅評",
+          "recommended_party": "無",
+          "votes": 482,
+          "page": 2
+        },
+        {
+          "township": "南竿鄉",
+          "district": "南竿鄉選舉區",
+          "number": 9,
+          "name": "林紹馨",
+          "recommended_party": "無",
+          "votes": 476,
+          "page": 2
+        },
+        {
+          "township": "南竿鄉",
+          "district": "南竿鄉選舉區",
+          "number": 4,
+          "name": "陳錦泰",
+          "recommended_party": "中國國民黨",
+          "votes": 465,
+          "page": 2
+        },
+        {
+          "township": "南竿鄉",
+          "district": "南竿鄉選舉區",
+          "number": 1,
+          "name": "李哲宇",
+          "recommended_party": "民主進步黨",
+          "votes": 446,
+          "page": 2
+        },
+        {
+          "township": "南竿鄉",
+          "district": "南竿鄉選舉區",
+          "number": 7,
+          "name": "曹爾淼",
+          "recommended_party": "中國國民黨",
+          "votes": 421,
+          "page": 2
+        },
+        {
+          "township": "北竿鄉",
+          "district": "北竿鄉選舉區",
+          "number": 4,
+          "name": "王建華",
+          "recommended_party": "無",
+          "votes": 390,
+          "page": 2
+        },
+        {
+          "township": "北竿鄉",
+          "district": "北竿鄉選舉區",
+          "number": 1,
+          "name": "詹庭語",
+          "recommended_party": "民主進步黨",
+          "votes": 355,
+          "page": 2
+        },
+        {
+          "township": "北竿鄉",
+          "district": "北竿鄉選舉區",
+          "number": 3,
+          "name": "王冠予",
+          "recommended_party": "中國國民黨",
+          "votes": 286,
+          "page": 2
+        },
+        {
+          "township": "北竿鄉",
+          "district": "北竿鄉選舉區",
+          "number": 6,
+          "name": "王長源",
+          "recommended_party": "無",
+          "votes": 275,
+          "page": 2
+        },
+        {
+          "township": "北竿鄉",
+          "district": "北竿鄉選舉區",
+          "number": 5,
+          "name": "王芳瑤",
+          "recommended_party": "無",
+          "votes": 87,
+          "page": 2
+        },
+        {
+          "township": "莒光鄉",
+          "district": "莒光鄉選舉區",
+          "number": 7,
+          "name": "陳彥岑",
+          "recommended_party": "無",
+          "votes": 174,
+          "page": 2
+        },
+        {
+          "township": "莒光鄉",
+          "district": "莒光鄉選舉區",
+          "number": 4,
+          "name": "林冰芳",
+          "recommended_party": "無",
+          "votes": 172,
+          "page": 2
+        },
+        {
+          "township": "莒光鄉",
+          "district": "莒光鄉選舉區",
+          "number": 6,
+          "name": "林宏豫",
+          "recommended_party": "無",
+          "votes": 165,
+          "page": 2
+        },
+        {
+          "township": "莒光鄉",
+          "district": "莒光鄉選舉區",
+          "number": 3,
+          "name": "劉玉應",
+          "recommended_party": "無",
+          "votes": 146,
+          "page": 2
+        },
+        {
+          "township": "莒光鄉",
+          "district": "莒光鄉選舉區",
+          "number": 2,
+          "name": "陳飛汎",
+          "recommended_party": "無",
+          "votes": 145,
+          "page": 2
+        },
+        {
+          "township": "東引鄉",
+          "district": "東引鄉選舉區",
+          "number": 5,
+          "name": "王維德",
+          "recommended_party": "中國國民黨",
+          "votes": 296,
+          "page": 2
+        },
+        {
+          "township": "東引鄉",
+          "district": "東引鄉選舉區",
+          "number": 4,
+          "name": "王禮翼",
+          "recommended_party": "中國國民黨",
+          "votes": 157,
+          "page": 3
+        },
+        {
+          "township": "東引鄉",
+          "district": "東引鄉選舉區",
+          "number": 2,
+          "name": "陳子驎",
+          "recommended_party": "中國國民黨",
+          "votes": 152,
+          "page": 3
+        },
+        {
+          "township": "東引鄉",
+          "district": "東引鄉選舉區",
+          "number": 1,
+          "name": "劉昌宏",
+          "recommended_party": "中國國民黨",
+          "votes": 143,
+          "page": 3
+        },
+        {
+          "township": "東引鄉",
+          "district": "東引鄉選舉區",
+          "number": 3,
+          "name": "張雪華",
+          "recommended_party": "中國國民黨",
+          "votes": 114,
+          "page": 3
+        }
+      ]
+    }
+  ]
+}

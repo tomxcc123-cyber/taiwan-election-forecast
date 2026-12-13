@@ -1,0 +1,3120 @@
+{
+  "schema_version": 1,
+  "election": "2026-local",
+  "source": "CEC counting website raw HTML",
+  "compared_to": "2026 mayor precinct workbooks and official winner archive",
+  "normalized_recommendation": {
+    "無": "無黨籍及未經政黨推薦"
+  },
+  "summary": {
+    "counties": 22,
+    "districts": 368,
+    "candidates": 81
+  },
+  "counties": {
+    "臺北市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/63000000000000000.html",
+        "sha256": "043ee22ec714dcaef7d6ded86438e4a682b4f4400373153dd0484458351839de",
+        "bytes": 7274,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/63000000000000000.html",
+        "sha256": "941961ca816272b922edd360703f337e07d8a920ce9c3c26aefc12204175f766",
+        "bytes": 5577,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 2031431,
+        "ballots_cast": 1465498,
+        "valid_votes": 1454408,
+        "invalid_votes": 11090,
+        "printed_turnout_pct": 72.14
+      },
+      "districts": {
+        "松山區": {
+          "electorate": 152565,
+          "ballots_cast": 110928,
+          "valid_votes": 110184,
+          "invalid_votes": 744,
+          "printed_turnout_pct": 72.71
+        },
+        "信義區": {
+          "electorate": 171728,
+          "ballots_cast": 123312,
+          "valid_votes": 122447,
+          "invalid_votes": 865,
+          "printed_turnout_pct": 71.81
+        },
+        "大安區": {
+          "electorate": 227276,
+          "ballots_cast": 160562,
+          "valid_votes": 159408,
+          "invalid_votes": 1154,
+          "printed_turnout_pct": 70.65
+        },
+        "中山區": {
+          "electorate": 179964,
+          "ballots_cast": 127603,
+          "valid_votes": 126643,
+          "invalid_votes": 960,
+          "printed_turnout_pct": 70.9
+        },
+        "中正區": {
+          "electorate": 114704,
+          "ballots_cast": 82244,
+          "valid_votes": 81602,
+          "invalid_votes": 642,
+          "printed_turnout_pct": 71.7
+        },
+        "大同區": {
+          "electorate": 97892,
+          "ballots_cast": 70753,
+          "valid_votes": 70218,
+          "invalid_votes": 535,
+          "printed_turnout_pct": 72.28
+        },
+        "萬華區": {
+          "electorate": 147258,
+          "ballots_cast": 103799,
+          "valid_votes": 102847,
+          "invalid_votes": 952,
+          "printed_turnout_pct": 70.49
+        },
+        "文山區": {
+          "electorate": 211750,
+          "ballots_cast": 154756,
+          "valid_votes": 153551,
+          "invalid_votes": 1205,
+          "printed_turnout_pct": 73.08
+        },
+        "南港區": {
+          "electorate": 94704,
+          "ballots_cast": 68852,
+          "valid_votes": 68341,
+          "invalid_votes": 511,
+          "printed_turnout_pct": 72.7
+        },
+        "內湖區": {
+          "electorate": 219461,
+          "ballots_cast": 161344,
+          "valid_votes": 160202,
+          "invalid_votes": 1142,
+          "printed_turnout_pct": 73.52
+        },
+        "士林區": {
+          "electorate": 217295,
+          "ballots_cast": 157624,
+          "valid_votes": 156329,
+          "invalid_votes": 1295,
+          "printed_turnout_pct": 72.54
+        },
+        "北投區": {
+          "electorate": 196834,
+          "ballots_cast": 143721,
+          "valid_votes": 142636,
+          "invalid_votes": 1085,
+          "printed_turnout_pct": 73.02
+        }
+      },
+      "reconciled_candidate_count": 6
+    },
+    "新北市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/65000000000000000.html",
+        "sha256": "98526cbc436b90c5512097d2f6f8245b75d8703c9d3e4c45d09c6408a13c8d7a",
+        "bytes": 14974,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/65000000000000000.html",
+        "sha256": "f08615a787676133d414c4e084a1bbd729122f23d6aeecd07d4d74d67178dc82",
+        "bytes": 4139,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 3434625,
+        "ballots_cast": 2208656,
+        "valid_votes": 2188018,
+        "invalid_votes": 20638,
+        "printed_turnout_pct": 64.31
+      },
+      "districts": {
+        "板橋區": {
+          "electorate": 460142,
+          "ballots_cast": 304271,
+          "valid_votes": 301663,
+          "invalid_votes": 2608,
+          "printed_turnout_pct": 66.13
+        },
+        "三重區": {
+          "electorate": 329038,
+          "ballots_cast": 213143,
+          "valid_votes": 210895,
+          "invalid_votes": 2248,
+          "printed_turnout_pct": 64.78
+        },
+        "中和區": {
+          "electorate": 350228,
+          "ballots_cast": 232772,
+          "valid_votes": 230625,
+          "invalid_votes": 2147,
+          "printed_turnout_pct": 66.46
+        },
+        "永和區": {
+          "electorate": 177889,
+          "ballots_cast": 117817,
+          "valid_votes": 116892,
+          "invalid_votes": 925,
+          "printed_turnout_pct": 66.23
+        },
+        "新莊區": {
+          "electorate": 348451,
+          "ballots_cast": 225306,
+          "valid_votes": 223102,
+          "invalid_votes": 2204,
+          "printed_turnout_pct": 64.66
+        },
+        "新店區": {
+          "electorate": 268288,
+          "ballots_cast": 172968,
+          "valid_votes": 171519,
+          "invalid_votes": 1449,
+          "printed_turnout_pct": 64.47
+        },
+        "樹林區": {
+          "electorate": 147819,
+          "ballots_cast": 94549,
+          "valid_votes": 93701,
+          "invalid_votes": 848,
+          "printed_turnout_pct": 63.96
+        },
+        "鶯歌區": {
+          "electorate": 74903,
+          "ballots_cast": 47505,
+          "valid_votes": 47024,
+          "invalid_votes": 481,
+          "printed_turnout_pct": 63.42
+        },
+        "三峽區": {
+          "electorate": 95717,
+          "ballots_cast": 59202,
+          "valid_votes": 58626,
+          "invalid_votes": 576,
+          "printed_turnout_pct": 61.85
+        },
+        "淡水區": {
+          "electorate": 181062,
+          "ballots_cast": 111961,
+          "valid_votes": 111048,
+          "invalid_votes": 913,
+          "printed_turnout_pct": 61.84
+        },
+        "汐止區": {
+          "electorate": 184851,
+          "ballots_cast": 117001,
+          "valid_votes": 115959,
+          "invalid_votes": 1042,
+          "printed_turnout_pct": 63.29
+        },
+        "瑞芳區": {
+          "electorate": 31336,
+          "ballots_cast": 18682,
+          "valid_votes": 18350,
+          "invalid_votes": 332,
+          "printed_turnout_pct": 59.62
+        },
+        "土城區": {
+          "electorate": 205891,
+          "ballots_cast": 130044,
+          "valid_votes": 128852,
+          "invalid_votes": 1192,
+          "printed_turnout_pct": 63.16
+        },
+        "蘆洲區": {
+          "electorate": 164763,
+          "ballots_cast": 104277,
+          "valid_votes": 103219,
+          "invalid_votes": 1058,
+          "printed_turnout_pct": 63.29
+        },
+        "五股區": {
+          "electorate": 81056,
+          "ballots_cast": 50018,
+          "valid_votes": 49438,
+          "invalid_votes": 580,
+          "printed_turnout_pct": 61.71
+        },
+        "泰山區": {
+          "electorate": 65442,
+          "ballots_cast": 41604,
+          "valid_votes": 41282,
+          "invalid_votes": 322,
+          "printed_turnout_pct": 63.57
+        },
+        "林口區": {
+          "electorate": 108561,
+          "ballots_cast": 67517,
+          "valid_votes": 66973,
+          "invalid_votes": 544,
+          "printed_turnout_pct": 62.19
+        },
+        "深坑區": {
+          "electorate": 20827,
+          "ballots_cast": 13656,
+          "valid_votes": 13534,
+          "invalid_votes": 122,
+          "printed_turnout_pct": 65.57
+        },
+        "石碇區": {
+          "electorate": 6271,
+          "ballots_cast": 4326,
+          "valid_votes": 4244,
+          "invalid_votes": 82,
+          "printed_turnout_pct": 68.98
+        },
+        "坪林區": {
+          "electorate": 5580,
+          "ballots_cast": 3713,
+          "valid_votes": 3659,
+          "invalid_votes": 54,
+          "printed_turnout_pct": 66.54
+        },
+        "三芝區": {
+          "electorate": 19622,
+          "ballots_cast": 11792,
+          "valid_votes": 11639,
+          "invalid_votes": 153,
+          "printed_turnout_pct": 60.1
+        },
+        "石門區": {
+          "electorate": 8881,
+          "ballots_cast": 5749,
+          "valid_votes": 5672,
+          "invalid_votes": 77,
+          "printed_turnout_pct": 64.73
+        },
+        "八里區": {
+          "electorate": 37553,
+          "ballots_cast": 22886,
+          "valid_votes": 22691,
+          "invalid_votes": 195,
+          "printed_turnout_pct": 60.94
+        },
+        "平溪區": {
+          "electorate": 3649,
+          "ballots_cast": 2503,
+          "valid_votes": 2462,
+          "invalid_votes": 41,
+          "printed_turnout_pct": 68.59
+        },
+        "雙溪區": {
+          "electorate": 6771,
+          "ballots_cast": 4332,
+          "valid_votes": 4269,
+          "invalid_votes": 63,
+          "printed_turnout_pct": 63.98
+        },
+        "貢寮區": {
+          "electorate": 9586,
+          "ballots_cast": 5924,
+          "valid_votes": 5838,
+          "invalid_votes": 86,
+          "printed_turnout_pct": 61.8
+        },
+        "金山區": {
+          "electorate": 17451,
+          "ballots_cast": 11064,
+          "valid_votes": 10935,
+          "invalid_votes": 129,
+          "printed_turnout_pct": 63.4
+        },
+        "萬里區": {
+          "electorate": 17965,
+          "ballots_cast": 10398,
+          "valid_votes": 10286,
+          "invalid_votes": 112,
+          "printed_turnout_pct": 57.88
+        },
+        "烏來區": {
+          "electorate": 5032,
+          "ballots_cast": 3676,
+          "valid_votes": 3621,
+          "invalid_votes": 55,
+          "printed_turnout_pct": 73.05
+        }
+      },
+      "reconciled_candidate_count": 3
+    },
+    "桃園市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/68000000000000000.html",
+        "sha256": "2c3dda8e6c579544fe419cb535aef86bbf80e5462afe43267e1aeaae7adf84fe",
+        "bytes": 7712,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/68000000000000000.html",
+        "sha256": "893397f55c487d01f8b5ffe5ac7f1c6f264b50679a5593df45e554a51b7ff9e2",
+        "bytes": 3643,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 1943537,
+        "ballots_cast": 1174528,
+        "valid_votes": 1162951,
+        "invalid_votes": 11577,
+        "printed_turnout_pct": 60.43
+      },
+      "districts": {
+        "桃園區": {
+          "electorate": 391613,
+          "ballots_cast": 238765,
+          "valid_votes": 236652,
+          "invalid_votes": 2113,
+          "printed_turnout_pct": 60.97
+        },
+        "中壢區": {
+          "electorate": 360866,
+          "ballots_cast": 218080,
+          "valid_votes": 216125,
+          "invalid_votes": 1955,
+          "printed_turnout_pct": 60.43
+        },
+        "大溪區": {
+          "electorate": 78463,
+          "ballots_cast": 48274,
+          "valid_votes": 47730,
+          "invalid_votes": 544,
+          "printed_turnout_pct": 61.52
+        },
+        "楊梅區": {
+          "electorate": 150923,
+          "ballots_cast": 90127,
+          "valid_votes": 89242,
+          "invalid_votes": 885,
+          "printed_turnout_pct": 59.72
+        },
+        "蘆竹區": {
+          "electorate": 139049,
+          "ballots_cast": 85899,
+          "valid_votes": 85054,
+          "invalid_votes": 845,
+          "printed_turnout_pct": 61.78
+        },
+        "大園區": {
+          "electorate": 75410,
+          "ballots_cast": 43437,
+          "valid_votes": 42928,
+          "invalid_votes": 509,
+          "printed_turnout_pct": 57.6
+        },
+        "龜山區": {
+          "electorate": 158867,
+          "ballots_cast": 92573,
+          "valid_votes": 91693,
+          "invalid_votes": 880,
+          "printed_turnout_pct": 58.27
+        },
+        "八德區": {
+          "electorate": 178014,
+          "ballots_cast": 106548,
+          "valid_votes": 105445,
+          "invalid_votes": 1103,
+          "printed_turnout_pct": 59.85
+        },
+        "龍潭區": {
+          "electorate": 105780,
+          "ballots_cast": 63035,
+          "valid_votes": 62361,
+          "invalid_votes": 674,
+          "printed_turnout_pct": 59.59
+        },
+        "平鎮區": {
+          "electorate": 186498,
+          "ballots_cast": 113544,
+          "valid_votes": 112465,
+          "invalid_votes": 1079,
+          "printed_turnout_pct": 60.88
+        },
+        "新屋區": {
+          "electorate": 42483,
+          "ballots_cast": 28099,
+          "valid_votes": 27775,
+          "invalid_votes": 324,
+          "printed_turnout_pct": 66.14
+        },
+        "觀音區": {
+          "electorate": 65011,
+          "ballots_cast": 38968,
+          "valid_votes": 38467,
+          "invalid_votes": 501,
+          "printed_turnout_pct": 59.94
+        },
+        "復興區": {
+          "electorate": 10560,
+          "ballots_cast": 7179,
+          "valid_votes": 7014,
+          "invalid_votes": 165,
+          "printed_turnout_pct": 67.98
+        }
+      },
+      "reconciled_candidate_count": 2
+    },
+    "臺中市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/66000000000000000.html",
+        "sha256": "a406cb463c53c42efa2c1ce0aee95321f37c7c6b0ea719c2398c7d759056c47b",
+        "bytes": 14949,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/66000000000000000.html",
+        "sha256": "ee273a3d7250232ac1dfb8116fc12bb1a4590efd3cf8f76c93032c546cc0ab2f",
+        "bytes": 4120,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 2376502,
+        "ballots_cast": 1545945,
+        "valid_votes": 1531654,
+        "invalid_votes": 14291,
+        "printed_turnout_pct": 65.05
+      },
+      "districts": {
+        "中區": {
+          "electorate": 14042,
+          "ballots_cast": 8302,
+          "valid_votes": 8199,
+          "invalid_votes": 103,
+          "printed_turnout_pct": 59.12
+        },
+        "東區": {
+          "electorate": 66110,
+          "ballots_cast": 43677,
+          "valid_votes": 43301,
+          "invalid_votes": 376,
+          "printed_turnout_pct": 66.07
+        },
+        "南區": {
+          "electorate": 108815,
+          "ballots_cast": 70497,
+          "valid_votes": 69997,
+          "invalid_votes": 500,
+          "printed_turnout_pct": 64.79
+        },
+        "西區": {
+          "electorate": 92675,
+          "ballots_cast": 59592,
+          "valid_votes": 59168,
+          "invalid_votes": 424,
+          "printed_turnout_pct": 64.3
+        },
+        "北區": {
+          "electorate": 122500,
+          "ballots_cast": 76511,
+          "valid_votes": 75915,
+          "invalid_votes": 596,
+          "printed_turnout_pct": 62.46
+        },
+        "西屯區": {
+          "electorate": 194810,
+          "ballots_cast": 122552,
+          "valid_votes": 121565,
+          "invalid_votes": 987,
+          "printed_turnout_pct": 62.91
+        },
+        "南屯區": {
+          "electorate": 150090,
+          "ballots_cast": 97803,
+          "valid_votes": 97058,
+          "invalid_votes": 745,
+          "printed_turnout_pct": 65.16
+        },
+        "北屯區": {
+          "electorate": 260921,
+          "ballots_cast": 167390,
+          "valid_votes": 166156,
+          "invalid_votes": 1234,
+          "printed_turnout_pct": 64.15
+        },
+        "豐原區": {
+          "electorate": 132835,
+          "ballots_cast": 90079,
+          "valid_votes": 89281,
+          "invalid_votes": 798,
+          "printed_turnout_pct": 67.81
+        },
+        "東勢區": {
+          "electorate": 40372,
+          "ballots_cast": 26916,
+          "valid_votes": 26618,
+          "invalid_votes": 298,
+          "printed_turnout_pct": 66.67
+        },
+        "大甲區": {
+          "electorate": 59566,
+          "ballots_cast": 39729,
+          "valid_votes": 39240,
+          "invalid_votes": 489,
+          "printed_turnout_pct": 66.7
+        },
+        "清水區": {
+          "electorate": 75578,
+          "ballots_cast": 49884,
+          "valid_votes": 49196,
+          "invalid_votes": 688,
+          "printed_turnout_pct": 66.0
+        },
+        "沙鹿區": {
+          "electorate": 81274,
+          "ballots_cast": 53029,
+          "valid_votes": 52399,
+          "invalid_votes": 630,
+          "printed_turnout_pct": 65.25
+        },
+        "梧棲區": {
+          "electorate": 55614,
+          "ballots_cast": 34731,
+          "valid_votes": 34296,
+          "invalid_votes": 435,
+          "printed_turnout_pct": 62.45
+        },
+        "后里區": {
+          "electorate": 43872,
+          "ballots_cast": 29702,
+          "valid_votes": 29306,
+          "invalid_votes": 396,
+          "printed_turnout_pct": 67.7
+        },
+        "神岡區": {
+          "electorate": 53191,
+          "ballots_cast": 35685,
+          "valid_votes": 35298,
+          "invalid_votes": 387,
+          "printed_turnout_pct": 67.09
+        },
+        "潭子區": {
+          "electorate": 91460,
+          "ballots_cast": 59378,
+          "valid_votes": 58872,
+          "invalid_votes": 506,
+          "printed_turnout_pct": 64.92
+        },
+        "大雅區": {
+          "electorate": 77123,
+          "ballots_cast": 49765,
+          "valid_votes": 49287,
+          "invalid_votes": 478,
+          "printed_turnout_pct": 64.53
+        },
+        "新社區": {
+          "electorate": 19669,
+          "ballots_cast": 13572,
+          "valid_votes": 13368,
+          "invalid_votes": 204,
+          "printed_turnout_pct": 69.0
+        },
+        "石岡區": {
+          "electorate": 11869,
+          "ballots_cast": 8112,
+          "valid_votes": 8041,
+          "invalid_votes": 71,
+          "printed_turnout_pct": 68.35
+        },
+        "外埔區": {
+          "electorate": 26285,
+          "ballots_cast": 17659,
+          "valid_votes": 17460,
+          "invalid_votes": 199,
+          "printed_turnout_pct": 67.18
+        },
+        "大安區": {
+          "electorate": 15219,
+          "ballots_cast": 10620,
+          "valid_votes": 10441,
+          "invalid_votes": 179,
+          "printed_turnout_pct": 69.78
+        },
+        "烏日區": {
+          "electorate": 67745,
+          "ballots_cast": 45295,
+          "valid_votes": 44857,
+          "invalid_votes": 438,
+          "printed_turnout_pct": 66.86
+        },
+        "大肚區": {
+          "electorate": 46449,
+          "ballots_cast": 30419,
+          "valid_votes": 30035,
+          "invalid_votes": 384,
+          "printed_turnout_pct": 65.49
+        },
+        "龍井區": {
+          "electorate": 65829,
+          "ballots_cast": 41586,
+          "valid_votes": 41093,
+          "invalid_votes": 493,
+          "printed_turnout_pct": 63.17
+        },
+        "霧峰區": {
+          "electorate": 53164,
+          "ballots_cast": 36379,
+          "valid_votes": 36014,
+          "invalid_votes": 365,
+          "printed_turnout_pct": 68.43
+        },
+        "太平區": {
+          "electorate": 167294,
+          "ballots_cast": 106387,
+          "valid_votes": 105462,
+          "invalid_votes": 925,
+          "printed_turnout_pct": 63.59
+        },
+        "大里區": {
+          "electorate": 173157,
+          "ballots_cast": 114227,
+          "valid_votes": 113369,
+          "invalid_votes": 858,
+          "printed_turnout_pct": 65.97
+        },
+        "和平區": {
+          "electorate": 8974,
+          "ballots_cast": 6467,
+          "valid_votes": 6362,
+          "invalid_votes": 105,
+          "printed_turnout_pct": 72.06
+        }
+      },
+      "reconciled_candidate_count": 3
+    },
+    "臺南市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/67000000000000000.html",
+        "sha256": "e92d04340f96c8c93dca93f8cb11b9767ca264530c8e87b94df6ad7eb5207a2d",
+        "bytes": 18562,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/67000000000000000.html",
+        "sha256": "c41abf767bb14620a08d532e7103a5b22190bf16eb66149892dc767843e87268",
+        "bytes": 4614,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 1568248,
+        "ballots_cast": 1006880,
+        "valid_votes": 993441,
+        "invalid_votes": 13439,
+        "printed_turnout_pct": 64.2
+      },
+      "districts": {
+        "新營區": {
+          "electorate": 62260,
+          "ballots_cast": 38940,
+          "valid_votes": 38321,
+          "invalid_votes": 619,
+          "printed_turnout_pct": 62.54
+        },
+        "鹽水區": {
+          "electorate": 20471,
+          "ballots_cast": 12694,
+          "valid_votes": 12437,
+          "invalid_votes": 257,
+          "printed_turnout_pct": 62.01
+        },
+        "白河區": {
+          "electorate": 22168,
+          "ballots_cast": 14629,
+          "valid_votes": 14296,
+          "invalid_votes": 333,
+          "printed_turnout_pct": 65.99
+        },
+        "柳營區": {
+          "electorate": 17460,
+          "ballots_cast": 11972,
+          "valid_votes": 11699,
+          "invalid_votes": 273,
+          "printed_turnout_pct": 68.57
+        },
+        "後壁區": {
+          "electorate": 18605,
+          "ballots_cast": 12568,
+          "valid_votes": 12296,
+          "invalid_votes": 272,
+          "printed_turnout_pct": 67.55
+        },
+        "東山區": {
+          "electorate": 16452,
+          "ballots_cast": 10397,
+          "valid_votes": 10151,
+          "invalid_votes": 246,
+          "printed_turnout_pct": 63.2
+        },
+        "麻豆區": {
+          "electorate": 36614,
+          "ballots_cast": 23521,
+          "valid_votes": 23186,
+          "invalid_votes": 335,
+          "printed_turnout_pct": 64.24
+        },
+        "下營區": {
+          "electorate": 18946,
+          "ballots_cast": 12102,
+          "valid_votes": 11879,
+          "invalid_votes": 223,
+          "printed_turnout_pct": 63.88
+        },
+        "六甲區": {
+          "electorate": 18062,
+          "ballots_cast": 12047,
+          "valid_votes": 11799,
+          "invalid_votes": 248,
+          "printed_turnout_pct": 66.7
+        },
+        "官田區": {
+          "electorate": 17978,
+          "ballots_cast": 11682,
+          "valid_votes": 11493,
+          "invalid_votes": 189,
+          "printed_turnout_pct": 64.98
+        },
+        "大內區": {
+          "electorate": 7586,
+          "ballots_cast": 5075,
+          "valid_votes": 4967,
+          "invalid_votes": 108,
+          "printed_turnout_pct": 66.9
+        },
+        "佳里區": {
+          "electorate": 49317,
+          "ballots_cast": 30512,
+          "valid_votes": 30138,
+          "invalid_votes": 374,
+          "printed_turnout_pct": 61.87
+        },
+        "學甲區": {
+          "electorate": 21327,
+          "ballots_cast": 14132,
+          "valid_votes": 13912,
+          "invalid_votes": 220,
+          "printed_turnout_pct": 66.26
+        },
+        "西港區": {
+          "electorate": 21364,
+          "ballots_cast": 13823,
+          "valid_votes": 13582,
+          "invalid_votes": 241,
+          "printed_turnout_pct": 64.7
+        },
+        "七股區": {
+          "electorate": 18143,
+          "ballots_cast": 11307,
+          "valid_votes": 11095,
+          "invalid_votes": 212,
+          "printed_turnout_pct": 62.32
+        },
+        "將軍區": {
+          "electorate": 15862,
+          "ballots_cast": 10564,
+          "valid_votes": 10382,
+          "invalid_votes": 182,
+          "printed_turnout_pct": 66.6
+        },
+        "北門區": {
+          "electorate": 8570,
+          "ballots_cast": 5570,
+          "valid_votes": 5465,
+          "invalid_votes": 105,
+          "printed_turnout_pct": 64.99
+        },
+        "新化區": {
+          "electorate": 36082,
+          "ballots_cast": 23971,
+          "valid_votes": 23692,
+          "invalid_votes": 279,
+          "printed_turnout_pct": 66.43
+        },
+        "善化區": {
+          "electorate": 43306,
+          "ballots_cast": 27554,
+          "valid_votes": 27179,
+          "invalid_votes": 375,
+          "printed_turnout_pct": 63.63
+        },
+        "新市區": {
+          "electorate": 31610,
+          "ballots_cast": 20424,
+          "valid_votes": 20172,
+          "invalid_votes": 252,
+          "printed_turnout_pct": 64.61
+        },
+        "安定區": {
+          "electorate": 25620,
+          "ballots_cast": 17469,
+          "valid_votes": 17189,
+          "invalid_votes": 280,
+          "printed_turnout_pct": 68.19
+        },
+        "山上區": {
+          "electorate": 5961,
+          "ballots_cast": 4238,
+          "valid_votes": 4151,
+          "invalid_votes": 87,
+          "printed_turnout_pct": 71.1
+        },
+        "玉井區": {
+          "electorate": 11232,
+          "ballots_cast": 7357,
+          "valid_votes": 7235,
+          "invalid_votes": 122,
+          "printed_turnout_pct": 65.5
+        },
+        "楠西區": {
+          "electorate": 7528,
+          "ballots_cast": 4971,
+          "valid_votes": 4890,
+          "invalid_votes": 81,
+          "printed_turnout_pct": 66.03
+        },
+        "南化區": {
+          "electorate": 6749,
+          "ballots_cast": 4720,
+          "valid_votes": 4650,
+          "invalid_votes": 70,
+          "printed_turnout_pct": 69.94
+        },
+        "左鎮區": {
+          "electorate": 3756,
+          "ballots_cast": 2579,
+          "valid_votes": 2539,
+          "invalid_votes": 40,
+          "printed_turnout_pct": 68.66
+        },
+        "仁德區": {
+          "electorate": 66541,
+          "ballots_cast": 42574,
+          "valid_votes": 42090,
+          "invalid_votes": 484,
+          "printed_turnout_pct": 63.98
+        },
+        "歸仁區": {
+          "electorate": 59677,
+          "ballots_cast": 39252,
+          "valid_votes": 38740,
+          "invalid_votes": 512,
+          "printed_turnout_pct": 65.77
+        },
+        "關廟區": {
+          "electorate": 28962,
+          "ballots_cast": 19465,
+          "valid_votes": 19214,
+          "invalid_votes": 251,
+          "printed_turnout_pct": 67.21
+        },
+        "龍崎區": {
+          "electorate": 2990,
+          "ballots_cast": 2029,
+          "valid_votes": 1991,
+          "invalid_votes": 38,
+          "printed_turnout_pct": 67.86
+        },
+        "永康區": {
+          "electorate": 197575,
+          "ballots_cast": 123829,
+          "valid_votes": 122510,
+          "invalid_votes": 1319,
+          "printed_turnout_pct": 62.67
+        },
+        "東區": {
+          "electorate": 147796,
+          "ballots_cast": 94028,
+          "valid_votes": 93000,
+          "invalid_votes": 1028,
+          "printed_turnout_pct": 63.62
+        },
+        "南區": {
+          "electorate": 103890,
+          "ballots_cast": 67806,
+          "valid_votes": 66998,
+          "invalid_votes": 808,
+          "printed_turnout_pct": 65.27
+        },
+        "北區": {
+          "electorate": 106829,
+          "ballots_cast": 67808,
+          "valid_votes": 67069,
+          "invalid_votes": 739,
+          "printed_turnout_pct": 63.47
+        },
+        "安南區": {
+          "electorate": 169034,
+          "ballots_cast": 110229,
+          "valid_votes": 108926,
+          "invalid_votes": 1303,
+          "printed_turnout_pct": 65.21
+        },
+        "安平區": {
+          "electorate": 60935,
+          "ballots_cast": 37210,
+          "valid_votes": 36789,
+          "invalid_votes": 421,
+          "printed_turnout_pct": 61.07
+        },
+        "中西區": {
+          "electorate": 60990,
+          "ballots_cast": 37832,
+          "valid_votes": 37319,
+          "invalid_votes": 513,
+          "printed_turnout_pct": 62.03
+        }
+      },
+      "reconciled_candidate_count": 4
+    },
+    "高雄市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/64000000000000000.html",
+        "sha256": "cef37986a685318619e464f95af4ccfd69206b4584091331ee73306968bfc052",
+        "bytes": 19038,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/64000000000000000.html",
+        "sha256": "22df5b92071e9e45b3e9c1d1d0b3ee6d05347c819cd425cf9729188d306a1124",
+        "bytes": 5098,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 2307917,
+        "ballots_cast": 1484602,
+        "valid_votes": 1464871,
+        "invalid_votes": 19731,
+        "printed_turnout_pct": 64.33
+      },
+      "districts": {
+        "鹽埕區": {
+          "electorate": 19456,
+          "ballots_cast": 13021,
+          "valid_votes": 12840,
+          "invalid_votes": 181,
+          "printed_turnout_pct": 66.93
+        },
+        "鼓山區": {
+          "electorate": 114654,
+          "ballots_cast": 72215,
+          "valid_votes": 71434,
+          "invalid_votes": 781,
+          "printed_turnout_pct": 62.99
+        },
+        "左營區": {
+          "electorate": 164907,
+          "ballots_cast": 103005,
+          "valid_votes": 102008,
+          "invalid_votes": 997,
+          "printed_turnout_pct": 62.46
+        },
+        "楠梓區": {
+          "electorate": 160313,
+          "ballots_cast": 100848,
+          "valid_votes": 99711,
+          "invalid_votes": 1137,
+          "printed_turnout_pct": 62.91
+        },
+        "三民區": {
+          "electorate": 278880,
+          "ballots_cast": 177553,
+          "valid_votes": 175598,
+          "invalid_votes": 1955,
+          "printed_turnout_pct": 63.67
+        },
+        "新興區": {
+          "electorate": 42540,
+          "ballots_cast": 27028,
+          "valid_votes": 26693,
+          "invalid_votes": 335,
+          "printed_turnout_pct": 63.54
+        },
+        "前金區": {
+          "electorate": 24726,
+          "ballots_cast": 15186,
+          "valid_votes": 14989,
+          "invalid_votes": 197,
+          "printed_turnout_pct": 61.42
+        },
+        "苓雅區": {
+          "electorate": 137573,
+          "ballots_cast": 87764,
+          "valid_votes": 86812,
+          "invalid_votes": 952,
+          "printed_turnout_pct": 63.79
+        },
+        "前鎮區": {
+          "electorate": 152432,
+          "ballots_cast": 98636,
+          "valid_votes": 97407,
+          "invalid_votes": 1229,
+          "printed_turnout_pct": 64.71
+        },
+        "旗津區": {
+          "electorate": 21785,
+          "ballots_cast": 13039,
+          "valid_votes": 12822,
+          "invalid_votes": 217,
+          "printed_turnout_pct": 59.85
+        },
+        "小港區": {
+          "electorate": 129609,
+          "ballots_cast": 82417,
+          "valid_votes": 81303,
+          "invalid_votes": 1114,
+          "printed_turnout_pct": 63.59
+        },
+        "鳳山區": {
+          "electorate": 296024,
+          "ballots_cast": 187934,
+          "valid_votes": 185705,
+          "invalid_votes": 2229,
+          "printed_turnout_pct": 63.49
+        },
+        "林園區": {
+          "electorate": 57256,
+          "ballots_cast": 36987,
+          "valid_votes": 36237,
+          "invalid_votes": 750,
+          "printed_turnout_pct": 64.6
+        },
+        "大寮區": {
+          "electorate": 96857,
+          "ballots_cast": 62138,
+          "valid_votes": 61151,
+          "invalid_votes": 987,
+          "printed_turnout_pct": 64.15
+        },
+        "大樹區": {
+          "electorate": 35003,
+          "ballots_cast": 22926,
+          "valid_votes": 22540,
+          "invalid_votes": 386,
+          "printed_turnout_pct": 65.5
+        },
+        "大社區": {
+          "electorate": 29554,
+          "ballots_cast": 19341,
+          "valid_votes": 19054,
+          "invalid_votes": 287,
+          "printed_turnout_pct": 65.44
+        },
+        "仁武區": {
+          "electorate": 85155,
+          "ballots_cast": 54096,
+          "valid_votes": 53431,
+          "invalid_votes": 665,
+          "printed_turnout_pct": 63.53
+        },
+        "鳥松區": {
+          "electorate": 38458,
+          "ballots_cast": 24271,
+          "valid_votes": 24015,
+          "invalid_votes": 256,
+          "printed_turnout_pct": 63.11
+        },
+        "岡山區": {
+          "electorate": 79071,
+          "ballots_cast": 53484,
+          "valid_votes": 52708,
+          "invalid_votes": 776,
+          "printed_turnout_pct": 67.64
+        },
+        "橋頭區": {
+          "electorate": 37554,
+          "ballots_cast": 25713,
+          "valid_votes": 25288,
+          "invalid_votes": 425,
+          "printed_turnout_pct": 68.47
+        },
+        "燕巢區": {
+          "electorate": 24918,
+          "ballots_cast": 16738,
+          "valid_votes": 16433,
+          "invalid_votes": 305,
+          "printed_turnout_pct": 67.17
+        },
+        "田寮區": {
+          "electorate": 5606,
+          "ballots_cast": 3900,
+          "valid_votes": 3814,
+          "invalid_votes": 86,
+          "printed_turnout_pct": 69.57
+        },
+        "阿蓮區": {
+          "electorate": 22920,
+          "ballots_cast": 14644,
+          "valid_votes": 14385,
+          "invalid_votes": 259,
+          "printed_turnout_pct": 63.89
+        },
+        "路竹區": {
+          "electorate": 40826,
+          "ballots_cast": 27746,
+          "valid_votes": 27213,
+          "invalid_votes": 533,
+          "printed_turnout_pct": 67.96
+        },
+        "湖內區": {
+          "electorate": 25427,
+          "ballots_cast": 16664,
+          "valid_votes": 16340,
+          "invalid_votes": 324,
+          "printed_turnout_pct": 65.54
+        },
+        "茄萣區": {
+          "electorate": 24940,
+          "ballots_cast": 16060,
+          "valid_votes": 15737,
+          "invalid_votes": 323,
+          "printed_turnout_pct": 64.39
+        },
+        "永安區": {
+          "electorate": 11728,
+          "ballots_cast": 8075,
+          "valid_votes": 7930,
+          "invalid_votes": 145,
+          "printed_turnout_pct": 68.85
+        },
+        "彌陀區": {
+          "electorate": 15400,
+          "ballots_cast": 11580,
+          "valid_votes": 11335,
+          "invalid_votes": 245,
+          "printed_turnout_pct": 75.19
+        },
+        "梓官區": {
+          "electorate": 30301,
+          "ballots_cast": 21273,
+          "valid_votes": 20902,
+          "invalid_votes": 371,
+          "printed_turnout_pct": 70.21
+        },
+        "旗山區": {
+          "electorate": 28984,
+          "ballots_cast": 19245,
+          "valid_votes": 18941,
+          "invalid_votes": 304,
+          "printed_turnout_pct": 66.4
+        },
+        "美濃區": {
+          "electorate": 32233,
+          "ballots_cast": 21359,
+          "valid_votes": 21056,
+          "invalid_votes": 303,
+          "printed_turnout_pct": 66.26
+        },
+        "六龜區": {
+          "electorate": 9976,
+          "ballots_cast": 6295,
+          "valid_votes": 6127,
+          "invalid_votes": 168,
+          "printed_turnout_pct": 63.1
+        },
+        "甲仙區": {
+          "electorate": 4719,
+          "ballots_cast": 2921,
+          "valid_votes": 2858,
+          "invalid_votes": 63,
+          "printed_turnout_pct": 61.9
+        },
+        "杉林區": {
+          "electorate": 9420,
+          "ballots_cast": 6073,
+          "valid_votes": 5943,
+          "invalid_votes": 130,
+          "printed_turnout_pct": 64.47
+        },
+        "內門區": {
+          "electorate": 11360,
+          "ballots_cast": 8337,
+          "valid_votes": 8142,
+          "invalid_votes": 195,
+          "printed_turnout_pct": 73.39
+        },
+        "茂林區": {
+          "electorate": 1583,
+          "ballots_cast": 1413,
+          "valid_votes": 1380,
+          "invalid_votes": 33,
+          "printed_turnout_pct": 89.26
+        },
+        "桃源區": {
+          "electorate": 3382,
+          "ballots_cast": 2731,
+          "valid_votes": 2671,
+          "invalid_votes": 60,
+          "printed_turnout_pct": 80.75
+        },
+        "那瑪夏區": {
+          "electorate": 2387,
+          "ballots_cast": 1946,
+          "valid_votes": 1918,
+          "invalid_votes": 28,
+          "printed_turnout_pct": 81.52
+        }
+      },
+      "reconciled_candidate_count": 5
+    },
+    "宜蘭縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10002000000000000.html",
+        "sha256": "ed05528fb537d4aa34f885c1fefb458edf1cc05ce660af9a2d60580dd681ae9b",
+        "bytes": 7215,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10002000000000000.html",
+        "sha256": "231d17509fc5b1f1735782d1fd4c660f297b921711e01b1ffb8e48f4ec25796a",
+        "bytes": 5107,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 380310,
+        "ballots_cast": 249762,
+        "valid_votes": 245288,
+        "invalid_votes": 4474,
+        "printed_turnout_pct": 65.67
+      },
+      "districts": {
+        "宜蘭市": {
+          "electorate": 77500,
+          "ballots_cast": 49716,
+          "valid_votes": 48922,
+          "invalid_votes": 794,
+          "printed_turnout_pct": 64.15
+        },
+        "羅東鎮": {
+          "electorate": 54766,
+          "ballots_cast": 34999,
+          "valid_votes": 34500,
+          "invalid_votes": 499,
+          "printed_turnout_pct": 63.91
+        },
+        "蘇澳鎮": {
+          "electorate": 31642,
+          "ballots_cast": 20406,
+          "valid_votes": 20034,
+          "invalid_votes": 372,
+          "printed_turnout_pct": 64.49
+        },
+        "頭城鎮": {
+          "electorate": 24183,
+          "ballots_cast": 16772,
+          "valid_votes": 16366,
+          "invalid_votes": 406,
+          "printed_turnout_pct": 69.35
+        },
+        "礁溪鄉": {
+          "electorate": 31955,
+          "ballots_cast": 20714,
+          "valid_votes": 20310,
+          "invalid_votes": 404,
+          "printed_turnout_pct": 64.82
+        },
+        "壯圍鄉": {
+          "electorate": 21637,
+          "ballots_cast": 15096,
+          "valid_votes": 14764,
+          "invalid_votes": 332,
+          "printed_turnout_pct": 69.77
+        },
+        "員山鄉": {
+          "electorate": 28262,
+          "ballots_cast": 18835,
+          "valid_votes": 18481,
+          "invalid_votes": 354,
+          "printed_turnout_pct": 66.64
+        },
+        "冬山鄉": {
+          "electorate": 45288,
+          "ballots_cast": 29390,
+          "valid_votes": 28914,
+          "invalid_votes": 476,
+          "printed_turnout_pct": 64.9
+        },
+        "五結鄉": {
+          "electorate": 36402,
+          "ballots_cast": 23058,
+          "valid_votes": 22706,
+          "invalid_votes": 352,
+          "printed_turnout_pct": 63.34
+        },
+        "三星鄉": {
+          "electorate": 19120,
+          "ballots_cast": 12944,
+          "valid_votes": 12651,
+          "invalid_votes": 293,
+          "printed_turnout_pct": 67.7
+        },
+        "大同鄉": {
+          "electorate": 4807,
+          "ballots_cast": 3938,
+          "valid_votes": 3843,
+          "invalid_votes": 95,
+          "printed_turnout_pct": 81.92
+        },
+        "南澳鄉": {
+          "electorate": 4748,
+          "ballots_cast": 3894,
+          "valid_votes": 3797,
+          "invalid_votes": 97,
+          "printed_turnout_pct": 82.01
+        }
+      },
+      "reconciled_candidate_count": 5
+    },
+    "新竹縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10004000000000000.html",
+        "sha256": "d32a7d605356be675faf42c289489348ea04688919ee26013b6f26489c18c9e2",
+        "bytes": 7664,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10004000000000000.html",
+        "sha256": "c6677ffcdbdce45bbf1d8aa895dc9b595fdd7113035285b8b213b92e221ee010",
+        "bytes": 4127,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 479908,
+        "ballots_cast": 310435,
+        "valid_votes": 304057,
+        "invalid_votes": 6378,
+        "printed_turnout_pct": 64.69
+      },
+      "districts": {
+        "竹北市": {
+          "electorate": 164038,
+          "ballots_cast": 107293,
+          "valid_votes": 105142,
+          "invalid_votes": 2151,
+          "printed_turnout_pct": 65.41
+        },
+        "竹東鎮": {
+          "electorate": 80423,
+          "ballots_cast": 48882,
+          "valid_votes": 47931,
+          "invalid_votes": 951,
+          "printed_turnout_pct": 60.78
+        },
+        "新埔鎮": {
+          "electorate": 29372,
+          "ballots_cast": 19762,
+          "valid_votes": 19399,
+          "invalid_votes": 363,
+          "printed_turnout_pct": 67.28
+        },
+        "關西鎮": {
+          "electorate": 23470,
+          "ballots_cast": 16292,
+          "valid_votes": 15941,
+          "invalid_votes": 351,
+          "printed_turnout_pct": 69.42
+        },
+        "湖口鄉": {
+          "electorate": 69631,
+          "ballots_cast": 42970,
+          "valid_votes": 42090,
+          "invalid_votes": 880,
+          "printed_turnout_pct": 61.71
+        },
+        "新豐鄉": {
+          "electorate": 48817,
+          "ballots_cast": 30866,
+          "valid_votes": 30217,
+          "invalid_votes": 649,
+          "printed_turnout_pct": 63.23
+        },
+        "芎林鄉": {
+          "electorate": 17863,
+          "ballots_cast": 11807,
+          "valid_votes": 11565,
+          "invalid_votes": 242,
+          "printed_turnout_pct": 66.1
+        },
+        "橫山鄉": {
+          "electorate": 10544,
+          "ballots_cast": 7613,
+          "valid_votes": 7398,
+          "invalid_votes": 215,
+          "printed_turnout_pct": 72.2
+        },
+        "北埔鄉": {
+          "electorate": 7301,
+          "ballots_cast": 5198,
+          "valid_votes": 5084,
+          "invalid_votes": 114,
+          "printed_turnout_pct": 71.2
+        },
+        "寶山鄉": {
+          "electorate": 12948,
+          "ballots_cast": 8173,
+          "valid_votes": 7960,
+          "invalid_votes": 213,
+          "printed_turnout_pct": 63.12
+        },
+        "峨眉鄉": {
+          "electorate": 4488,
+          "ballots_cast": 3324,
+          "valid_votes": 3257,
+          "invalid_votes": 67,
+          "printed_turnout_pct": 74.06
+        },
+        "尖石鄉": {
+          "electorate": 7309,
+          "ballots_cast": 5432,
+          "valid_votes": 5308,
+          "invalid_votes": 124,
+          "printed_turnout_pct": 74.32
+        },
+        "五峰鄉": {
+          "electorate": 3704,
+          "ballots_cast": 2823,
+          "valid_votes": 2765,
+          "invalid_votes": 58,
+          "printed_turnout_pct": 76.21
+        }
+      },
+      "reconciled_candidate_count": 3
+    },
+    "苗栗縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10005000000000000.html",
+        "sha256": "14d07df228505764a5290284a531c6a00bd2efda9f4a7626bbf25c53650e8328",
+        "bytes": 9916,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10005000000000000.html",
+        "sha256": "94662618a57308befd89119df89c2df2c1dab6791f334160962909562a3edcb8",
+        "bytes": 3636,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 446401,
+        "ballots_cast": 290239,
+        "valid_votes": 284378,
+        "invalid_votes": 5861,
+        "printed_turnout_pct": 65.02
+      },
+      "districts": {
+        "苗栗市": {
+          "electorate": 71782,
+          "ballots_cast": 44544,
+          "valid_votes": 43770,
+          "invalid_votes": 774,
+          "printed_turnout_pct": 62.05
+        },
+        "苑裡鎮": {
+          "electorate": 36864,
+          "ballots_cast": 24746,
+          "valid_votes": 24240,
+          "invalid_votes": 506,
+          "printed_turnout_pct": 67.13
+        },
+        "通霄鎮": {
+          "electorate": 26820,
+          "ballots_cast": 18548,
+          "valid_votes": 18110,
+          "invalid_votes": 438,
+          "printed_turnout_pct": 69.16
+        },
+        "竹南鎮": {
+          "electorate": 73140,
+          "ballots_cast": 44362,
+          "valid_votes": 43532,
+          "invalid_votes": 830,
+          "printed_turnout_pct": 60.65
+        },
+        "頭份市": {
+          "electorate": 87910,
+          "ballots_cast": 53396,
+          "valid_votes": 52587,
+          "invalid_votes": 809,
+          "printed_turnout_pct": 60.74
+        },
+        "後龍鎮": {
+          "electorate": 28895,
+          "ballots_cast": 19767,
+          "valid_votes": 19155,
+          "invalid_votes": 612,
+          "printed_turnout_pct": 68.41
+        },
+        "卓蘭鎮": {
+          "electorate": 12761,
+          "ballots_cast": 8996,
+          "valid_votes": 8817,
+          "invalid_votes": 179,
+          "printed_turnout_pct": 70.5
+        },
+        "大湖鄉": {
+          "electorate": 10772,
+          "ballots_cast": 7547,
+          "valid_votes": 7387,
+          "invalid_votes": 160,
+          "printed_turnout_pct": 70.06
+        },
+        "公館鄉": {
+          "electorate": 26108,
+          "ballots_cast": 16629,
+          "valid_votes": 16245,
+          "invalid_votes": 384,
+          "printed_turnout_pct": 63.69
+        },
+        "銅鑼鄉": {
+          "electorate": 14065,
+          "ballots_cast": 9732,
+          "valid_votes": 9540,
+          "invalid_votes": 192,
+          "printed_turnout_pct": 69.19
+        },
+        "南庄鄉": {
+          "electorate": 7598,
+          "ballots_cast": 5180,
+          "valid_votes": 5053,
+          "invalid_votes": 127,
+          "printed_turnout_pct": 68.18
+        },
+        "頭屋鄉": {
+          "electorate": 8405,
+          "ballots_cast": 6409,
+          "valid_votes": 6283,
+          "invalid_votes": 126,
+          "printed_turnout_pct": 76.25
+        },
+        "三義鄉": {
+          "electorate": 12401,
+          "ballots_cast": 8658,
+          "valid_votes": 8406,
+          "invalid_votes": 252,
+          "printed_turnout_pct": 69.82
+        },
+        "西湖鄉": {
+          "electorate": 5389,
+          "ballots_cast": 4131,
+          "valid_votes": 4027,
+          "invalid_votes": 104,
+          "printed_turnout_pct": 76.66
+        },
+        "造橋鄉": {
+          "electorate": 10189,
+          "ballots_cast": 7189,
+          "valid_votes": 7017,
+          "invalid_votes": 172,
+          "printed_turnout_pct": 70.56
+        },
+        "三灣鄉": {
+          "electorate": 5040,
+          "ballots_cast": 3832,
+          "valid_votes": 3781,
+          "invalid_votes": 51,
+          "printed_turnout_pct": 76.03
+        },
+        "獅潭鄉": {
+          "electorate": 3585,
+          "ballots_cast": 2744,
+          "valid_votes": 2657,
+          "invalid_votes": 87,
+          "printed_turnout_pct": 76.54
+        },
+        "泰安鄉": {
+          "electorate": 4677,
+          "ballots_cast": 3829,
+          "valid_votes": 3771,
+          "invalid_votes": 58,
+          "printed_turnout_pct": 81.87
+        }
+      },
+      "reconciled_candidate_count": 2
+    },
+    "彰化縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10007000000000000.html",
+        "sha256": "ef896d24cdd5ad2f0838a4d1bb6e83ddd15bb8f209d995c11d6b46f52968d48f",
+        "bytes": 13585,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10007000000000000.html",
+        "sha256": "4e8d34cb39654a3717359b228fe3c12249d0fd2cd846d7dafa5afc5ddcdfdf43",
+        "bytes": 4621,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 1013875,
+        "ballots_cast": 668039,
+        "valid_votes": 650833,
+        "invalid_votes": 17206,
+        "printed_turnout_pct": 65.89
+      },
+      "districts": {
+        "彰化市": {
+          "electorate": 181084,
+          "ballots_cast": 114657,
+          "valid_votes": 112865,
+          "invalid_votes": 1792,
+          "printed_turnout_pct": 63.32
+        },
+        "鹿港鎮": {
+          "electorate": 67218,
+          "ballots_cast": 44032,
+          "valid_votes": 42715,
+          "invalid_votes": 1317,
+          "printed_turnout_pct": 65.51
+        },
+        "和美鎮": {
+          "electorate": 72422,
+          "ballots_cast": 44883,
+          "valid_votes": 43795,
+          "invalid_votes": 1088,
+          "printed_turnout_pct": 61.97
+        },
+        "線西鄉": {
+          "electorate": 13543,
+          "ballots_cast": 9373,
+          "valid_votes": 9049,
+          "invalid_votes": 324,
+          "printed_turnout_pct": 69.21
+        },
+        "伸港鄉": {
+          "electorate": 31230,
+          "ballots_cast": 20095,
+          "valid_votes": 19462,
+          "invalid_votes": 633,
+          "printed_turnout_pct": 64.35
+        },
+        "福興鄉": {
+          "electorate": 37458,
+          "ballots_cast": 24885,
+          "valid_votes": 24105,
+          "invalid_votes": 780,
+          "printed_turnout_pct": 66.43
+        },
+        "秀水鄉": {
+          "electorate": 31058,
+          "ballots_cast": 21006,
+          "valid_votes": 20506,
+          "invalid_votes": 500,
+          "printed_turnout_pct": 67.63
+        },
+        "花壇鄉": {
+          "electorate": 37082,
+          "ballots_cast": 24816,
+          "valid_votes": 24304,
+          "invalid_votes": 512,
+          "printed_turnout_pct": 66.92
+        },
+        "芬園鄉": {
+          "electorate": 18620,
+          "ballots_cast": 13160,
+          "valid_votes": 12723,
+          "invalid_votes": 437,
+          "printed_turnout_pct": 70.68
+        },
+        "員林市": {
+          "electorate": 99550,
+          "ballots_cast": 65031,
+          "valid_votes": 63762,
+          "invalid_votes": 1269,
+          "printed_turnout_pct": 65.32
+        },
+        "溪湖鎮": {
+          "electorate": 42732,
+          "ballots_cast": 28774,
+          "valid_votes": 27987,
+          "invalid_votes": 787,
+          "printed_turnout_pct": 67.34
+        },
+        "田中鎮": {
+          "electorate": 32804,
+          "ballots_cast": 21764,
+          "valid_votes": 21257,
+          "invalid_votes": 507,
+          "printed_turnout_pct": 66.35
+        },
+        "大村鄉": {
+          "electorate": 32851,
+          "ballots_cast": 22197,
+          "valid_votes": 21727,
+          "invalid_votes": 470,
+          "printed_turnout_pct": 67.57
+        },
+        "埔鹽鄉": {
+          "electorate": 26035,
+          "ballots_cast": 18174,
+          "valid_votes": 17526,
+          "invalid_votes": 648,
+          "printed_turnout_pct": 69.81
+        },
+        "埔心鄉": {
+          "electorate": 28513,
+          "ballots_cast": 19500,
+          "valid_votes": 18958,
+          "invalid_votes": 542,
+          "printed_turnout_pct": 68.39
+        },
+        "永靖鄉": {
+          "electorate": 29070,
+          "ballots_cast": 20615,
+          "valid_votes": 20167,
+          "invalid_votes": 448,
+          "printed_turnout_pct": 70.92
+        },
+        "社頭鄉": {
+          "electorate": 34370,
+          "ballots_cast": 23055,
+          "valid_votes": 22558,
+          "invalid_votes": 497,
+          "printed_turnout_pct": 67.08
+        },
+        "二水鄉": {
+          "electorate": 11742,
+          "ballots_cast": 8595,
+          "valid_votes": 8376,
+          "invalid_votes": 219,
+          "printed_turnout_pct": 73.2
+        },
+        "北斗鎮": {
+          "electorate": 27244,
+          "ballots_cast": 17752,
+          "valid_votes": 17337,
+          "invalid_votes": 415,
+          "printed_turnout_pct": 65.16
+        },
+        "二林鎮": {
+          "electorate": 40014,
+          "ballots_cast": 25301,
+          "valid_votes": 24345,
+          "invalid_votes": 956,
+          "printed_turnout_pct": 63.23
+        },
+        "田尾鄉": {
+          "electorate": 21628,
+          "ballots_cast": 14645,
+          "valid_votes": 14272,
+          "invalid_votes": 373,
+          "printed_turnout_pct": 67.71
+        },
+        "埤頭鄉": {
+          "electorate": 23897,
+          "ballots_cast": 15971,
+          "valid_votes": 15426,
+          "invalid_votes": 545,
+          "printed_turnout_pct": 66.83
+        },
+        "芳苑鄉": {
+          "electorate": 26062,
+          "ballots_cast": 17292,
+          "valid_votes": 16486,
+          "invalid_votes": 806,
+          "printed_turnout_pct": 66.35
+        },
+        "大城鄉": {
+          "electorate": 12626,
+          "ballots_cast": 8733,
+          "valid_votes": 8270,
+          "invalid_votes": 463,
+          "printed_turnout_pct": 69.17
+        },
+        "竹塘鄉": {
+          "electorate": 11519,
+          "ballots_cast": 8211,
+          "valid_votes": 7907,
+          "invalid_votes": 304,
+          "printed_turnout_pct": 71.28
+        },
+        "溪州鄉": {
+          "electorate": 23503,
+          "ballots_cast": 15522,
+          "valid_votes": 14948,
+          "invalid_votes": 574,
+          "printed_turnout_pct": 66.04
+        }
+      },
+      "reconciled_candidate_count": 4
+    },
+    "南投縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10008000000000000.html",
+        "sha256": "b4c6767280d4d3ff5b685a65777f4c78558f8cccdb4eb1edbf6a68a412c3a88f",
+        "bytes": 7664,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10008000000000000.html",
+        "sha256": "6f45660af39c6eeca36320305616de2496d362056c7ef080567b5df7f0f77dc2",
+        "bytes": 3636,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 400204,
+        "ballots_cast": 276683,
+        "valid_votes": 271863,
+        "invalid_votes": 4820,
+        "printed_turnout_pct": 69.14
+      },
+      "districts": {
+        "南投市": {
+          "electorate": 80428,
+          "ballots_cast": 54665,
+          "valid_votes": 53823,
+          "invalid_votes": 842,
+          "printed_turnout_pct": 67.97
+        },
+        "埔里鎮": {
+          "electorate": 64592,
+          "ballots_cast": 42312,
+          "valid_votes": 41629,
+          "invalid_votes": 683,
+          "printed_turnout_pct": 65.51
+        },
+        "草屯鎮": {
+          "electorate": 82631,
+          "ballots_cast": 55436,
+          "valid_votes": 54713,
+          "invalid_votes": 723,
+          "printed_turnout_pct": 67.09
+        },
+        "竹山鎮": {
+          "electorate": 43031,
+          "ballots_cast": 29268,
+          "valid_votes": 28663,
+          "invalid_votes": 605,
+          "printed_turnout_pct": 68.02
+        },
+        "集集鎮": {
+          "electorate": 9001,
+          "ballots_cast": 6559,
+          "valid_votes": 6460,
+          "invalid_votes": 99,
+          "printed_turnout_pct": 72.87
+        },
+        "名間鄉": {
+          "electorate": 30334,
+          "ballots_cast": 22509,
+          "valid_votes": 21969,
+          "invalid_votes": 540,
+          "printed_turnout_pct": 74.2
+        },
+        "鹿谷鄉": {
+          "electorate": 13916,
+          "ballots_cast": 10253,
+          "valid_votes": 10057,
+          "invalid_votes": 196,
+          "printed_turnout_pct": 73.68
+        },
+        "中寮鄉": {
+          "electorate": 11594,
+          "ballots_cast": 8997,
+          "valid_votes": 8820,
+          "invalid_votes": 177,
+          "printed_turnout_pct": 77.6
+        },
+        "魚池鄉": {
+          "electorate": 12454,
+          "ballots_cast": 8426,
+          "valid_votes": 8237,
+          "invalid_votes": 189,
+          "printed_turnout_pct": 67.66
+        },
+        "國姓鄉": {
+          "electorate": 14317,
+          "ballots_cast": 10112,
+          "valid_votes": 9902,
+          "invalid_votes": 210,
+          "printed_turnout_pct": 70.63
+        },
+        "水里鄉": {
+          "electorate": 13553,
+          "ballots_cast": 10219,
+          "valid_votes": 10032,
+          "invalid_votes": 187,
+          "printed_turnout_pct": 75.4
+        },
+        "信義鄉": {
+          "electorate": 12126,
+          "ballots_cast": 9001,
+          "valid_votes": 8816,
+          "invalid_votes": 185,
+          "printed_turnout_pct": 74.23
+        },
+        "仁愛鄉": {
+          "electorate": 12227,
+          "ballots_cast": 8926,
+          "valid_votes": 8742,
+          "invalid_votes": 184,
+          "printed_turnout_pct": 73.0
+        }
+      },
+      "reconciled_candidate_count": 2
+    },
+    "雲林縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10009000000000000.html",
+        "sha256": "e8fcfd90c43254226e80a93dbfe02a811be359fe5df6a4b39953e201987948a1",
+        "bytes": 10852,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10009000000000000.html",
+        "sha256": "cff9395afb27ce0390de51889c55a46ef0bf69159de55acbaf87a1d1a9bd5a83",
+        "bytes": 4618,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 551747,
+        "ballots_cast": 371358,
+        "valid_votes": 362473,
+        "invalid_votes": 8885,
+        "printed_turnout_pct": 67.31
+      },
+      "districts": {
+        "斗六市": {
+          "electorate": 89938,
+          "ballots_cast": 59817,
+          "valid_votes": 58786,
+          "invalid_votes": 1031,
+          "printed_turnout_pct": 66.51
+        },
+        "斗南鎮": {
+          "electorate": 36863,
+          "ballots_cast": 25322,
+          "valid_votes": 24890,
+          "invalid_votes": 432,
+          "printed_turnout_pct": 68.69
+        },
+        "虎尾鎮": {
+          "electorate": 58530,
+          "ballots_cast": 38357,
+          "valid_votes": 37503,
+          "invalid_votes": 854,
+          "printed_turnout_pct": 65.53
+        },
+        "西螺鎮": {
+          "electorate": 36406,
+          "ballots_cast": 24849,
+          "valid_votes": 24303,
+          "invalid_votes": 546,
+          "printed_turnout_pct": 68.26
+        },
+        "土庫鎮": {
+          "electorate": 22964,
+          "ballots_cast": 16001,
+          "valid_votes": 15574,
+          "invalid_votes": 427,
+          "printed_turnout_pct": 69.68
+        },
+        "北港鎮": {
+          "electorate": 31092,
+          "ballots_cast": 20247,
+          "valid_votes": 19702,
+          "invalid_votes": 545,
+          "printed_turnout_pct": 65.12
+        },
+        "古坑鄉": {
+          "electorate": 25529,
+          "ballots_cast": 16820,
+          "valid_votes": 16503,
+          "invalid_votes": 317,
+          "printed_turnout_pct": 65.89
+        },
+        "大埤鄉": {
+          "electorate": 15201,
+          "ballots_cast": 10862,
+          "valid_votes": 10647,
+          "invalid_votes": 215,
+          "printed_turnout_pct": 71.46
+        },
+        "莿桐鄉": {
+          "electorate": 23215,
+          "ballots_cast": 16531,
+          "valid_votes": 16218,
+          "invalid_votes": 313,
+          "printed_turnout_pct": 71.21
+        },
+        "林內鄉": {
+          "electorate": 14043,
+          "ballots_cast": 10208,
+          "valid_votes": 9982,
+          "invalid_votes": 226,
+          "printed_turnout_pct": 72.69
+        },
+        "二崙鄉": {
+          "electorate": 20995,
+          "ballots_cast": 14471,
+          "valid_votes": 14179,
+          "invalid_votes": 292,
+          "printed_turnout_pct": 68.93
+        },
+        "崙背鄉": {
+          "electorate": 19129,
+          "ballots_cast": 12693,
+          "valid_votes": 12349,
+          "invalid_votes": 344,
+          "printed_turnout_pct": 66.35
+        },
+        "麥寮鄉": {
+          "electorate": 39387,
+          "ballots_cast": 24495,
+          "valid_votes": 23724,
+          "invalid_votes": 771,
+          "printed_turnout_pct": 62.19
+        },
+        "東勢鄉": {
+          "electorate": 11499,
+          "ballots_cast": 8371,
+          "valid_votes": 8062,
+          "invalid_votes": 309,
+          "printed_turnout_pct": 72.8
+        },
+        "褒忠鄉": {
+          "electorate": 10086,
+          "ballots_cast": 7920,
+          "valid_votes": 7699,
+          "invalid_votes": 221,
+          "printed_turnout_pct": 78.52
+        },
+        "臺西鄉": {
+          "electorate": 18304,
+          "ballots_cast": 12415,
+          "valid_votes": 12022,
+          "invalid_votes": 393,
+          "printed_turnout_pct": 67.83
+        },
+        "元長鄉": {
+          "electorate": 19914,
+          "ballots_cast": 13500,
+          "valid_votes": 13101,
+          "invalid_votes": 399,
+          "printed_turnout_pct": 67.79
+        },
+        "四湖鄉": {
+          "electorate": 18075,
+          "ballots_cast": 11309,
+          "valid_votes": 10948,
+          "invalid_votes": 361,
+          "printed_turnout_pct": 62.57
+        },
+        "口湖鄉": {
+          "electorate": 21192,
+          "ballots_cast": 14505,
+          "valid_votes": 14072,
+          "invalid_votes": 433,
+          "printed_turnout_pct": 68.45
+        },
+        "水林鄉": {
+          "electorate": 19385,
+          "ballots_cast": 12665,
+          "valid_votes": 12209,
+          "invalid_votes": 456,
+          "printed_turnout_pct": 65.33
+        }
+      },
+      "reconciled_candidate_count": 4
+    },
+    "嘉義縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10010000000000000.html",
+        "sha256": "61afcc0e6a4814cb5e8a9b13e904a6b2fedc667718e0c7d6c3555f55cb0e6076",
+        "bytes": 9938,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10010000000000000.html",
+        "sha256": "2983fca59b213e46368931abbab97cefa1501784375a75171640e96cacd7727d",
+        "bytes": 3651,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 413028,
+        "ballots_cast": 274977,
+        "valid_votes": 266783,
+        "invalid_votes": 8194,
+        "printed_turnout_pct": 66.58
+      },
+      "districts": {
+        "太保市": {
+          "electorate": 33058,
+          "ballots_cast": 21809,
+          "valid_votes": 21192,
+          "invalid_votes": 617,
+          "printed_turnout_pct": 65.97
+        },
+        "朴子市": {
+          "electorate": 33685,
+          "ballots_cast": 23477,
+          "valid_votes": 22977,
+          "invalid_votes": 500,
+          "printed_turnout_pct": 69.7
+        },
+        "布袋鎮": {
+          "electorate": 21048,
+          "ballots_cast": 13852,
+          "valid_votes": 13402,
+          "invalid_votes": 450,
+          "printed_turnout_pct": 65.81
+        },
+        "大林鎮": {
+          "electorate": 25660,
+          "ballots_cast": 17257,
+          "valid_votes": 16654,
+          "invalid_votes": 603,
+          "printed_turnout_pct": 67.25
+        },
+        "民雄鄉": {
+          "electorate": 59986,
+          "ballots_cast": 38910,
+          "valid_votes": 37857,
+          "invalid_votes": 1053,
+          "printed_turnout_pct": 64.87
+        },
+        "溪口鄉": {
+          "electorate": 11297,
+          "ballots_cast": 8319,
+          "valid_votes": 7990,
+          "invalid_votes": 329,
+          "printed_turnout_pct": 73.64
+        },
+        "新港鄉": {
+          "electorate": 25239,
+          "ballots_cast": 17827,
+          "valid_votes": 17162,
+          "invalid_votes": 665,
+          "printed_turnout_pct": 70.63
+        },
+        "六腳鄉": {
+          "electorate": 18091,
+          "ballots_cast": 12603,
+          "valid_votes": 12100,
+          "invalid_votes": 503,
+          "printed_turnout_pct": 69.66
+        },
+        "東石鄉": {
+          "electorate": 19521,
+          "ballots_cast": 13196,
+          "valid_votes": 12706,
+          "invalid_votes": 490,
+          "printed_turnout_pct": 67.6
+        },
+        "義竹鄉": {
+          "electorate": 14333,
+          "ballots_cast": 10591,
+          "valid_votes": 10253,
+          "invalid_votes": 338,
+          "printed_turnout_pct": 73.89
+        },
+        "鹿草鄉": {
+          "electorate": 12108,
+          "ballots_cast": 8219,
+          "valid_votes": 7989,
+          "invalid_votes": 230,
+          "printed_turnout_pct": 67.88
+        },
+        "水上鄉": {
+          "electorate": 41568,
+          "ballots_cast": 26083,
+          "valid_votes": 25420,
+          "invalid_votes": 663,
+          "printed_turnout_pct": 62.75
+        },
+        "中埔鄉": {
+          "electorate": 36493,
+          "ballots_cast": 21786,
+          "valid_votes": 21150,
+          "invalid_votes": 636,
+          "printed_turnout_pct": 59.7
+        },
+        "竹崎鄉": {
+          "electorate": 28294,
+          "ballots_cast": 18784,
+          "valid_votes": 18331,
+          "invalid_votes": 453,
+          "printed_turnout_pct": 66.39
+        },
+        "梅山鄉": {
+          "electorate": 15143,
+          "ballots_cast": 10453,
+          "valid_votes": 10178,
+          "invalid_votes": 275,
+          "printed_turnout_pct": 69.03
+        },
+        "番路鄉": {
+          "electorate": 9479,
+          "ballots_cast": 6601,
+          "valid_votes": 6381,
+          "invalid_votes": 220,
+          "printed_turnout_pct": 69.64
+        },
+        "大埔鄉": {
+          "electorate": 3668,
+          "ballots_cast": 2498,
+          "valid_votes": 2395,
+          "invalid_votes": 103,
+          "printed_turnout_pct": 68.1
+        },
+        "阿里山鄉": {
+          "electorate": 4357,
+          "ballots_cast": 2712,
+          "valid_votes": 2646,
+          "invalid_votes": 66,
+          "printed_turnout_pct": 62.24
+        }
+      },
+      "reconciled_candidate_count": 2
+    },
+    "屏東縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10013000000000000.html",
+        "sha256": "002e0f485b5586d965db92f518d13c02857a377975bcefaee960f30c16019b03",
+        "bytes": 16705,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10013000000000000.html",
+        "sha256": "2af9beb045dfa2b5076fbf4af1d140f6606e63553ae2324c19b07a96c1e72fed",
+        "bytes": 3636,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 670027,
+        "ballots_cast": 451890,
+        "valid_votes": 440972,
+        "invalid_votes": 10918,
+        "printed_turnout_pct": 67.44
+      },
+      "districts": {
+        "屏東市": {
+          "electorate": 160639,
+          "ballots_cast": 100037,
+          "valid_votes": 97928,
+          "invalid_votes": 2109,
+          "printed_turnout_pct": 62.27
+        },
+        "潮州鎮": {
+          "electorate": 45802,
+          "ballots_cast": 28926,
+          "valid_votes": 28373,
+          "invalid_votes": 553,
+          "printed_turnout_pct": 63.15
+        },
+        "東港鎮": {
+          "electorate": 38071,
+          "ballots_cast": 26019,
+          "valid_votes": 25313,
+          "invalid_votes": 706,
+          "printed_turnout_pct": 68.34
+        },
+        "恆春鎮": {
+          "electorate": 24032,
+          "ballots_cast": 14799,
+          "valid_votes": 14481,
+          "invalid_votes": 318,
+          "printed_turnout_pct": 61.58
+        },
+        "萬丹鄉": {
+          "electorate": 41630,
+          "ballots_cast": 29073,
+          "valid_votes": 28280,
+          "invalid_votes": 793,
+          "printed_turnout_pct": 69.84
+        },
+        "長治鄉": {
+          "electorate": 25629,
+          "ballots_cast": 17093,
+          "valid_votes": 16610,
+          "invalid_votes": 483,
+          "printed_turnout_pct": 66.69
+        },
+        "麟洛鄉": {
+          "electorate": 9543,
+          "ballots_cast": 6980,
+          "valid_votes": 6829,
+          "invalid_votes": 151,
+          "printed_turnout_pct": 73.14
+        },
+        "九如鄉": {
+          "electorate": 18589,
+          "ballots_cast": 12939,
+          "valid_votes": 12596,
+          "invalid_votes": 343,
+          "printed_turnout_pct": 69.61
+        },
+        "里港鄉": {
+          "electorate": 20953,
+          "ballots_cast": 14643,
+          "valid_votes": 14234,
+          "invalid_votes": 409,
+          "printed_turnout_pct": 69.88
+        },
+        "鹽埔鄉": {
+          "electorate": 20201,
+          "ballots_cast": 15087,
+          "valid_votes": 14624,
+          "invalid_votes": 463,
+          "printed_turnout_pct": 74.68
+        },
+        "高樹鄉": {
+          "electorate": 19452,
+          "ballots_cast": 13391,
+          "valid_votes": 12917,
+          "invalid_votes": 474,
+          "printed_turnout_pct": 68.84
+        },
+        "萬巒鄉": {
+          "electorate": 16151,
+          "ballots_cast": 10928,
+          "valid_votes": 10655,
+          "invalid_votes": 273,
+          "printed_turnout_pct": 67.66
+        },
+        "內埔鄉": {
+          "electorate": 45898,
+          "ballots_cast": 28364,
+          "valid_votes": 27741,
+          "invalid_votes": 623,
+          "printed_turnout_pct": 61.8
+        },
+        "竹田鄉": {
+          "electorate": 13808,
+          "ballots_cast": 9565,
+          "valid_votes": 9357,
+          "invalid_votes": 208,
+          "printed_turnout_pct": 69.27
+        },
+        "新埤鄉": {
+          "electorate": 8066,
+          "ballots_cast": 5679,
+          "valid_votes": 5596,
+          "invalid_votes": 83,
+          "printed_turnout_pct": 70.41
+        },
+        "枋寮鄉": {
+          "electorate": 19417,
+          "ballots_cast": 13433,
+          "valid_votes": 13050,
+          "invalid_votes": 383,
+          "printed_turnout_pct": 69.18
+        },
+        "新園鄉": {
+          "electorate": 28097,
+          "ballots_cast": 19777,
+          "valid_votes": 19173,
+          "invalid_votes": 604,
+          "printed_turnout_pct": 70.39
+        },
+        "崁頂鄉": {
+          "electorate": 11182,
+          "ballots_cast": 8049,
+          "valid_votes": 7876,
+          "invalid_votes": 173,
+          "printed_turnout_pct": 71.98
+        },
+        "林邊鄉": {
+          "electorate": 13851,
+          "ballots_cast": 10183,
+          "valid_votes": 9900,
+          "invalid_votes": 283,
+          "printed_turnout_pct": 73.52
+        },
+        "南州鄉": {
+          "electorate": 8673,
+          "ballots_cast": 6329,
+          "valid_votes": 6188,
+          "invalid_votes": 141,
+          "printed_turnout_pct": 72.97
+        },
+        "佳冬鄉": {
+          "electorate": 15228,
+          "ballots_cast": 10272,
+          "valid_votes": 9968,
+          "invalid_votes": 304,
+          "printed_turnout_pct": 67.45
+        },
+        "琉球鄉": {
+          "electorate": 10679,
+          "ballots_cast": 7582,
+          "valid_votes": 7382,
+          "invalid_votes": 200,
+          "printed_turnout_pct": 71.0
+        },
+        "車城鄉": {
+          "electorate": 6813,
+          "ballots_cast": 4714,
+          "valid_votes": 4577,
+          "invalid_votes": 137,
+          "printed_turnout_pct": 69.19
+        },
+        "滿州鄉": {
+          "electorate": 6228,
+          "ballots_cast": 4399,
+          "valid_votes": 4287,
+          "invalid_votes": 112,
+          "printed_turnout_pct": 70.63
+        },
+        "枋山鄉": {
+          "electorate": 4438,
+          "ballots_cast": 3436,
+          "valid_votes": 3339,
+          "invalid_votes": 97,
+          "printed_turnout_pct": 77.42
+        },
+        "三地門鄉": {
+          "electorate": 6369,
+          "ballots_cast": 5317,
+          "valid_votes": 5223,
+          "invalid_votes": 94,
+          "printed_turnout_pct": 83.48
+        },
+        "霧臺鄉": {
+          "electorate": 2748,
+          "ballots_cast": 2358,
+          "valid_votes": 2321,
+          "invalid_votes": 37,
+          "printed_turnout_pct": 85.81
+        },
+        "瑪家鄉": {
+          "electorate": 5559,
+          "ballots_cast": 4542,
+          "valid_votes": 4467,
+          "invalid_votes": 75,
+          "printed_turnout_pct": 81.71
+        },
+        "泰武鄉": {
+          "electorate": 4193,
+          "ballots_cast": 3600,
+          "valid_votes": 3556,
+          "invalid_votes": 44,
+          "printed_turnout_pct": 85.86
+        },
+        "來義鄉": {
+          "electorate": 6019,
+          "ballots_cast": 4987,
+          "valid_votes": 4919,
+          "invalid_votes": 68,
+          "printed_turnout_pct": 82.85
+        },
+        "春日鄉": {
+          "electorate": 3878,
+          "ballots_cast": 3020,
+          "valid_votes": 2948,
+          "invalid_votes": 72,
+          "printed_turnout_pct": 77.88
+        },
+        "獅子鄉": {
+          "electorate": 4177,
+          "ballots_cast": 3264,
+          "valid_votes": 3217,
+          "invalid_votes": 47,
+          "printed_turnout_pct": 78.14
+        },
+        "牡丹鄉": {
+          "electorate": 4014,
+          "ballots_cast": 3105,
+          "valid_votes": 3047,
+          "invalid_votes": 58,
+          "printed_turnout_pct": 77.35
+        }
+      },
+      "reconciled_candidate_count": 2
+    },
+    "臺東縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10014000000000000.html",
+        "sha256": "8de171df913b0f40b4dc8387011b7f60e4e8268fddb212c36f389685d11effad",
+        "bytes": 8991,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10014000000000000.html",
+        "sha256": "d0389243a96dc90d6618f18f4426411952128c1658da287f4ecbf9d5b85230c7",
+        "bytes": 4616,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 176528,
+        "ballots_cast": 114833,
+        "valid_votes": 112213,
+        "invalid_votes": 2620,
+        "printed_turnout_pct": 65.05
+      },
+      "districts": {
+        "臺東市": {
+          "electorate": 84759,
+          "ballots_cast": 54778,
+          "valid_votes": 53625,
+          "invalid_votes": 1153,
+          "printed_turnout_pct": 64.63
+        },
+        "成功鎮": {
+          "electorate": 11179,
+          "ballots_cast": 6900,
+          "valid_votes": 6711,
+          "invalid_votes": 189,
+          "printed_turnout_pct": 61.72
+        },
+        "關山鎮": {
+          "electorate": 6600,
+          "ballots_cast": 4080,
+          "valid_votes": 3976,
+          "invalid_votes": 104,
+          "printed_turnout_pct": 61.82
+        },
+        "卑南鄉": {
+          "electorate": 14278,
+          "ballots_cast": 9487,
+          "valid_votes": 9276,
+          "invalid_votes": 211,
+          "printed_turnout_pct": 66.44
+        },
+        "鹿野鄉": {
+          "electorate": 6245,
+          "ballots_cast": 3753,
+          "valid_votes": 3656,
+          "invalid_votes": 97,
+          "printed_turnout_pct": 60.1
+        },
+        "池上鄉": {
+          "electorate": 6523,
+          "ballots_cast": 4107,
+          "valid_votes": 4025,
+          "invalid_votes": 82,
+          "printed_turnout_pct": 62.96
+        },
+        "東河鄉": {
+          "electorate": 6986,
+          "ballots_cast": 4229,
+          "valid_votes": 4146,
+          "invalid_votes": 83,
+          "printed_turnout_pct": 60.54
+        },
+        "長濱鄉": {
+          "electorate": 5807,
+          "ballots_cast": 3457,
+          "valid_votes": 3389,
+          "invalid_votes": 68,
+          "printed_turnout_pct": 59.53
+        },
+        "太麻里鄉": {
+          "electorate": 9193,
+          "ballots_cast": 6342,
+          "valid_votes": 6189,
+          "invalid_votes": 153,
+          "printed_turnout_pct": 68.99
+        },
+        "大武鄉": {
+          "electorate": 4606,
+          "ballots_cast": 3191,
+          "valid_votes": 3115,
+          "invalid_votes": 76,
+          "printed_turnout_pct": 69.28
+        },
+        "綠島鄉": {
+          "electorate": 3816,
+          "ballots_cast": 2691,
+          "valid_votes": 2612,
+          "invalid_votes": 79,
+          "printed_turnout_pct": 70.52
+        },
+        "海端鄉": {
+          "electorate": 3370,
+          "ballots_cast": 2357,
+          "valid_votes": 2309,
+          "invalid_votes": 48,
+          "printed_turnout_pct": 69.94
+        },
+        "延平鄉": {
+          "electorate": 2895,
+          "ballots_cast": 2270,
+          "valid_votes": 2218,
+          "invalid_votes": 52,
+          "printed_turnout_pct": 78.41
+        },
+        "金峰鄉": {
+          "electorate": 2989,
+          "ballots_cast": 2419,
+          "valid_votes": 2379,
+          "invalid_votes": 40,
+          "printed_turnout_pct": 80.93
+        },
+        "達仁鄉": {
+          "electorate": 3017,
+          "ballots_cast": 2464,
+          "valid_votes": 2415,
+          "invalid_votes": 49,
+          "printed_turnout_pct": 81.67
+        },
+        "蘭嶼鄉": {
+          "electorate": 4265,
+          "ballots_cast": 2308,
+          "valid_votes": 2172,
+          "invalid_votes": 136,
+          "printed_turnout_pct": 54.11
+        }
+      },
+      "reconciled_candidate_count": 4
+    },
+    "花蓮縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10015000000000000.html",
+        "sha256": "7dc4569470439c31c1711835dda47782a7eae138238f6320f79040f0b2dba31d",
+        "bytes": 7651,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10015000000000000.html",
+        "sha256": "0402289f9359e08d361472065e446d5e4c2ffc834dba2a912166896496be9725",
+        "bytes": 4610,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 264472,
+        "ballots_cast": 169944,
+        "valid_votes": 167302,
+        "invalid_votes": 2642,
+        "printed_turnout_pct": 64.26
+      },
+      "districts": {
+        "花蓮市": {
+          "electorate": 79261,
+          "ballots_cast": 49445,
+          "valid_votes": 48811,
+          "invalid_votes": 634,
+          "printed_turnout_pct": 62.38
+        },
+        "鳳林鎮": {
+          "electorate": 8773,
+          "ballots_cast": 6284,
+          "valid_votes": 6181,
+          "invalid_votes": 103,
+          "printed_turnout_pct": 71.63
+        },
+        "玉里鎮": {
+          "electorate": 18271,
+          "ballots_cast": 10942,
+          "valid_votes": 10695,
+          "invalid_votes": 247,
+          "printed_turnout_pct": 59.89
+        },
+        "新城鄉": {
+          "electorate": 17362,
+          "ballots_cast": 11132,
+          "valid_votes": 10946,
+          "invalid_votes": 186,
+          "printed_turnout_pct": 64.12
+        },
+        "吉安鄉": {
+          "electorate": 71647,
+          "ballots_cast": 44475,
+          "valid_votes": 43900,
+          "invalid_votes": 575,
+          "printed_turnout_pct": 62.08
+        },
+        "壽豐鄉": {
+          "electorate": 14684,
+          "ballots_cast": 10069,
+          "valid_votes": 9915,
+          "invalid_votes": 154,
+          "printed_turnout_pct": 68.57
+        },
+        "光復鄉": {
+          "electorate": 10327,
+          "ballots_cast": 7306,
+          "valid_votes": 7183,
+          "invalid_votes": 123,
+          "printed_turnout_pct": 70.75
+        },
+        "豐濱鄉": {
+          "electorate": 3656,
+          "ballots_cast": 2462,
+          "valid_votes": 2398,
+          "invalid_votes": 64,
+          "printed_turnout_pct": 67.34
+        },
+        "瑞穗鄉": {
+          "electorate": 9113,
+          "ballots_cast": 5973,
+          "valid_votes": 5819,
+          "invalid_votes": 154,
+          "printed_turnout_pct": 65.54
+        },
+        "富里鄉": {
+          "electorate": 8195,
+          "ballots_cast": 5103,
+          "valid_votes": 4993,
+          "invalid_votes": 110,
+          "printed_turnout_pct": 62.27
+        },
+        "秀林鄉": {
+          "electorate": 13621,
+          "ballots_cast": 9948,
+          "valid_votes": 9773,
+          "invalid_votes": 175,
+          "printed_turnout_pct": 73.03
+        },
+        "萬榮鄉": {
+          "electorate": 4943,
+          "ballots_cast": 3546,
+          "valid_votes": 3486,
+          "invalid_votes": 60,
+          "printed_turnout_pct": 71.74
+        },
+        "卓溪鄉": {
+          "electorate": 4619,
+          "ballots_cast": 3259,
+          "valid_votes": 3202,
+          "invalid_votes": 57,
+          "printed_turnout_pct": 70.56
+        }
+      },
+      "reconciled_candidate_count": 4
+    },
+    "澎湖縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10016000000000000.html",
+        "sha256": "7c8f6d988d2ff4f6616eafd221090b57d9213ad034b03fa72d64302752c16dac",
+        "bytes": 4480,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10016000000000000.html",
+        "sha256": "d9d181eca27c39a6781814bada45a5ceca554aeff0efca5185d79780f0dc469c",
+        "bytes": 5575,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 92310,
+        "ballots_cast": 52691,
+        "valid_votes": 51688,
+        "invalid_votes": 1003,
+        "printed_turnout_pct": 57.08
+      },
+      "districts": {
+        "馬公市": {
+          "electorate": 53438,
+          "ballots_cast": 29816,
+          "valid_votes": 29365,
+          "invalid_votes": 451,
+          "printed_turnout_pct": 55.8
+        },
+        "湖西鄉": {
+          "electorate": 14347,
+          "ballots_cast": 8253,
+          "valid_votes": 8106,
+          "invalid_votes": 147,
+          "printed_turnout_pct": 57.52
+        },
+        "白沙鄉": {
+          "electorate": 8946,
+          "ballots_cast": 5499,
+          "valid_votes": 5394,
+          "invalid_votes": 105,
+          "printed_turnout_pct": 61.47
+        },
+        "西嶼鄉": {
+          "electorate": 7212,
+          "ballots_cast": 4286,
+          "valid_votes": 4171,
+          "invalid_votes": 115,
+          "printed_turnout_pct": 59.43
+        },
+        "望安鄉": {
+          "electorate": 4842,
+          "ballots_cast": 2577,
+          "valid_votes": 2481,
+          "invalid_votes": 96,
+          "printed_turnout_pct": 53.22
+        },
+        "七美鄉": {
+          "electorate": 3525,
+          "ballots_cast": 2260,
+          "valid_votes": 2171,
+          "invalid_votes": 89,
+          "printed_turnout_pct": 64.11
+        }
+      },
+      "reconciled_candidate_count": 6
+    },
+    "基隆市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10017000000000000.html",
+        "sha256": "8f457a6e0bf32768bdfa8ae73798a7843f701cee7d998d5053e279ff4655ceb1",
+        "bytes": 4953,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10017000000000000.html",
+        "sha256": "b5b3040c244be57c7abb4d713cd480e9e21603616736f5b574588addd4fa7318",
+        "bytes": 4125,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 310951,
+        "ballots_cast": 197069,
+        "valid_votes": 194905,
+        "invalid_votes": 2164,
+        "printed_turnout_pct": 63.38
+      },
+      "districts": {
+        "中正區": {
+          "electorate": 45492,
+          "ballots_cast": 27743,
+          "valid_votes": 27439,
+          "invalid_votes": 304,
+          "printed_turnout_pct": 60.98
+        },
+        "七堵區": {
+          "electorate": 44921,
+          "ballots_cast": 28195,
+          "valid_votes": 27896,
+          "invalid_votes": 299,
+          "printed_turnout_pct": 62.77
+        },
+        "暖暖區": {
+          "electorate": 33075,
+          "ballots_cast": 20823,
+          "valid_votes": 20592,
+          "invalid_votes": 231,
+          "printed_turnout_pct": 62.96
+        },
+        "仁愛區": {
+          "electorate": 32887,
+          "ballots_cast": 21222,
+          "valid_votes": 20994,
+          "invalid_votes": 228,
+          "printed_turnout_pct": 64.53
+        },
+        "中山區": {
+          "electorate": 40362,
+          "ballots_cast": 25714,
+          "valid_votes": 25405,
+          "invalid_votes": 309,
+          "printed_turnout_pct": 63.71
+        },
+        "安樂區": {
+          "electorate": 68473,
+          "ballots_cast": 43676,
+          "valid_votes": 43226,
+          "invalid_votes": 450,
+          "printed_turnout_pct": 63.79
+        },
+        "信義區": {
+          "electorate": 45741,
+          "ballots_cast": 29696,
+          "valid_votes": 29353,
+          "invalid_votes": 343,
+          "printed_turnout_pct": 64.92
+        }
+      },
+      "reconciled_candidate_count": 3
+    },
+    "新竹市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10018000000000000.html",
+        "sha256": "4722671bd1a9271f537e1f8b5121818d7c4e41688d5689f577ac472110db4fcb",
+        "bytes": 3137,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10018000000000000.html",
+        "sha256": "f4a27b713215b4b9249a9f41096413248d2385073a5b2cd29ad6fdf013f3eed7",
+        "bytes": 4141,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 363638,
+        "ballots_cast": 227292,
+        "valid_votes": 224842,
+        "invalid_votes": 2450,
+        "printed_turnout_pct": 62.51
+      },
+      "districts": {
+        "東區": {
+          "electorate": 169168,
+          "ballots_cast": 105791,
+          "valid_votes": 104698,
+          "invalid_votes": 1093,
+          "printed_turnout_pct": 62.54
+        },
+        "北區": {
+          "electorate": 127200,
+          "ballots_cast": 79803,
+          "valid_votes": 78925,
+          "invalid_votes": 878,
+          "printed_turnout_pct": 62.74
+        },
+        "香山區": {
+          "electorate": 67270,
+          "ballots_cast": 41698,
+          "valid_votes": 41219,
+          "invalid_votes": 479,
+          "printed_turnout_pct": 61.99
+        }
+      },
+      "reconciled_candidate_count": 3
+    },
+    "嘉義市": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/10020000000000000.html",
+        "sha256": "d4248136e5097fc7ada89d1925209970fd2682877df2f069026d1ce531de412e",
+        "bytes": 2682,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/10020000000000000.html",
+        "sha256": "27424879eaa26831157ba54ef010c68ebb1f80fe06596c84143cf9046a4b446a",
+        "bytes": 5141,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 217540,
+        "ballots_cast": 133582,
+        "valid_votes": 131034,
+        "invalid_votes": 2548,
+        "printed_turnout_pct": 61.41
+      },
+      "districts": {
+        "東區": {
+          "electorate": 97444,
+          "ballots_cast": 59671,
+          "valid_votes": 58526,
+          "invalid_votes": 1145,
+          "printed_turnout_pct": 61.24
+        },
+        "西區": {
+          "electorate": 120096,
+          "ballots_cast": 73911,
+          "valid_votes": 72508,
+          "invalid_votes": 1403,
+          "printed_turnout_pct": 61.54
+        }
+      },
+      "reconciled_candidate_count": 5
+    },
+    "連江縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09007000000000000.html",
+        "sha256": "8a203b1ac8439bcf124d189fae51cd1c115bc8fd24603455f28554fc76d376a1",
+        "bytes": 3565,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/09007000000000000.html",
+        "sha256": "49844e4ff3ac1fe1560b7e9b9635d15e9917275a6f8d5743f535d000a05e72e9",
+        "bytes": 3646,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 11679,
+        "ballots_cast": 7926,
+        "valid_votes": 7705,
+        "invalid_votes": 221,
+        "printed_turnout_pct": 67.87
+      },
+      "districts": {
+        "南竿鄉": {
+          "electorate": 6363,
+          "ballots_cast": 4282,
+          "valid_votes": 4147,
+          "invalid_votes": 135,
+          "printed_turnout_pct": 67.3
+        },
+        "北竿鄉": {
+          "electorate": 2526,
+          "ballots_cast": 1674,
+          "valid_votes": 1628,
+          "invalid_votes": 46,
+          "printed_turnout_pct": 66.27
+        },
+        "莒光鄉": {
+          "electorate": 1471,
+          "ballots_cast": 1074,
+          "valid_votes": 1051,
+          "invalid_votes": 23,
+          "printed_turnout_pct": 73.01
+        },
+        "東引鄉": {
+          "electorate": 1319,
+          "ballots_cast": 896,
+          "valid_votes": 879,
+          "invalid_votes": 17,
+          "printed_turnout_pct": 67.93
+        }
+      },
+      "reconciled_candidate_count": 2
+    },
+    "金門縣": {
+      "profile": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/SC/09020000000000000.html",
+        "sha256": "16c06333acc5ecf0baad81a4d8d5aac92dbda6e2b2f593a9992b9198700ae3ae",
+        "bytes": 4480,
+        "reported_at": "12/04 13:02"
+      },
+      "tally": {
+        "url": "https://vote.cec.gov.tw/2026-local/zh-TW/TC/09020000000000000.html",
+        "sha256": "a3cdd384305e5c4863469ff89bff61480f03129db080e57c1c7063d76ea686b5",
+        "bytes": 6096,
+        "reported_at": "12/04 13:02"
+      },
+      "total": {
+        "electorate": 121150,
+        "ballots_cast": 46761,
+        "valid_votes": 45277,
+        "invalid_votes": 1484,
+        "printed_turnout_pct": 38.6
+      },
+      "districts": {
+        "金城鎮": {
+          "electorate": 35271,
+          "ballots_cast": 13333,
+          "valid_votes": 12920,
+          "invalid_votes": 413,
+          "printed_turnout_pct": 37.8
+        },
+        "金沙鎮": {
+          "electorate": 17804,
+          "ballots_cast": 6976,
+          "valid_votes": 6765,
+          "invalid_votes": 211,
+          "printed_turnout_pct": 39.18
+        },
+        "金湖鎮": {
+          "electorate": 26336,
+          "ballots_cast": 10512,
+          "valid_votes": 10151,
+          "invalid_votes": 361,
+          "printed_turnout_pct": 39.91
+        },
+        "金寧鄉": {
+          "electorate": 30337,
+          "ballots_cast": 11654,
+          "valid_votes": 11276,
+          "invalid_votes": 378,
+          "printed_turnout_pct": 38.42
+        },
+        "烈嶼鄉": {
+          "electorate": 10881,
+          "ballots_cast": 4215,
+          "valid_votes": 4097,
+          "invalid_votes": 118,
+          "printed_turnout_pct": 38.74
+        },
+        "烏坵鄉": {
+          "electorate": 521,
+          "ballots_cast": 71,
+          "valid_votes": 68,
+          "invalid_votes": 3,
+          "printed_turnout_pct": 13.63
+        }
+      },
+      "reconciled_candidate_count": 7
+    }
+  }
+}

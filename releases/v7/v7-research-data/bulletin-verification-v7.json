@@ -1,0 +1,1472 @@
+{
+  "schema_version": 1,
+  "election": "2026-local",
+  "directory": "https://eebulletin.cec.gov.tw/?dir=115",
+  "scope": "mayor_ballot_number_and_name_compared_to_precinct_workbook",
+  "summary": {
+    "counties": 22,
+    "downloaded_documents": 26,
+    "number_and_name": 81,
+    "visual_transcriptions": 5
+  },
+  "counties": [
+    {
+      "county": "臺北市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F01%E8%87%BA%E5%8C%97%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "01-mayor-ab5826aec1f0.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/01%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AC%AC9%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+          "sha256": "38a0ab1d573283f1906ddab4519aa7d3e90176f340a37d91237bcaf99afb3698",
+          "bytes": 3434196
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "01-mayor-ab5826aec1f0.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/01%E8%87%BA%E5%8C%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E5%8C%97%E5%B8%82%E7%AC%AC9%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+        "sha256": "38a0ab1d573283f1906ddab4519aa7d3e90176f340a37d91237bcaf99afb3698",
+        "bytes": 3434196,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "郭璽",
+            "page": 1,
+            "panel_coordinates_pt": [
+              137.8,
+              353.0,
+              177.8,
+              475.5
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "林志成",
+            "page": 1,
+            "panel_coordinates_pt": [
+              824.6,
+              353.0,
+              884.6,
+              475.5
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "沈伯洋",
+            "page": 1,
+            "panel_coordinates_pt": [
+              127.8,
+              934.1,
+              187.8,
+              1056.6
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "蕭文乾",
+            "page": 1,
+            "panel_coordinates_pt": [
+              824.6,
+              934.1,
+              884.6,
+              1056.6
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 5,
+            "name": "蔣萬安",
+            "page": 1,
+            "panel_coordinates_pt": [
+              127.8,
+              1513.8,
+              187.8,
+              1636.3
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 6,
+            "name": "唐新民",
+            "page": 1,
+            "panel_coordinates_pt": [
+              824.6,
+              1513.8,
+              884.6,
+              1636.3
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "新北市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F02%E6%96%B0%E5%8C%97%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "02-mayor-325cae5274a7.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/02%E6%96%B0%E5%8C%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC5%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+          "sha256": "39f1e02e678d0264f5ec0ce7f60113a6b70da1e8cac5ad2ae9f70102f6dd6c2c",
+          "bytes": 1761009
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "02-mayor-325cae5274a7.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/02%E6%96%B0%E5%8C%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AC%AC5%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+        "sha256": "39f1e02e678d0264f5ec0ce7f60113a6b70da1e8cac5ad2ae9f70102f6dd6c2c",
+        "bytes": 1761009,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "蘇巧慧",
+            "page": 1,
+            "panel_coordinates_pt": [
+              160.7,
+              384.3,
+              213.7,
+              475.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "蘇輝湟",
+            "page": 1,
+            "panel_coordinates_pt": [
+              890.7,
+              384.3,
+              943.7,
+              475.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "李四川",
+            "page": 1,
+            "panel_coordinates_pt": [
+              160.7,
+              871.9,
+              213.7,
+              962.8
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "臺中市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F03%E8%87%BA%E4%B8%AD%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "03-mayor-badcdc9cc6f6.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/03%E8%87%BA%E4%B8%AD%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "sha256": "efffbbba3889dfa4772f7dd6f843238941dae6b7675c2e9131c4ffc4e5627e45",
+          "bytes": 3754931
+        },
+        {
+          "filename": "03-mayor-06c9b68c307b.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/03%E8%87%BA%E4%B8%AD%E5%B8%82/01%E5%B8%82%E9%95%B7/%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1%E6%8A%95%E9%96%8B%E7%A5%A8%E6%89%80%E8%A8%AD%E7%BD%AE%E5%9C%B0%E9%BB%9E%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf",
+          "sha256": "eb676045ce3506daeb3289c66c9717ca26f03427f152f344aa35138cac076e85",
+          "bytes": 1233516
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "03-mayor-badcdc9cc6f6.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/03%E8%87%BA%E4%B8%AD%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E4%B8%AD%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "sha256": "efffbbba3889dfa4772f7dd6f843238941dae6b7675c2e9131c4ffc4e5627e45",
+        "bytes": 3754931,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "何欣純",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              453.9,
+              151.2,
+              553.9
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "洪麗華",
+            "page": 1,
+            "panel_coordinates_pt": [
+              813.6,
+              453.9,
+              873.6,
+              553.9
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "江啟臣",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              958.5,
+              151.2,
+              1058.4
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "臺南市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F04%E8%87%BA%E5%8D%97%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "04-mayor-fcaf766e7078.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/04%E8%87%BA%E5%8D%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "sha256": "16aea86fd69dfc635b6fb709619930eff333ef8d6101bd55b906de072080166e",
+          "bytes": 870143
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "04-mayor-fcaf766e7078.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/04%E8%87%BA%E5%8D%97%E5%B8%82/01%E5%B8%82%E9%95%B7/%E8%87%BA%E5%8D%97%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "sha256": "16aea86fd69dfc635b6fb709619930eff333ef8d6101bd55b906de072080166e",
+        "bytes": 870143,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "蕭燐洪",
+            "page": 1,
+            "panel_coordinates_pt": [
+              127.7,
+              317.3,
+              187.7,
+              414.5
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "謝龍介",
+            "page": 1,
+            "panel_coordinates_pt": [
+              846.6,
+              317.3,
+              906.6,
+              414.5
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "陳亭妃",
+            "page": 1,
+            "panel_coordinates_pt": [
+              127.7,
+              770.6,
+              187.7,
+              867.8
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "葉人文",
+            "page": 1,
+            "panel_coordinates_pt": [
+              846.6,
+              770.6,
+              906.6,
+              867.8
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "高雄市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F05%E9%AB%98%E9%9B%84%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "05-mayor-a5c77bfe516b.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/05%E9%AB%98%E9%9B%84%E5%B8%82/01%E5%B8%82%E9%95%B7/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+          "sha256": "75724eac1ded65fb62a8fd036aaa97f6c73abf15b8bb1482a33dc2cf5ebd1541",
+          "bytes": 4604808
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "05-mayor-a5c77bfe516b.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/05%E9%AB%98%E9%9B%84%E5%B8%82/01%E5%B8%82%E9%95%B7/%E9%AB%98%E9%9B%84%E5%B8%82%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+        "sha256": "75724eac1ded65fb62a8fd036aaa97f6c73abf15b8bb1482a33dc2cf5ebd1541",
+        "bytes": 4604808,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "張靜",
+            "page": 1,
+            "panel_coordinates_pt": [
+              130.5,
+              347.8,
+              166.5,
+              436.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "王肇民",
+            "page": 1,
+            "panel_coordinates_pt": [
+              843.8,
+              347.8,
+              897.8,
+              436.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "柯志恩",
+            "page": 1,
+            "panel_coordinates_pt": [
+              121.5,
+              834.1,
+              175.5,
+              922.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "洪方隆",
+            "page": 1,
+            "panel_coordinates_pt": [
+              843.8,
+              834.1,
+              897.8,
+              922.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 5,
+            "name": "賴瑞隆",
+            "page": 1,
+            "panel_coordinates_pt": [
+              121.5,
+              1321.2,
+              175.5,
+              1409.6
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "桃園市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F06%E6%A1%83%E5%9C%92%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "06-mayor-9b00b1d1657a.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/06%E6%A1%83%E5%9C%92%E5%B8%82/01%E5%B8%82%E9%95%B7/115-%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC4%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89.pdf",
+          "sha256": "3dc70c1ccad4d27b9ba0bb06b4d0100abb14b36b7f83be7e4dced28aa211b865",
+          "bytes": 10180621
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "06-mayor-9b00b1d1657a.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/06%E6%A1%83%E5%9C%92%E5%B8%82/01%E5%B8%82%E9%95%B7/115-%E6%A1%83%E5%9C%92%E5%B8%82%E7%AC%AC4%E5%B1%86%E5%B8%82%E9%95%B7%E9%81%B8%E8%88%89.pdf",
+        "sha256": "3dc70c1ccad4d27b9ba0bb06b4d0100abb14b36b7f83be7e4dced28aa211b865",
+        "bytes": 10180621,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "黃世杰",
+            "page": 1,
+            "panel_coordinates_pt": [
+              122.3,
+              347.8,
+              176.3,
+              436.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "張善政",
+            "page": 1,
+            "panel_coordinates_pt": [
+              844.1,
+              347.8,
+              898.1,
+              436.2
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "新竹縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F07%E6%96%B0%E7%AB%B9%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "07-mayor-f1feafc76e68.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "49e2f7aff26946f6002139cf578097141776d627c9d73ebf0827fd079242baf6",
+          "bytes": 3538120
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "07-mayor-f1feafc76e68.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/07%E6%96%B0%E7%AB%B9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%96%B0%E7%AB%B9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+        "sha256": "49e2f7aff26946f6002139cf578097141776d627c9d73ebf0827fd079242baf6",
+        "bytes": 3538120,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "鄭朝方",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              327.8,
+              151.2,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "徐欣瑩",
+            "page": 1,
+            "panel_coordinates_pt": [
+              812.6,
+              327.8,
+              872.6,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "朱定瑀",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              832.3,
+              151.2,
+              932.3
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "苗栗縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F08%E8%8B%97%E6%A0%97%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "08-mayor-d041a0c9a305.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/08%E8%8B%97%E6%A0%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf",
+          "sha256": "cc4843740b16d3096041f6dc88f14e34ccde488a984088861a780f02271f9f9e",
+          "bytes": 13225227
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "08-mayor-d041a0c9a305.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/08%E8%8B%97%E6%A0%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%8B%97%E6%A0%97%E7%B8%A3%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf",
+        "sha256": "cc4843740b16d3096041f6dc88f14e34ccde488a984088861a780f02271f9f9e",
+        "bytes": 13225227,
+        "pages": 6,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "陳品安",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              327.8,
+              151.2,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "鍾東錦",
+            "page": 1,
+            "panel_coordinates_pt": [
+              812.6,
+              327.8,
+              872.6,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "彰化縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F09%E5%BD%B0%E5%8C%96%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "09-mayor-68206cc4cf11.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "2a50d463501b943ba027de26a14532c6f00d0dc191a1a717bf68d64ae3a6f36a",
+          "bytes": 5284004
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "09-mayor-68206cc4cf11.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/09%E5%BD%B0%E5%8C%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%BD%B0%E5%8C%96%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+        "sha256": "2a50d463501b943ba027de26a14532c6f00d0dc191a1a717bf68d64ae3a6f36a",
+        "bytes": 5284004,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "陳素月",
+            "page": 1,
+            "panel_coordinates_pt": [
+              122.8,
+              244.7,
+              194.7,
+              335.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "魏平政",
+            "page": 1,
+            "panel_coordinates_pt": [
+              828.7,
+              244.7,
+              900.7,
+              335.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "邱建富",
+            "page": 1,
+            "panel_coordinates_pt": [
+              122.8,
+              739.6,
+              194.7,
+              830.6
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "陳重嘉",
+            "page": 1,
+            "panel_coordinates_pt": [
+              828.7,
+              739.6,
+              900.7,
+              830.6
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "南投縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F10%E5%8D%97%E6%8A%95%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "10-mayor-9882c2af05cc.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/10%E5%8D%97%E6%8A%95%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%87%BA%E7%81%A3%E7%9C%81%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "fa2c4ff6bfc1f9ede318c6cdad89ff4dd9be161990259a6c998bab53439bc9e8",
+          "bytes": 9551089
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "10-mayor-9882c2af05cc.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/10%E5%8D%97%E6%8A%95%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%87%BA%E7%81%A3%E7%9C%81%E5%8D%97%E6%8A%95%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7.pdf",
+        "sha256": "fa2c4ff6bfc1f9ede318c6cdad89ff4dd9be161990259a6c998bab53439bc9e8",
+        "bytes": 9551089,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "許淑華",
+            "page": 1,
+            "panel_coordinates_pt": [
+              51,
+              295,
+              238,
+              423
+            ],
+            "method": "visual_transcript"
+          },
+          {
+            "number": 2,
+            "name": "温世政",
+            "page": 1,
+            "panel_coordinates_pt": [
+              780,
+              295,
+              965,
+              423
+            ],
+            "method": "visual_transcript"
+          }
+        ]
+      }
+    },
+    {
+      "county": "雲林縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F11%E9%9B%B2%E6%9E%97%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "11-mayor-d1569545f036.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf",
+          "sha256": "b43b8cee61ea232dd11eb3fb31223d3e001fc57bb40a14e3368d67facebfc961",
+          "bytes": 4591751
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "11-mayor-d1569545f036.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/11%E9%9B%B2%E6%9E%97%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%9B%B2%E6%9E%97%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89.pdf",
+        "sha256": "b43b8cee61ea232dd11eb3fb31223d3e001fc57bb40a14e3368d67facebfc961",
+        "bytes": 4591751,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "吳炳輝",
+            "page": 1,
+            "panel_coordinates_pt": [
+              123.1,
+              347.8,
+              177.1,
+              436.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "張嘉郡",
+            "page": 1,
+            "panel_coordinates_pt": [
+              844.1,
+              347.8,
+              898.1,
+              436.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "劉建國",
+            "page": 1,
+            "panel_coordinates_pt": [
+              123.1,
+              834.0,
+              177.1,
+              922.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "林佳瑜",
+            "page": 1,
+            "panel_coordinates_pt": [
+              844.6,
+              834.0,
+              898.6,
+              922.4
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "嘉義縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F12%E5%98%89%E7%BE%A9%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "12-mayor-6d787b896ae6.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%98%89%E7%BE%A9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "87925670e1e0a9a71b74b03be36e556a51ec680e949592f7124b6ba4aaab2aac",
+          "bytes": 9148114
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "12-mayor-6d787b896ae6.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/12%E5%98%89%E7%BE%A9%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%98%89%E7%BE%A9%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+        "sha256": "87925670e1e0a9a71b74b03be36e556a51ec680e949592f7124b6ba4aaab2aac",
+        "bytes": 9148114,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "吳品叡",
+            "page": 1,
+            "panel_coordinates_pt": [
+              138.6,
+              361.1,
+              210.6,
+              451.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "蔡易餘",
+            "page": 1,
+            "panel_coordinates_pt": [
+              859.2,
+              361.1,
+              930.2,
+              451.7
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "屏東縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F13%E5%B1%8F%E6%9D%B1%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "13-mayor-d6ce220fd093.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E7%B8%A3%E9%95%B7%E5%85%AC%E5%A0%B1.pdf",
+          "sha256": "fcc3df8f080100c817f2290ab29af56d7a1e049b4c9d6052913402280dc5e25a",
+          "bytes": 14285664
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "13-mayor-d6ce220fd093.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/13%E5%B1%8F%E6%9D%B1%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E7%B8%A3%E9%95%B7%E5%85%AC%E5%A0%B1.pdf",
+        "sha256": "fcc3df8f080100c817f2290ab29af56d7a1e049b4c9d6052913402280dc5e25a",
+        "bytes": 14285664,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "蘇清泉",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.5,
+              370.1,
+              194.7,
+              440.9
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "周春米",
+            "page": 1,
+            "panel_coordinates_pt": [
+              801.2,
+              370.5,
+              904.4,
+              440.9
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "臺東縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F14%E8%87%BA%E6%9D%B1%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "14-mayor-a9ccbc95cfc7.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/14%E8%87%BA%E6%9D%B1%E7%B8%A3/01%E7%B8%A3%E9%95%B7/01-%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "e1b19112ba2875f32074c94600e0f0f88fc14fc3744fbe30dbb0c39fcd6ddd61",
+          "bytes": 24548583
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "14-mayor-a9ccbc95cfc7.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/14%E8%87%BA%E6%9D%B1%E7%B8%A3/01%E7%B8%A3%E9%95%B7/01-%E7%B8%A3%E9%95%B7.pdf",
+        "sha256": "e1b19112ba2875f32074c94600e0f0f88fc14fc3744fbe30dbb0c39fcd6ddd61",
+        "bytes": 24548583,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "李吳穎智",
+            "page": 1,
+            "panel_coordinates_pt": [
+              117.3,
+              288.4,
+              196.4,
+              352.0
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "陳瑩",
+            "page": 1,
+            "panel_coordinates_pt": [
+              860.5,
+              279.9,
+              899.6,
+              351.5
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "王志偉",
+            "page": 1,
+            "panel_coordinates_pt": [
+              63,
+              694,
+              245,
+              802
+            ],
+            "method": "visual_transcript"
+          },
+          {
+            "number": 4,
+            "name": "吳秀華",
+            "page": 1,
+            "panel_coordinates_pt": [
+              782,
+              694,
+              962,
+              802
+            ],
+            "method": "visual_transcript"
+          }
+        ]
+      }
+    },
+    {
+      "county": "花蓮縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F15%E8%8A%B1%E8%93%AE%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "15-mayor-e3b0f27a31f1.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/15%E8%8A%B1%E8%93%AE%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+          "sha256": "af55fd2e7f1677e277b9f03e3f76b7dee5f3deae5ba2e02b8fca99f45ee6941c",
+          "bytes": 2947233
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "15-mayor-e3b0f27a31f1.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/15%E8%8A%B1%E8%93%AE%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E8%8A%B1%E8%93%AE%E7%B8%A3%E7%B8%A3%E9%95%B7.pdf",
+        "sha256": "af55fd2e7f1677e277b9f03e3f76b7dee5f3deae5ba2e02b8fca99f45ee6941c",
+        "bytes": 2947233,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "魏嘉賢",
+            "page": 1,
+            "panel_coordinates_pt": [
+              127.7,
+              405.0,
+              187.7,
+              499.3
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "張峻",
+            "page": 1,
+            "panel_coordinates_pt": [
+              859.8,
+              405.0,
+              899.8,
+              499.3
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "游淑貞",
+            "page": 1,
+            "panel_coordinates_pt": [
+              127.7,
+              882.1,
+              187.7,
+              976.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "羅佩秦",
+            "page": 1,
+            "panel_coordinates_pt": [
+              849.8,
+              882.1,
+              909.8,
+              976.4
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "宜蘭縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F16%E5%AE%9C%E8%98%AD%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "16-mayor-27b304154757.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/16%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+          "sha256": "f50fc5b56b0af0f1120e0141de46d72678020440daf8ef8359068e41f0346706",
+          "bytes": 31458509
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "16-mayor-27b304154757.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/16%E5%AE%9C%E8%98%AD%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E5%AE%9C%E8%98%AD%E7%B8%A3%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+        "sha256": "f50fc5b56b0af0f1120e0141de46d72678020440daf8ef8359068e41f0346706",
+        "bytes": 31458509,
+        "pages": 4,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "林國漳",
+            "page": 1,
+            "panel_coordinates_pt": [
+              89.6,
+              505.7,
+              181.8,
+              584.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "陳宏毅",
+            "page": 1,
+            "panel_coordinates_pt": [
+              781.7,
+              505.7,
+              874.0,
+              584.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "吳宗憲",
+            "page": 1,
+            "panel_coordinates_pt": [
+              89.7,
+              984.5,
+              182.0,
+              1063.1
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "劉燦輝",
+            "page": 1,
+            "panel_coordinates_pt": [
+              781.7,
+              984.5,
+              874.0,
+              1063.1
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 5,
+            "name": "楊鉯婷",
+            "page": 1,
+            "panel_coordinates_pt": [
+              89.7,
+              1463.2,
+              182.0,
+              1541.8
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "澎湖縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F17%E6%BE%8E%E6%B9%96%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "17-mayor-89c55050c4fd.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/17%E6%BE%8E%E6%B9%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+          "sha256": "e69ced25fe3672bbfde0f6566b080ef16b405ad1bb31f98c616775de41a9112e",
+          "bytes": 24515462
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "17-mayor-89c55050c4fd.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/17%E6%BE%8E%E6%B9%96%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E6%BE%8E%E6%B9%96%E7%B8%A3%E7%AC%AC20%E5%B1%86%E7%B8%A3%E9%95%B7%E9%81%B8%E8%88%89%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+        "sha256": "e69ced25fe3672bbfde0f6566b080ef16b405ad1bb31f98c616775de41a9112e",
+        "bytes": 24515462,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "許智富",
+            "page": 1,
+            "panel_coordinates_pt": [
+              37.7,
+              361.9,
+              252.0,
+              493.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "周倪安",
+            "page": 1,
+            "panel_coordinates_pt": [
+              760.6,
+              361.9,
+              974.9,
+              493.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "葉竹林",
+            "page": 1,
+            "panel_coordinates_pt": [
+              57,
+              880,
+              241,
+              1010
+            ],
+            "method": "visual_transcript"
+          },
+          {
+            "number": 4,
+            "name": "吳淑瑾",
+            "page": 1,
+            "panel_coordinates_pt": [
+              841.6,
+              914.7,
+              901.6,
+              989.3
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 5,
+            "name": "陳振中",
+            "page": 1,
+            "panel_coordinates_pt": [
+              118.8,
+              1467.5,
+              178.8,
+              1542.1
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 6,
+            "name": "陳盡川",
+            "page": 1,
+            "panel_coordinates_pt": [
+              841.6,
+              1467.5,
+              901.6,
+              1542.1
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "基隆市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F18%E5%9F%BA%E9%9A%86%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "18-mayor-edc9f4239f8e.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%B8%82%E9%95%B7/%E5%9F%BA%E9%9A%86%E5%B8%82%E9%95%B7.pdf",
+          "sha256": "61e9d93725c34c9dc162ede66b0ba87d4db0f82f16f28510946eecde8fb14ac8",
+          "bytes": 1586578
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "18-mayor-edc9f4239f8e.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/18%E5%9F%BA%E9%9A%86%E5%B8%82/01%E5%B8%82%E9%95%B7/%E5%9F%BA%E9%9A%86%E5%B8%82%E9%95%B7.pdf",
+        "sha256": "61e9d93725c34c9dc162ede66b0ba87d4db0f82f16f28510946eecde8fb14ac8",
+        "bytes": 1586578,
+        "pages": 1,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "童子瑋",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              327.8,
+              151.2,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "魏造文",
+            "page": 1,
+            "panel_coordinates_pt": [
+              812.6,
+              327.8,
+              872.6,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "謝國樑",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              832.3,
+              151.2,
+              932.3
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "新竹市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F19%E6%96%B0%E7%AB%B9%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "19-mayor-e4a529624a0c.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/01%E5%B8%82%E9%95%B7/%E6%8A%95%E9%96%8B%E7%A5%A8%E6%89%80%E4%B8%80%E8%A6%BD%E8%A1%A8.pdf",
+          "sha256": "820b7fe6777b6901de40ba3936a45cd9cac970c64ddc6f8f15db348fb072d3bd",
+          "bytes": 666664
+        },
+        {
+          "filename": "19-mayor-cb1672d95c14.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/01%E5%B8%82%E9%95%B7/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+          "sha256": "85ec4bbfe359633e3ceeae7e4957d283084631e9e1a212f22bc6e829d2aa3b6d",
+          "bytes": 7856897
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "19-mayor-cb1672d95c14.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/19%E6%96%B0%E7%AB%B9%E5%B8%82/01%E5%B8%82%E9%95%B7/%E6%96%B0%E7%AB%B9%E5%B8%82%E5%B8%82%E9%95%B7.pdf",
+        "sha256": "85ec4bbfe359633e3ceeae7e4957d283084631e9e1a212f22bc6e829d2aa3b6d",
+        "bytes": 7856897,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "高虹安",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              327.8,
+              151.2,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "何志勇",
+            "page": 1,
+            "panel_coordinates_pt": [
+              812.6,
+              327.8,
+              872.6,
+              427.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "莊競程",
+            "page": 1,
+            "panel_coordinates_pt": [
+              91.2,
+              832.3,
+              151.2,
+              932.3
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "嘉義市",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F20%E5%98%89%E7%BE%A9%E5%B8%82%2F01%E5%B8%82%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "20-mayor-b515982dfcf8.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/20%E5%98%89%E7%BE%A9%E5%B8%82/01%E5%B8%82%E9%95%B7/%E5%98%89%E7%BE%A9%E5%B8%82%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+          "sha256": "c3a632373a4b077f24dbc818cc53ea6c3a448475a983f6eaf01f753e5ccad938",
+          "bytes": 20450611
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "20-mayor-b515982dfcf8.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/20%E5%98%89%E7%BE%A9%E5%B8%82/01%E5%B8%82%E9%95%B7/%E5%98%89%E7%BE%A9%E5%B8%82%E9%81%B8%E8%88%89%E5%8D%80.pdf",
+        "sha256": "c3a632373a4b077f24dbc818cc53ea6c3a448475a983f6eaf01f753e5ccad938",
+        "bytes": 20450611,
+        "pages": 4,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "王義成",
+            "page": 1,
+            "panel_coordinates_pt": [
+              113.8,
+              340.3,
+              186.2,
+              437.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "陳愷璜",
+            "page": 1,
+            "panel_coordinates_pt": [
+              834.0,
+              340.4,
+              906.0,
+              437.4
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "張啓楷",
+            "page": 1,
+            "panel_coordinates_pt": [
+              114.2,
+              870.4,
+              185.8,
+              968.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "王美惠",
+            "page": 1,
+            "panel_coordinates_pt": [
+              834.0,
+              870.4,
+              906.0,
+              966.0
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 5,
+            "name": "黃宏成台灣阿成世界偉人財神總統",
+            "page": 1,
+            "panel_coordinates_pt": [
+              60.5,
+              1398.3,
+              239.4,
+              1494.0
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "金門縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F21%E9%87%91%E9%96%80%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "21-mayor-1417d714b8d3.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/21%E9%87%91%E9%96%80%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%87%91%E9%96%80%E7%B8%A3%E7%AC%AC9%E5%B1%86%E7%B8%A3%E9%95%B7%E3%80%81%E7%B8%A3%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1%E6%AD%A3%E9%9D%A2-%E7%AC%AC%E4%B8%80%E5%8D%80.pdf",
+          "sha256": "ad758ce1debdbb897bfa2f64457f5e7193ff198fad0f00a4db6aed760c7956d1",
+          "bytes": 5350932
+        },
+        {
+          "filename": "21-mayor-b40a4e1eb3c7.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/21%E9%87%91%E9%96%80%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%87%91%E9%96%80%E7%B8%A3%E7%AC%AC9%E5%B1%86%E7%B8%A3%E9%95%B7%E3%80%81%E7%B8%A3%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1%E6%AD%A3%E9%9D%A2-%E7%AC%AC%E4%B8%89%E5%8D%80.pdf",
+          "sha256": "e6f15d1fbed48c260f2995a95eb9981ce9b3d26c27a821228830f8b5033937b6",
+          "bytes": 3137536
+        },
+        {
+          "filename": "21-mayor-0241a5ef6cf6.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/21%E9%87%91%E9%96%80%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%87%91%E9%96%80%E7%B8%A3%E7%AC%AC9%E5%B1%86%E7%B8%A3%E9%95%B7%E3%80%81%E7%B8%A3%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1%E6%AD%A3%E9%9D%A2-%E7%AC%AC%E4%BA%8C%E5%8D%80.pdf",
+          "sha256": "0b74df2c47f3ff5d8467e1ea8f0e8893cd2f3984ec0e3b48a208b9ef72a0878a",
+          "bytes": 4222763
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "21-mayor-b40a4e1eb3c7.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/21%E9%87%91%E9%96%80%E7%B8%A3/01%E7%B8%A3%E9%95%B7/%E9%87%91%E9%96%80%E7%B8%A3%E7%AC%AC9%E5%B1%86%E7%B8%A3%E9%95%B7%E3%80%81%E7%B8%A3%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1%E6%AD%A3%E9%9D%A2-%E7%AC%AC%E4%B8%89%E5%8D%80.pdf",
+        "sha256": "e6f15d1fbed48c260f2995a95eb9981ce9b3d26c27a821228830f8b5033937b6",
+        "bytes": 3137536,
+        "pages": 2,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "張國威",
+            "page": 1,
+            "panel_coordinates_pt": [
+              163.1,
+              413.4,
+              223.1,
+              520.8
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "李文良",
+            "page": 1,
+            "panel_coordinates_pt": [
+              872.2,
+              413.4,
+              932.2,
+              520.8
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 3,
+            "name": "洪和成",
+            "page": 1,
+            "panel_coordinates_pt": [
+              163.1,
+              980.3,
+              223.1,
+              1087.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 4,
+            "name": "張火木",
+            "page": 1,
+            "panel_coordinates_pt": [
+              872.2,
+              980.3,
+              932.2,
+              1087.7
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 5,
+            "name": "陳玉珍",
+            "page": 1,
+            "panel_coordinates_pt": [
+              163.1,
+              1547.3,
+              223.1,
+              1654.6
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 6,
+            "name": "梁文韜",
+            "page": 1,
+            "panel_coordinates_pt": [
+              872.2,
+              1547.3,
+              932.2,
+              1654.6
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 7,
+            "name": "黃世團",
+            "page": 2,
+            "panel_coordinates_pt": [
+              163.1,
+              186.6,
+              223.1,
+              294.0
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    },
+    {
+      "county": "連江縣",
+      "directory_url": "https://eebulletin.cec.gov.tw/?dir=115%2F22%E9%80%A3%E6%B1%9F%E7%B8%A3%2F01%E7%B8%A3%E9%95%B7",
+      "documents_downloaded": [
+        {
+          "filename": "22-mayor-6374b71890a4.pdf",
+          "url": "https://eebulletin.cec.gov.tw/115/22%E9%80%A3%E6%B1%9F%E7%B8%A3/01%E7%B8%A3%E9%95%B7/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%B8%80%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+          "sha256": "1905a2596ef2b29b1806d37033ec85eb77bbbcad03bbf69074d38faa2fa04902",
+          "bytes": 8888783
+        }
+      ],
+      "verified_bulletin": {
+        "filename": "22-mayor-6374b71890a4.pdf",
+        "url": "https://eebulletin.cec.gov.tw/115/22%E9%80%A3%E6%B1%9F%E7%B8%A3/01%E7%B8%A3%E9%95%B7/115%E5%B9%B4%E9%80%A3%E6%B1%9F%E7%B8%A3-%E7%AC%AC%E4%B8%80%E9%81%B8%E5%8D%80%E9%81%B8%E8%88%89%E5%85%AC%E5%A0%B1.pdf",
+        "sha256": "1905a2596ef2b29b1806d37033ec85eb77bbbcad03bbf69074d38faa2fa04902",
+        "bytes": 8888783,
+        "pages": 8,
+        "name_and_number": [
+          {
+            "number": 1,
+            "name": "王忠銘",
+            "page": 1,
+            "panel_coordinates_pt": [
+              118.9,
+              290.6,
+              178.9,
+              413.2
+            ],
+            "method": "pdf_text_layout"
+          },
+          {
+            "number": 2,
+            "name": "曹爾元",
+            "page": 1,
+            "panel_coordinates_pt": [
+              830.9,
+              290.6,
+              890.9,
+              413.2
+            ],
+            "method": "pdf_text_layout"
+          }
+        ]
+      }
+    }
+  ]
+}

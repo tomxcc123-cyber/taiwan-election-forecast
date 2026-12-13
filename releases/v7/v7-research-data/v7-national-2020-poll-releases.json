@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "election_date": "2020-01-11",
+  "retrieved_on": "2026-12-12",
+  "scope": "research_only_first_party_vote_intention",
+  "rosters": {
+    "presidential": {
+      "keys": [
+        "宋楚瑜",
+        "韓國瑜",
+        "蔡英文"
+      ],
+      "announced_on": "2019-12-13",
+      "source_url": "https://web.cec.gov.tw/api/file/1a5d743d-44e1-462d-bf46-2112d1b9a8b9.pdf",
+      "source_sha256": "7e52c7559cfe7f5552aded43eeb1168e5c1eec107e1bf4e255ba2593cc2b4eea",
+      "source_locator": "第1頁，中選務字第1083150615號",
+      "downloaded_file": "2020-roster.pdf"
+    }
+  },
+  "waves": [
+    {
+      "id": "tvbs-20191217",
+      "organization": "TVBS",
+      "field_start": "2019-12-12",
+      "field_end": "2019-12-14",
+      "published_on": "2019-12-17",
+      "sample_n": 1039,
+      "mode": "dual_frame_live_telephone",
+      "respondent_scope": "respondents reporting intention to vote",
+      "undecided": 13,
+      "presidential": {
+        "蔡英文": 50,
+        "韓國瑜": 31,
+        "宋楚瑜": 6
+      },
+      "source_url": "https://news.tvbs.com.tw/politics/1249915",
+      "source_sha256": "72412af309f288285edf5fd95946099c1508cf1063a390215fe9c51a489aa277",
+      "source_locator": "支持度與調查方法",
+      "downloaded_file": "2020-tvbs-dec17-full.htm"
+    },
+    {
+      "id": "tvbs-20191229",
+      "organization": "TVBS",
+      "field_start": "2019-12-29",
+      "field_end": "2019-12-29",
+      "published_on": "2019-12-30",
+      "sample_n": 1030,
+      "mode": "dual_frame_live_telephone",
+      "respondent_scope": "respondents reporting intention to vote",
+      "undecided": 19,
+      "presidential": {
+        "蔡英文": 45,
+        "韓國瑜": 29,
+        "宋楚瑜": 7
+      },
+      "source_url": "https://news.tvbs.com.tw/politics/1255966",
+      "source_sha256": "b5dae54a752861a8238c34881b257566f33350fedaf69af92e1c65a163a481df",
+      "source_locator": "候選人支持度段與抽樣說明",
+      "downloaded_file": "2020-tvbs-dec30-full.htm",
+      "availability_note": "Dec 29速報只列兩組投票意向，第三組的13%是辯論表現評價。三組同題完整發布保守採12月30日。"
+    },
+    {
+      "id": "tpof-20191230",
+      "organization": "台灣民意基金會",
+      "field_start": "2019-12-23",
+      "field_end": "2019-12-24",
+      "published_on": "2019-12-30",
+      "sample_n": 1075,
+      "mode": "landline_telephone",
+      "respondent_scope": "all surveyed adults",
+      "undecided": 10.8,
+      "not_voting_or_invalid": 2.5,
+      "unknown_or_refused": 2.7,
+      "presidential": {
+        "蔡英文": 52.5,
+        "韓國瑜": 21.9,
+        "宋楚瑜": 9.5
+      },
+      "source_url": "https://www.tpof.org/wp-content/uploads/2015/10/12%E6%9C%88%E8%A8%98%E8%80%85%E6%9C%83%E6%9B%B8%E9%9D%A2%E8%B3%87V3.pdf",
+      "source_sha256": "72a2b95d49f4ab5512e957114d4c31cdb36f7bc21378d80f3c6fb77f1ae7c2f7",
+      "source_locator": "PDF 1、31、32、37頁，投票意向正文為未表態來源",
+      "downloaded_file": "2020-tpof.pdf"
+    },
+    {
+      "id": "zmedia-20191230",
+      "organization": "震撼世代／畢肯",
+      "field_start": "2019-12-26",
+      "field_end": "2019-12-27",
+      "published_on": "2019-12-30",
+      "sample_n": 1073,
+      "mode": "telephone_mode_details_not_disclosed",
+      "respondent_scope": "vote intention shares as reported",
+      "undecided": null,
+      "presidential": {
+        "蔡英文": 49.3,
+        "韓國瑜": 18.4,
+        "宋楚瑜": 7.6
+      },
+      "source_url": "https://www.zmedia.com.tw/Document/PoolDetail/280",
+      "source_sha256": "d143501b7ef7d13a7686e76e52a89cd16946eeee217e21c491bf7a45bcdbe0e2",
+      "source_locator": "發稿首段及最後調查方法段",
+      "downloaded_file": "2020-zmedia.htm"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "scope": "historical_joint_legislature_sensitivity_study",
+  "status": "research_only_no_majority_probability_promotion",
+  "draws_per_scenario": 2048,
+  "shared_party_error_correlations": {
+    "independent_errors": 0,
+    "shared_party_errors_25": 0.25,
+    "shared_party_errors_50": 0.5
+  },
+  "majority_threshold": 57,
+  "cycles": [
+    {
+      "year": 2012,
+      "comparison_coverage": {
+        "legislative_district": 51,
+        "legislative_party_list": 1,
+        "lowland_indigenous": 1,
+        "highland_indigenous": 1
+      },
+      "status": "insufficient_comparable_districts"
+    },
+    {
+      "year": 2016,
+      "comparison_coverage": {
+        "legislative_district": 73,
+        "legislative_party_list": 1,
+        "lowland_indigenous": 1,
+        "highland_indigenous": 1
+      },
+      "status": "scored",
+      "previous_election_year": 2012,
+      "actual_group_seats": {
+        "KMT": 35,
+        "DPP": 68,
+        "other": 10
+      },
+      "actual_majority_outcome": "DPP",
+      "forecast": {
+        "previous_cycle_seats": {
+          "expected_group_seats": {
+            "KMT": 64,
+            "DPP": 40,
+            "other": 9
+          },
+          "interval_90_group_seats": null,
+          "majority_outcome_frequencies": {
+            "KMT": 1
+          }
+        },
+        "independent_errors": {
+          "expected_group_seats": {
+            "KMT": 65.3994140625,
+            "DPP": 42.18408203125,
+            "other": 5.41650390625
+          },
+          "interval_90_group_seats": {
+            "KMT": [
+              57,
+              74
+            ],
+            "DPP": [
+              34,
+              50
+            ],
+            "other": [
+              2,
+              9
+            ]
+          },
+          "majority_outcome_frequencies": {
+            "DPP": 0.00244140625,
+            "KMT": 0.9619140625,
+            "no_single_party": 0.03564453125
+          }
+        },
+        "shared_party_errors_25": {
+          "expected_group_seats": {
+            "KMT": 65.064453125,
+            "DPP": 42.51220703125,
+            "other": 5.42333984375
+          },
+          "interval_90_group_seats": {
+            "KMT": [
+              45,
+              85
+            ],
+            "DPP": [
+              23,
+              62
+            ],
+            "other": [
+              1,
+              9
+            ]
+          },
+          "majority_outcome_frequencies": {
+            "DPP": 0.12744140625,
+            "KMT": 0.74462890625,
+            "no_single_party": 0.1279296875
+          }
+        },
+        "shared_party_errors_50": {
+          "expected_group_seats": {
+            "KMT": 64.89794921875,
+            "DPP": 42.65576171875,
+            "other": 5.4462890625
+          },
+          "interval_90_group_seats": {
+            "KMT": [
+              38,
+              91
+            ],
+            "DPP": [
+              18,
+              69
+            ],
+            "other": [
+              1,
+              10
+            ]
+          },
+          "majority_outcome_frequencies": {
+            "DPP": 0.23046875,
+            "KMT": 0.67822265625,
+            "no_single_party": 0.09130859375
+          }
+        }
+      },
+      "scores": {
+        "previous_cycle_seats": {
+          "group_seat_mae": 19.333333333333332,
+          "group_interval_90_coverage": null,
+          "majority_outcome_brier": 2
+        },
+        "independent_errors": {
+          "group_seat_mae": 20.266276041666668,
+          "group_interval_90_coverage": 0,
+          "majority_outcome_brier": 1.9216723442077637
+        },
+        "shared_party_errors_25": {
+          "group_seat_mae": 20.04296875,
+          "group_interval_90_coverage": 0,
+          "majority_outcome_brier": 1.3321967124938965
+        },
+        "shared_party_errors_50": {
+          "group_seat_mae": 19.931966145833332,
+          "group_interval_90_coverage": 0.6666666666666666,
+          "majority_outcome_brier": 1.0605015754699707
+        }
+      }
+    },
+    {
+      "year": 2020,
+      "comparison_coverage": {
+        "legislative_district": 47,
+        "legislative_party_list": 1,
+        "lowland_indigenous": 1,
+        "highland_indigenous": 1
+      },
+      "status": "insufficient_comparable_districts"
+    },
+    {
+      "year": 2024,
+      "comparison_coverage": {
+        "legislative_district": 73,
+        "legislative_party_list": 1,
+        "lowland_indigenous": 1,
+        "highland_indigenous": 1
+      },
+      "status": "scored",
+      "previous_election_year": 2020,
+      "actual_group_seats": {
+        "KMT": 52,
+        "DPP": 51,
+        "other": 10
+      },
+      "actual_majority_outcome": "no_single_party",
+      "forecast": {
+        "previous_cycle_seats": {
+          "expected_group_seats": {
+            "KMT": 38,
+            "DPP": 61,
+            "other": 14
+          },
+          "interval_90_group_seats": null,
+          "majority_outcome_frequencies": {
+            "DPP": 1
+          }
+        },
+        "independent_errors": {
+          "expected_group_seats": {
+            "KMT": 46.27490234375,
+            "DPP": 56.2724609375,
+            "other": 10.45263671875
+          },
+          "interval_90_group_seats": {
+            "KMT": [
+              39,
+              54
+            ],
+            "DPP": [
+              48,
+              65
+            ],
+            "other": [
+              6,
+              15
+            ]
+          },
+          "majority_outcome_frequencies": {
+            "DPP": 0.4599609375,
+            "KMT": 0.0205078125,
+            "no_single_party": 0.51953125
+          }
+        },
+        "shared_party_errors_25": {
+          "expected_group_seats": {
+            "KMT": 46.23193359375,
+            "DPP": 56.29541015625,
+            "other": 10.47265625
+          },
+          "interval_90_group_seats": {
+            "KMT": [
+              28,
+              66
+            ],
+            "DPP": [
+              36,
+              76
+            ],
+            "other": [
+              6,
+              16
+            ]
+          },
+          "majority_outcome_frequencies": {
+            "DPP": 0.501953125,
+            "KMT": 0.201171875,
+            "no_single_party": 0.296875
+          }
+        },
+        "shared_party_errors_50": {
+          "expected_group_seats": {
+            "KMT": 46.21728515625,
+            "DPP": 56.27880859375,
+            "other": 10.50390625
+          },
+          "interval_90_group_seats": {
+            "KMT": [
+              22,
+              75
+            ],
+            "DPP": [
+              28,
+              82
+            ],
+            "other": [
+              5,
+              16
+            ]
+          },
+          "majority_outcome_frequencies": {
+            "DPP": 0.513671875,
+            "KMT": 0.27783203125,
+            "no_single_party": 0.20849609375
+          }
+        }
+      },
+      "scores": {
+        "previous_cycle_seats": {
+          "group_seat_mae": 9.333333333333334,
+          "group_interval_90_coverage": null,
+          "majority_outcome_brier": 2
+        },
+        "independent_errors": {
+          "group_seat_mae": 3.8167317708333335,
+          "group_interval_90_coverage": 1,
+          "majority_outcome_brier": 0.44283485412597656
+        },
+        "shared_party_errors_25": {
+          "group_seat_mae": 3.8453776041666665,
+          "group_interval_90_coverage": 1,
+          "majority_outcome_brier": 0.7868118286132812
+        },
+        "shared_party_errors_50": {
+          "group_seat_mae": 3.8551432291666665,
+          "group_interval_90_coverage": 1,
+          "majority_outcome_brier": 0.9675278663635254
+        }
+      }
+    }
+  ],
+  "source_json_lf_sha256": {
+    "roster-model-backtest.json": "a9c4dbaabe83f1b86efa1b9a2c168e134a0b7a943f62c8d64c3591d0edf103fc",
+    "legislative-institutional-replay.json": "4b410d68ce9aa2cc0d65e74292d5cc5951bd0560e12427b58224a5d697c33788"
+  }
+}
