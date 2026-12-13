@@ -1,0 +1,71 @@
+#voteFlow{margin:16px 0;padding-top:15px;border-top:1px solid #dfebf0;font-variant-numeric:tabular-nums}
+#voteFlow h3{font-size:16px;margin:0}
+#voteFlow p{font-size:12px;line-height:1.65;margin:5px 0 9px}
+.flow-group{border:1px solid #d6e5ed;background:#f6f9fc;border-radius:12px;margin:7px 0}
+.flow-group:has(.flow-toggle input:checked){background:#f3faf9;border-color:#a6d6d1}
+.flow-toggle{display:flex;gap:10px;align-items:center;padding:12px 13px;cursor:pointer;font-size:14px;font-weight:650}
+.flow-toggle input{appearance:none;position:relative;flex:none;width:36px;height:21px;margin:0;border-radius:15px;background:#8fa4b5;cursor:pointer;transition:background .2s}
+.flow-toggle input:before{content:'';position:absolute;left:3px;top:3px;width:15px;height:15px;background:white;border-radius:50%;box-shadow:0 1px 3px #0b374a40;transition:transform .22s}
+.flow-toggle input:checked{background:#097c77}
+.flow-toggle input:checked:before{transform:translateX(15px)}
+.flow-edit{padding:0 14px 12px}
+.flow-edit[hidden],.flow-impact[hidden],#localFlow:empty{display:none}
+.flow-slider{display:grid;align-items:center;grid-template-columns:83px minmax(0,1fr) 43px;gap:9px;margin:10px 0;font-size:13px}
+.flow-slider input,.flow-split input{width:100%;margin:0;min-width:0;accent-color:#17657e;cursor:pointer}
+.flow-slider output{text-align:right;font-weight:650}
+.flow-split>div{display:flex;justify-content:space-between;font-size:13px;font-weight:650;color:#087752}
+.flow-split span:last-child{color:#1c58aa}
+.flow-split input{appearance:none;background:linear-gradient(90deg,#108762,#108762 calc(100% - var(--position)),#2469cc calc(100% - var(--position)),#2469cc) center/100% 6px no-repeat;direction:rtl;height:26px;accent-color:#103b55}
+.flow-split input::-webkit-slider-thumb{appearance:none;width:18px;height:18px;background:white;border:2px solid #154969;box-shadow:0 1px 6px #09233e33;border-radius:50%}
+.flow-split input:disabled{opacity:.35}
+.flow-report,#localFlow{padding:12px;border-radius:10px;background:white;border:1px solid #dfebec;margin-top:10px;font-size:13px}
+.flow-meter{display:flex;border-radius:5px;overflow:hidden;height:8px;margin:10px 0;gap:1px}
+.national .flow-meter i{display:block;margin:0;border-radius:0;height:100%}
+.flow-dest>div{display:grid;grid-template-columns:14px 1fr minmax(44px,auto) minmax(99px,auto);align-items:center;gap:3px;padding:3px 0;font-size:12px}
+.flow-dest b,.flow-dest span{text-align:right}
+.flow-dest span{color:#536b7b}
+.to-green{background:#108762}.to-blue{background:#2469cc}.to-other{background:#8657b0}.to-abstain{background:#97a6b4}.to-unassigned{background:#bf7226}
+.flow-impact{background:#eef5fa;border-radius:9px;font-size:13px;padding:12px 14px;margin-top:10px}
+#voteFlow .flow-impact p:last-child{margin-bottom:0}
+#voteFlow .no-target{color:#925316;margin-bottom:0}
+.flow-seats>div{display:grid;grid-template-columns:1fr 1fr;margin-top:8px}
+.flow-seats label{display:flex;align-items:center;gap:4px;padding:4px 0;font-size:12px;cursor:pointer}
+.flow-seats input{margin:0;accent-color:#097c77}
+.flow-seats>span{font-size:12px;color:#395e76}
+.national .flow-seats button{font-size:12px;padding:5px 10px;margin-right:7px}
+@media(min-width:1001px){.national .dashboard:has(.flow-toggle input:checked) .atlas{align-self:start;position:sticky;top:12px}.national .dashboard:has(.flow-toggle input:checked) #taiwan{flex:none;height:clamp(450px,65vh,730px)}}
+@media(max-width:600px){.no-pres-ticket .score-party small{white-space:normal}.flow-edit{padding:0 10px 10px}.flow-dest>div{grid-template-columns:10px 1fr 46px 85px;font-size:11px}.flow-dest i{width:7px;height:7px}.flow-slider{grid-template-columns:78px 1fr 37px}.flow-report,#localFlow{padding:9px}}
+@media(max-width:360px){.flow-seats label{font-size:11px}.flow-dest>div{grid-template-columns:10px 1fr 43px 80px}.flow-edit{padding:0 7px 7px}}
+@media(prefers-reduced-motion:no-preference){.flow-edit,.flow-impact{animation:portal-rise .25s ease both}}
+.flow-latest{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:6px;color:#12684e}
+.flow-latest b:nth-child(2){color:#1c58aa}.flow-latest b:last-child{color:#066f81}
+@media(max-width:430px){.flow-latest{font-size:12px;gap:4px 8px}.flow-latest b{white-space:nowrap}}
+
+.to-unresolved{background:#d69a46}
+.survey-picker label{font-size:13px;font-weight:600}
+.survey-picker select{width:100%;min-width:0;margin:6px 0 9px;background:white;font-size:13px}
+#voteFlow,#surveys{scroll-margin-top:18px}
+#surveys{font-variant-numeric:tabular-nums}
+#surveys a,.survey-picker a{color:#16677b;text-underline-offset:3px}
+#surveys .row{flex-wrap:wrap;gap:8px;font-size:13px}
+#surveys p{font-size:13px;line-height:1.75;color:#496374;margin:9px 0}
+#surveys h3{font-size:16px;margin:7px 0}
+.study-grid,.survey-split{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr));margin:18px 0}
+.study-grid article,.joint{padding:15px;border:1px solid #dce8ee;background:#f7fafc;border-radius:13px;min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.study-grid small{color:#526c7b;font-size:12px}
+.study-grid button{align-self:start;margin-top:auto}
+.study-grid .selected,.region-rows .selected{background:#e6f6f2;border-color:#50a99d}
+.study-grid .selected button{background:#086760;color:white}
+.study-labels{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;font-size:13px;color:#925818}
+.study-labels b:first-child,.region-rows span:first-of-type b{color:#087752}
+.study-labels b:nth-child(2),.region-rows span:last-child b{color:#205eb8}
+.survey-split{grid-template-columns:1.3fr 1fr;gap:5%;border-block:1px solid #dce8ee;padding:16px 0}
+.region-rows>div{display:grid;grid-template-columns:1fr 1.8fr 1.8fr;padding:8px;gap:5px;font-size:13px;border-bottom:1px solid #e6edf3}
+.region-rows span b{padding:3px 6px;background:#e0f4ed;border-radius:4px;display:inline-block}
+.region-rows span:last-child b{background:#e4eefc}
+#surveys #areaNote{color:#087268;font-weight:bold}
+.joint{margin:12px 0;font-size:14px;line-height:1.7}
+#surveys summary{font-weight:600;cursor:pointer;font-size:14px}
+@media(max-width:1160px){.study-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.survey-split{grid-template-columns:1fr;gap:12px}}
+@media(max-width:600px){.study-grid{grid-template-columns:1fr}.region-rows>div{padding:8px 2px;font-size:12px}.region-rows span b{padding:2px 3px}}

@@ -1,0 +1,98 @@
+.national{--navy:#112c43;--muted:#587087;--border:#d7e3e9;--paper:#f2f6f8;background:var(--paper);font-family:"Segoe UI","Microsoft JhengHei",system-ui,sans-serif;color:var(--navy)}
+.national header{padding:15px max(3%,calc(50% - 704px));border-bottom:1px solid #e1e7eb}
+.national header nav{gap:32px}.national header nav a{position:relative;font-size:14px}
+.national header nav a:after{content:'';position:absolute;left:0;right:0;bottom:-7px;height:2px;background:#13677c;transition:transform .22s;transform:scaleX(0)}
+.national header nav a:hover:after{transform:scaleX(1)}
+.national #save{background:#123851;color:#fff;border-color:#123851;padding:9px 17px}
+.national #save:before{content:'↓';margin-right:8px}.national #save:hover{background:#1c5876}
+.national .portal-switch{padding:0 max(3%,calc(50% - 704px))}
+.national .portal-switch a{color:#bcd0de;font-size:14px}.national .portal-switch a[aria-current],.national .portal-switch a:hover{color:#fff}
+.national main{max-width:1408px;padding-top:25px}
+.national .heading h1{font-size:clamp(26px,2.15vw,34px);letter-spacing:0}
+.national .heading span{font-size:14px}
+.national #status{background:#e2f3ee;border:1px solid #c5e6dd;color:#186857;font-size:13px}
+.national #status:before{content:'';display:inline-block;width:7px;height:7px;background:#12856a;border-radius:50%;margin-right:8px;vertical-align:2px}
+.national .box{padding:22px;border-radius:17px;border-color:var(--border);box-shadow:0 4px 14px #1e435106,0 1px 2px #1e435104}
+.national .row h2,.national .maphead b{font-size:18px;letter-spacing:.3px}
+.national .dashboard{display:grid;grid-template-columns:minmax(0,1.46fr) minmax(400px,1fr);gap:18px;align-items:stretch}
+.national .atlas{padding:0;display:flex;flex-direction:column;background:radial-gradient(circle at center,#f3fafc77,transparent 68%),radial-gradient(#b7d6e0 .7px,transparent .9px) 0 0/15px 15px,#e3f1f5}
+.national #taiwan{flex:1;height:0;min-height:450px;max-height:760px}
+.national .maphead{padding:15px 20px;border-bottom:1px solid #d9e6eb}
+.national #legend{border-top:1px solid #d9e6eb;font-size:13px;letter-spacing:.2px;padding:16px 20px;margin-top:auto}
+.national .zoom{box-shadow:0 4px 16px #0b334217;gap:0;padding:3px;background:white;border-radius:10px;bottom:74px}
+.national .zoom button{border:none;padding:7px 10px;font-size:16px}
+.national .atlas text{font:650 13px "Microsoft JhengHei",sans-serif;stroke-width:4px}
+.national .atlas path{transition:fill .42s ease,filter .22s}
+.national .atlas path.chosen{stroke:#112f4c;stroke-width:2.4;filter:drop-shadow(0 2px 3px #0e344247)}
+.national .atlas path:hover{filter:brightness(1.13);stroke:#113450}
+.national .atlas path:focus-visible{outline:3px solid #c68433}
+#mapBubble{position:absolute;max-width:94%;pointer-events:none;background:#0b2b42f2;color:white;box-shadow:0 5px 20px #07223323;border-radius:9px;padding:9px 13px;font-size:13px;z-index:3}
+.national button,.national select{transition:background .22s,border-color .22s,box-shadow .22s,transform .2s;border-radius:9px}
+.national button:active{transform:scale(.98)}
+.national select{background:#f8fafc;font-weight:600;font-size:13px;min-height:36px}
+.national button:focus-visible,.national select:focus-visible,.national a:focus-visible{outline:3px solid #3287bb;outline-offset:3px}
+.national #sliders h3{color:#537087;margin-top:10px}
+.national #sliders label{font-weight:600;padding:9px 0}
+.national #sliders input{cursor:pointer;height:18px}
+.national #sliders output{border-radius:7px;padding:3px 5px;background:#eef4f8;width:60px;text-align:center}
+.national .bottom{margin-top:18px}
+.national #races{gap:10px;margin-top:19px}
+.national #races button{padding:12px;border:1px solid #dce6ec;align-items:center}
+.national #races button:hover{background:#f0f7fc;transform:translateY(-2px);border-color:#9cbacd}
+.national #races button span:last-child{font-weight:650}
+.national .controls #reset{padding:6px 13px;font-size:13px}
+.national #reset:before{content:'↺';margin-right:6px}
+.national .controls p{font-size:13px;color:#50687c}
+.national .detail #focus{margin:15px 0 8px;scrollbar-width:thin}
+.national #caption{font-size:14px}
+.national .matrix{gap:6px;font-size:13px}
+.national .pool-seat{display:flex;justify-content:space-between;width:100%;border:0;border-top:1px solid #e5edf2;border-radius:0;padding:11px 0;font-size:13px;align-items:center}
+.national .pool-seat small{font-size:12px;color:#50677a}
+.pool-entry{margin-top:15px;padding:14px;border-radius:10px;background:linear-gradient(110deg,#e8f2f6,#eff8f6);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.national .pool-entry p{margin:2px 0;font-size:12px}.national .pool-entry button{white-space:nowrap;font-size:13px}
+.leg-race .pres-only,.pres-race .leg-only,.pres-race .summary{display:none!important}
+.pres-race .atlas{grid-row:1/3}
+#nationalScore{position:relative;display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:24px;margin-top:21px;padding:24px 30px 21px;isolation:isolate;overflow:hidden;background:linear-gradient(105deg,#102a41,#103753 70%,#0b4656);border-radius:18px;color:white;box-shadow:0 9px 20px #12344713}
+#nationalScore:after{content:'';position:absolute;inset:-150% -5% -240% 50%;background:repeating-radial-gradient(ellipse at 58% 50%,transparent 0 13px,#91cce617 14px,transparent 15px);z-index:-1;transform:rotate(-35deg) scaleY(.72)}
+.summary-lead span,.score-party span{font-size:14px;font-weight:600;letter-spacing:.6px;color:#d5e7f3}
+.national .summary-lead h2{font-size:clamp(21px,2vw,28px);margin:5px 0;letter-spacing:.3px;line-height:1.3}
+.national .summary-lead p{margin:0;color:#b8cedd;font-size:13px}
+.score-party{display:grid;grid-template-columns:repeat(3,1fr)}
+.score-party>div{display:grid;gap:4px;padding-left:clamp(15px,2.5vw,44px);border-left:1px solid #89bbd543}
+.score-party span:before,.trend-key span:before{content:'';width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:7px;background:var(--tone);vertical-align:1px}
+.score-party strong{font:650 clamp(28px,2.8vw,43px)/1.2 "Segoe UI",sans-serif;letter-spacing:-1px;color:var(--tone)}
+.score-party small{font-size:12px;color:#c6dbe8}
+.total-track{grid-column:1/-1;display:flex;height:8px;border-radius:10px;gap:3px;overflow:hidden}
+.total-track em{transition:width .32s cubic-bezier(.2,.8,.2,1);background:#4ad3a4}
+.total-track em:nth-child(2){background:#80acfc}.total-track em:last-child{background:#47cde1}
+.compareBar{display:flex;align-items:center;gap:12px;margin:10px 0}
+.national #pin,.national #unpinReset{font-size:13px;font-weight:600;padding:9px 12px}
+.national #pin{color:#125276;background:#ebf5fb;border-color:#c9e1ec}
+.national #pin[aria-pressed=true]{background:#164f71;color:#fff}
+.national #unpinReset{border-color:transparent;color:#5b7085}
+.change-note{display:flex;gap:12px;align-items:center;padding:10px 13px;background:#f2f7fa;border-radius:10px;line-height:1.5}
+.change-note b{white-space:nowrap;color:#135270;font-size:13px}.national .change-note p{margin:0;font-size:12px}
+.district-bar{display:grid;grid-template-columns:54px 1fr 62px 46px;align-items:center;gap:10px;margin:13px 0;font-size:13px}
+.district-bar>div{position:relative;background:#eaf0f5;border-radius:4px;height:9px}
+.district-bar em{background:var(--tone);height:100%;border-radius:4px;display:block;transform-origin:left}
+.national .district-bar i{height:17px;background:#132d44;position:absolute;width:2px;border-radius:2px;top:-4px}
+.district-bar strong,.district-bar small{text-align:right}.district-bar small,#focusLabel{font-size:12px;color:#5a7285}
+.national #openFocus{display:block;margin-top:12px;font-size:13px;font-weight:650;width:100%;color:#155876;border-color:#cbdfe9;background:#f3f8fa}
+#timeline{min-height:225px}#timeline svg{width:100%;display:block}
+#timeline text{font:12px "Segoe UI",system-ui;fill:#557085}
+.trend-key{display:flex;gap:20px;margin:12px 0 4px;font-size:13px}
+.trend-key span:first-child{--tone:#108762}.trend-key span:nth-child(2){--tone:#2766cc}.trend-key span:last-child{--tone:#8493a6}
+@media(min-width:1100px){.pres-race main{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}.pres-race main>*{grid-column:1/-1;min-width:0}.pres-race #trends{grid-column:1}.pres-race #history{grid-column:2}}
+@media(max-width:1000px){.national .dashboard{grid-template-columns:1fr}.national .atlas,.pres-race .atlas{grid-column:1;grid-row:2}.pres-race .atlas{grid-row:1}.national #taiwan{height:min(80vw,560px);min-height:0;flex:none}.national .box:not(.atlas){padding:17px}.national header nav{display:none}.national #nationalScore{padding:21px;gap:17px;grid-template-columns:1fr}.summary-lead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.score-party>div:first-child{padding-left:0;border:0}.score-party strong{font-size:32px}.national .heading h1{font-size:26px}.national .dashboard{margin-top:14px;gap:14px}}
+@media(max-width:600px){.national .heading h1{font-size:23px}.national .heading span{font-size:12px}.national header{gap:5px}.national #save{padding:8px;font-size:13px}.national .portal-switch a{font-size:13px}.national .portal-switch nav{gap:14px}.national main{padding-top:15px}.national .heading{position:relative;display:block}.national #status{position:absolute;top:5px;right:0;padding:3px 7px;font-size:11px}.national .heading h1{margin-bottom:5px}.national #nationalScore{margin-top:13px;padding:16px;gap:13px;border-radius:14px}.summary-lead{gap:3px;display:block}.summary-lead span{display:none}.national .summary-lead h2{font-size:20px;margin:0 0 3px}.national .summary-lead p{font-size:12px}.score-party>div{padding-left:9px}.score-party span{font-size:13px}.score-party strong{font-size:clamp(20px,6vw,28px)}.score-party small{font-size:10px;line-height:1.5;max-width:85px}.national .maphead{padding:10px 14px}.national .maphead b{font-size:15px}.national #legend{padding:10px 12px;font-size:12px}.national #taiwan{height:89vw}.national .atlas text{font-size:15px}.national .zoom{bottom:51px;right:6px}.national .zoom button{padding:4px 6px}.national .matrix{font-size:11px}.national .detail #focus{margin:10px 0}.district-bar{gap:6px;grid-template-columns:45px 1fr 54px 41px}.national .pool-entry{padding:10px}.national .pool-entry button{padding:7px 6px}.national .box:not(.atlas){padding:14px}.national #races{grid-template-columns:1fr}.national .bottom{margin-top:14px}.national #races button{font-size:12px;padding:10px 6px}.national .leg-only.pool-entry{flex-wrap:wrap}.national .chamber{width:160px}.national #sliders label{padding:7px 0}#comparison .matrix{gap:4px}}
+@media(max-width:380px){.national #status{position:static;display:inline-block;margin-top:6px}.national .heading h1{font-size:21px}.national .portal-switch small{display:none}.national header>a{min-width:0;font-size:16px}.national .score-party small{max-width:82px}}
+@media(prefers-reduced-motion:no-preference){.national main>.heading,#nationalScore,.national .dashboard>.box{animation:portal-rise .46s cubic-bezier(.2,.8,.25,1) both}.national .dashboard>.box{animation-delay:.08s}.total-track{animation:track-reveal .55s .12s both}.chamber circle{animation:seat-fade .35s ease both}}
+@keyframes portal-rise{from{opacity:0;transform:translateY(8px)}}
+@keyframes track-reveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes seat-fade{from{opacity:.3}}
+@media(prefers-reduced-motion:reduce){.national *{transition:none!important;animation:none!important}}
+.national-actions{display:flex;align-items:center;gap:16px}
+.national #poolJump{background:#103b55;color:white;padding:11px 18px;font-weight:650}
+.national #poolJump:hover{background:#13665f;transform:translateY(-1px)}
+@media(max-width:600px){.national #poolJump{padding:8px 12px;font-size:13px;margin-top:9px}.score-party small{max-width:none;white-space:nowrap;font-size:10px}.national .leg-race #status{top:6px}}
+@media(max-width:380px){.score-party small{white-space:normal;max-width:76px}.national header small{font-size:8px;letter-spacing:.8px}.national .national-actions{gap:6px}.national #poolJump{padding:7px;font-size:12px}}

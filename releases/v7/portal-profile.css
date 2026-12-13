@@ -44,3 +44,44 @@ html:has(#constituency[open]){overflow:hidden}
 @keyframes undim{to{opacity:0}}
 @media(max-width:600px){#constituency{width:100vw;margin:auto 0 0;border-radius:20px 20px 0 0}#constituency .scrollbody,#constituency .crest{padding:18px}#constituency .scrollbody{padding-bottom:calc(18px + env(safe-area-inset-bottom))}#constituency :is(.facts,.split) strong{font-size:17px}#constituency h2{font-size:20px}#constituency .facts>div+div{padding-left:8px}#constituency .winner{grid-template-columns:45px 1fr 1.5fr auto;font-size:13px}#constituency article{gap:7px}}
 @media(prefers-reduced-motion:reduce){#constituency::backdrop,#constituency.leaving::backdrop,#constituency *{animation:none!important;transition:none!important}}
+#constituency{width:min(592px,95vw);box-shadow:0 40px 110px #071b3855,0 5px 22px #061b3422}
+#constituency .crest{background:linear-gradient(120deg,#0d263d,#144769 74%,#136166)}
+#constituency .crest:before{animation:contour-rise 1s cubic-bezier(.18,.84,.3,1) both}
+#constituency .choices{flex:none;gap:24px}
+#constituency .choices button{transition:color .22s,border-color .22s}
+#constituency .choices button:last-child:nth-child(3)::before{content:'✦';color:#098475;margin-right:5px}
+#constituency .sheet:has(#office-pool){height:min(810px,92dvh)}
+#constituency .scrollbody{scrollbar-width:thin;scrollbar-color:#b7cbd7 transparent}
+#constituency .scrollbody:has(#office-pool){padding-top:16px}
+#office-pool .office-context,#office-pool .office-query,#office-pool .office-chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#office-pool .office-context{justify-content:space-between;font-size:16px}
+#office-pool .office-context span{color:#885624;background:#fff4df;border-radius:5px;padding:4px 7px;font-size:12px}
+#office-pool .office-query{margin:14px 0 10px}
+#office-pool .office-query :is(input,select){min-width:0;font:13px system-ui;border:1px solid #d9e2e9;background:white;border-radius:9px;padding:10px;color:#153954}
+#office-pool input{flex:1}
+#constituency #office-pool [data-kind]{padding:6px 10px;color:#405b71;background:#eff4f7;border:none;border-radius:7px;font-size:13px;transition:background .18s}
+#constituency #office-pool [data-kind][aria-pressed=true]{background:#133d59;color:white}
+#office-pool .office-count{font-size:12px;color:#677f91;margin:13px 0 6px}
+#office-pool .office-card{position:relative;border-top:1px solid #e8edf2;animation:body-enter .28s ease-out calc(var(--order)*35ms) both}
+#office-pool .office-card summary{padding:12px 42px 12px 0;display:flex;align-items:center;gap:12px;list-style:none;line-height:1.55}
+#office-pool .office-card summary::after{content:'⌄';margin-left:auto;color:#637c91}
+#office-pool .office-card details[open] summary::after{transform:rotate(180deg)}
+#office-pool .office-monogram{flex:none;width:38px;height:38px;border-radius:14px;background:color-mix(in srgb,var(--accent) 10%,white);color:var(--accent);display:grid;place-items:center;font-size:18px}
+#office-pool .office-card b{font-size:15px}
+#office-pool .office-bio{background:#f6f9fb;padding:12px 14px;margin:0 0 10px 48px;border-radius:10px;animation:body-enter .2s ease}
+#constituency [data-star]{position:absolute;right:0;top:14px;padding:0;border:0;color:#597087;background:transparent;font-size:24px;width:36px;height:36px}
+#constituency [data-star][aria-pressed=true]{color:#c27c0d;animation:star-click .32s both}
+#office-pool .office-method{margin-top:16px;font-size:13px}
+#office-pool .more-office{display:block;padding:9px 14px;background:#eff6fb;color:#174773;border:none;border-radius:8px;width:100%;margin:8px 0}
+@keyframes star-click{50%{transform:scale(1.3) rotate(10deg)}}
+@keyframes contour-rise{from{opacity:0;translate:32px 15px}}
+@media(max-width:600px){#constituency{width:100vw}#constituency .choices{padding:0 18px;gap:18px}#constituency .choices button{font-size:13px}#office-pool .office-chips{gap:4px}#constituency #office-pool [data-kind]{padding:6px;font-size:12px}#office-pool .office-bio{margin-left:0}}
+@media(prefers-reduced-motion:reduce){#constituency .crest:before{animation:none!important}}
+
+
+#office-pool .scope-choices{display:flex;gap:3px;padding:3px;background:#eaf0f5;border-radius:10px;margin-top:13px}
+#constituency #office-pool .scope-choices button{flex:1;font-size:13px;color:#607389;background:transparent;border:0;border-radius:8px;padding:6px 0}
+#constituency #office-pool .scope-choices button[aria-pressed=true]{color:#133d59;background:white;font-weight:700;box-shadow:0 1px 5px #3148601a}
+#constituency #office-pool .office-query{margin-top:9px}
+#constituency #seat-picker{font-size:12px;padding:6px}
+@media(max-width:410px){#constituency .district-name{margin-bottom:10px;gap:4px}#constituency h2{font-size:18px}#constituency #seat-picker{max-width:95px}}

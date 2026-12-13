@@ -1,22 +1,27 @@
-import {showProfile} from './portal-profile.mjs'
+import {flowPanel} from './portal-flow-panel.mjs?v=1213'
+import {comparison} from './portal-comparison.mjs'
+import {showProfile} from './portal-profile.mjs?v=1213'
 import {chamber,evidence} from './portal-evidence.mjs'
-import {project,rank} from './portal-engine.mjs'
+import {project,rank} from './portal-engine.mjs?v=1213'
 const $=id=>document.getElementById(id),leg=new URLSearchParams(location.search).get('race')==='legislature'
+document.body.classList.add(leg?'leg-race':'pres-race')
 const labels=['民進黨','國民黨','民眾黨','其他／無黨'],colors=['#108762','#2469cc','#18aabb','#788496']
 const fmt=x=>x.toFixed(2)+'%',margin=r=>r.margin.toFixed(2)+' 個百分點'
 const dot=i=>'<i style="background:'+colors[i]+'"></i>'+labels[i]
 const load=async path=>{const r=await fetch(path);if(!r.ok) throw Error(path);return r.json()}
 async function main(){
- const [data,geo]=await Promise.all([load('national-base.json'),load('vendor/counties.json')])
+ const [data,geo,surveys]=await Promise.all([load('national-base.json'),load('vendor/counties.json'),leg?null:load('transfer-evidence.json').catch(()=>null)])
  const counties=Object.keys(data.counties),weights=[1,1,1,1],party=[1,1,1,1]
  const base=project(data,leg,weights,party)
- let result,active='臺北市'
+ let withdrawals={},result,active='臺北市'
  $(leg?'legislature':'president').setAttribute('aria-current','page')
  evidence(leg,load,$('history')).catch(()=>{$('history').textContent='歷史驗證資料暫時無法載入'})
- document.title=$('title').textContent=leg?'2028 立法委員席次推演':'2028 總統選舉得票推演'
+ document.title=$('title').textContent=leg?'2028 立法委員席次推演':'2028 總統選舉推演'
+ $('poolJump').onclick=()=>showProfile(active,'legislature','',2,true)
+ const updatePres=leg?null:comparison(base,inspect,()=>$('reset').click())
  $('maptitle').textContent=leg?'區域立委 · 73 選區':'總統得票 · 22 縣市'
- $('hint').textContent='調整各黨相對票數增減，其他票數固定。百分比為票數變動幅度。'
- $('notes').textContent='簡單基線為沿用 2024 年得票。推演將每一選區各黨票數乘以設定倍率，再換算占比。差距為前兩名得票率之差。'+(leg?'沿用 2024 選區及參選結構，區域各取第一，平地與山地原住民各取前三。政黨票達 5% 後按最大餘數分配 34 席。地圖以縣市內區域席次最多者著色，平手標灰，競爭圖層顯示最接近的選區。':'依各縣市 2024 有效票數固定加權。三組以當年推薦政黨呈現。')+'離島插圖僅顯示各縣最大島嶼。pp 代表百分點。同票依原始順序顯示。此為條件推演，未估計勝率，無法反映新提名、選區調整或棄保效應。'
+ $('hint').textContent='先調整各黨相對票數。若未提名，民眾黨滑桿調整的是轉移前的票源。'
+ $('notes').textContent='簡單基線為沿用 2024 年得票。推演將每一選區各黨票數乘以設定倍率，再換算占比。差距為前兩名得票率之差。'+(leg?'以 2024 參選結構為起點，區域各取第一，平地與山地原住民各取前三。政黨票達 5% 後按最大餘數分配 34 席。地圖以縣市內區域席次最多者著色，平手標灰，競爭圖層顯示最接近的選區。':'先按各縣市 2024 有效票數換算，再將轉移後的有效票加總。')+'離島插圖僅顯示各縣最大島嶼。pp 代表百分點。同票依原始順序顯示。民眾黨未提名時，依選定情境轉票，暫列未明、未投有效票及無對應人選的票數不進入分母。同類有多人時按調整前票數比例分配。原無民眾黨候選人的選區不重分。票流預設藍綠均分，僅供敏感度分析，不代表民調或預測。各項票數四捨五入。'
  $('county').innerHTML=counties.map(n=>'<option>'+n+'</option>').join('')
  $('county').onchange=e=>select(e.target.value)
  $('sort').onchange=$('layer').onchange=render
@@ -25,22 +30,24 @@ async function main(){
   labels.slice(0,3).forEach((n,i)=>{
    const el=document.createElement('label')
    el.innerHTML=dot(i)+'<input type="range" aria-label="'+title+n+'" min="-50" max="50" value="0" style="accent-color:'+colors[i]+'"><output>0%</output>'
-   el.querySelector('input').oninput=e=>{let x=Number(e.target.value);values[i]=1+x/100;el.lastChild.textContent=(x>0?'+':'')+x+'%';render()}
+   el.querySelector('input').oninput=e=>{let x=Number(e.target.value);values[i]=1+x/100;el.lastChild.textContent=(x>0?'+':'')+x+'%';scheduleRender()}
    $('sliders').append(el)
   })
  }
  sliders(leg?'區域與原住民票':'總統票',weights)
  if(leg)sliders('不分區政黨票',party)
- $('reset').onclick=()=>{weights.fill(1);party.fill(1);document.querySelectorAll('input').forEach(x=>{x.value=0;x.nextElementSibling.textContent='0%'});render()}
+ const flow=flowPanel($('voteFlow'),data,leg,scheduleRender,surveys)
+ $('reset').onclick=()=>{flow.reset();weights.fill(1);party.fill(1);$('sliders').querySelectorAll('input').forEach(x=>{x.value=0;x.nextElementSibling.textContent='0%'});render()}
  $('save').onclick=()=>{
-  const url=URL.createObjectURL(new Blob([JSON.stringify({scope:'2028 scenario only',baseYear:2024,leg,weights,party,result},null,2)],{type:'application/json'}))
+  render()
+  const url=URL.createObjectURL(new Blob([JSON.stringify({scope:'2028 scenario only',baseYear:2024,leg,weights,party,withdrawals,result},null,2)],{type:'application/json'}))
   const a=document.createElement('a');a.href=url;a.download=leg?'legislative-scenario.json':'presidential-scenario.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)
  }
  const fs=topojson.feature(geo,geo.objects.map).features,off=['連江縣','金門縣','澎湖縣']
  const svg=d3.select('#taiwan'),g=svg.append('g')
  const zoom=d3.zoom().scaleExtent([1,6]).translateExtent([[0,0],[590,520]]).filter(e=>e.type!=='wheel').on('zoom',e=>g.attr('transform',e.transform))
  svg.call(zoom)
- document.querySelectorAll('.zoom button').forEach((b,i)=>b.onclick=()=>svg.transition().duration(200).call(i===2?zoom.transform:zoom.scaleBy,[1.4,1/1.4,d3.zoomIdentity][i]))
+ document.querySelectorAll('.zoom button').forEach((b,i)=>b.onclick=()=>svg.transition().duration(matchMedia('(prefers-reduced-motion: reduce)').matches?0:200).call(i===2?zoom.transform:zoom.scaleBy,[1.4,1/1.4,d3.zoomIdentity][i]))
  const mainland=fs.filter(f=>!off.includes(f.properties.name))
  const pathFor=(features,extent)=>d3.geoPath(d3.geoMercator().fitExtent(extent,{type:'FeatureCollection',features}))
  const path=pathFor(mainland,[[125,12],[505,505]])
@@ -52,6 +59,17 @@ async function main(){
    ?{type:'Polygon',coordinates:[...f.geometry.coordinates].sort((a,b)=>d3.geoArea({type:'Polygon',coordinates:b})-d3.geoArea({type:'Polygon',coordinates:a}))[0]}:f
   const p=k<0?path:pathFor([{type:"Feature",geometry:shape.geometry||shape}],[[24,y+7],[90,y+60]])
   const a=g.append('path').datum(n).attr('d',p(shape)).attr('tabindex',0).attr('role','button').attr('aria-label',n).on('click',()=>inspect(n)).on('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();inspect(n)}})
+  const bubble=$('mapBubble')
+  a.on('pointermove',event=>{
+   if(!result||event.pointerType==='touch')return
+   const area=$('map').getBoundingClientRect()
+   const rows=result.rows.filter(r=>r.county===n).sort((a,b)=>a.margin-b.margin)
+   const r=rows[0]
+   bubble.textContent=(leg?'最接近 · '+r.name:n)+' · '+labels[r.win]+'領先 '+r.margin.toFixed(2)+' 點'
+   bubble.hidden=false
+   bubble.style.left=Math.max(8,Math.min(event.clientX-area.left+12,area.width-bubble.offsetWidth-8))+'px'
+   bubble.style.top=Math.max(5,event.clientY-area.top-46)+'px'
+  }).on('pointerleave',()=>{bubble.hidden=true})
   a.append('title')
   if(k>=0||anchors[n]){
    const [x,t]=k>=0?[57,y+78]:anchors[n]
@@ -59,27 +77,48 @@ async function main(){
    g.append('text').attr('x',x).attr('y',t).text(n).on('click',()=>inspect(n))
   }
  }
- function inspect(n,district){select(n);showProfile(n,leg?'legislature':'president',district)}
+ function inspect(n,district){$('mapBubble').hidden=true;select(n);showProfile(n,leg?'legislature':'president',district)}
  function select(n){active=n;$('county').value=n;render()}
+ let frame
+ function scheduleRender(){
+  cancelAnimationFrame(frame)
+  frame=requestAnimationFrame(render)
+ }
  function render(){
-  result=project(data,leg,weights,party)
-  const {score,rows,totals,list,native,partyPct}=result,[first,second]=rank(score)
-  $('status').textContent=[...weights,...party].every(x=>x===1)?'2024 基準':'自訂情境'
-  $('scores').innerHTML=score.map((x,i)=>{
+  withdrawals=flow.config()
+  const switched=Object.keys(withdrawals).length>0
+  result=project(data,leg,weights,party,withdrawals)
+  $('localFlow').replaceChildren()
+  flow.draw(result,active,switched?project(data,leg,weights,party):null)
+  document.body.classList.toggle('flow-on',switched)
+  document.body.classList.toggle('no-pres-ticket',!!withdrawals.president)
+  const {score,rows,totals,list,native,partyPct}=result,[first]=rank(score)
+  $('status').textContent=switched?'票流情境':[...weights,...party].every(x=>x===1)?'2024 基準':'自訂情境'
+  if(leg)$('scores').innerHTML=score.map((x,i)=>{
    let d=x-base.score[i]
    return '<article>'+dot(i)+'<strong style="color:'+colors[i]+'">'+(leg?x+' 席':fmt(x))+'</strong><small>較基準 '+(d>0?'+':'')+(leg?d+' 席':d.toFixed(2)+' 個百分點')+'</small></article>'
   }).join('')
-  $('band').innerHTML=score.map((x,i)=>'<span style="background:'+colors[i]+';width:'+x*100/(leg?113:100)+'%"></span>').join('')
-  $('caption').textContent=leg?'共 113 席 · 過半 57 席 · '+(score[first]>=57?labels[first]+'過半':'無單一政黨過半'):labels[first]+'與'+labels[second]+'相差 '+(score[first]-score[second]).toFixed(2)+' 個百分點'
+  if(leg)$('band').innerHTML=score.map((x,i)=>'<span style="background:'+colors[i]+';width:'+x*100/(leg?113:100)+'%"></span>').join('')
+  if(leg)$('caption').textContent='共 113 席 · 過半 57 席 · '+(score[first]>=57?labels[first]+'過半':'無單一政黨過半')
   const heat=$('layer').selectedIndex
-  $('legend').innerHTML=heat?'差距　<i style="background:#df6539"></i>不足 5　<i style="background:#efb854"></i>5–10　<i style="background:#7b9eb4"></i>10 以上（百分點）':labels.slice(0,leg?4:3).map((_,i)=>dot(i)).join('　')+(leg?'／平手':'')
+  $('legend').innerHTML=heat?'差距　<i style="background:#df6539"></i>不足 5　<i style="background:#efb854"></i>5–10　<i style="background:#7b9eb4"></i>10 以上（百分點）':labels.slice(0,leg?4:withdrawals.president?2:3).map((_,i)=>dot(i)).join('　')+(leg?'／平手':'')
   const byCounty=n=>rows.filter(r=>r.county===n).sort((a,b)=>a.margin-b.margin)
   g.selectAll('path').each(function(n){
    const rs=byCounty(n),m=rs[0].margin,counts=labels.map((_,i)=>rs.filter(r=>r.win===i).length),[a,b]=rank(counts)
    d3.select(this).classed('chosen',n===active).attr('fill',heat?(m<5?'#df6539':m<10?'#efb854':'#7b9eb4'):colors[counts[a]===counts[b]?3:a]).select('title').text(n+' · '+rs[0].name+' '+margin(rs[0]))
   })
   const local=byCounty(active)
-  $('focus').innerHTML=leg?local.map(r=>'<div class="line">'+r.name+'<b>'+dot(r.win)+'</b>'+r.margin.toFixed(2)+' pp</div>').join(''):rank(local[0].pct).map(i=>'<div class="line">'+dot(i)+'<span><em style="width:'+local[0].pct[i]+'%;background:'+colors[i]+'"></em></span><b>'+fmt(local[0].pct[i])+'</b></div>').join('')
+  if(leg){
+   const order=[...local].sort((a,b)=>a.name.localeCompare(b.name,'zh-Hant',{numeric:true}))
+   $('focus').replaceChildren(...order.map(r=>{
+    const b=document.createElement('button')
+    b.className='pool-seat'
+    b.innerHTML='<span>'+r.name+'</span><strong>'+dot(r.win)+'</strong><small>'+r.margin.toFixed(2)+' 點　›</small>'
+    b.onclick=()=>inspect(active,r.name)
+    return b
+   }))
+   $('browsePool').onclick=()=>showProfile(active,'legislature',order[0].name,2)
+  }else updatePres(result,active)
   if(leg)$('caption').innerHTML+=chamber(score,colors)+'<div class="matrix"><b>政黨</b><b>區域</b><b>原民</b><b>不分區</b><b>政黨票</b>'+labels.map((n,i)=>'<span>'+n+'</span><span>'+totals[i]+'</span><span>'+native[i]+'</span><span>'+list[i]+'</span><span>'+fmt(i<3?partyPct[i]:partyPct.slice(3).reduce((x,y)=>x+y,0))+'</span>').join('')+'</div>'
   $('races').replaceChildren(...[...rows].sort((a,b)=>(a.margin-b.margin)*($('sort').selectedIndex?-1:1)).map(r=>{
    const b=document.createElement('button')
