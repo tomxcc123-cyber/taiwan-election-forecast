@@ -1,0 +1,240 @@
+{
+  "version": "2026-12-13",
+  "scope": "historical_presidential_scenarios_only",
+  "studies": [
+    {
+      "id": "tpof",
+      "title": "台灣民意基金會 · 2023/02",
+      "period": "2023/02/13–14",
+      "n": 1072,
+      "design": "市話調查，三人競選中支持柯文哲者，改問侯賴對決。見 PDF 第 22、43 頁。",
+      "green": 19.1,
+      "blue": 69.2,
+      "unresolved": 11.7,
+      "note": "未決定 4.5% 與不知道 7.2% 分開記錄，合計 11.7%。",
+      "breakdown": [
+        4.5,
+        7.2
+      ],
+      "url": "https://www.tpof.org/wp-content/uploads/2023/02/2023%E5%B9%B42%E6%9C%88%E8%A8%98%E8%80%85%E6%9C%83%E6%9B%B8%E9%9D%A2%E5%A0%B1%E5%91%8A.pdf#page=22",
+      "kind": "withdrawal"
+    },
+    {
+      "id": "udn",
+      "title": "聯合報 · 2023/04",
+      "period": "2023/04/23–26",
+      "n": 1143,
+      "design": "市話與手機調查，三人競選中的柯文哲支持者，改問侯賴對決。",
+      "green": 28,
+      "blue": 51,
+      "unresolved": 21,
+      "note": "報導未細分其餘 21%，以 100% 扣除兩人比例計算。",
+      "url": "https://paper.udn.com/udnpaper/PID0001/384768/web/",
+      "kind": "withdrawal"
+    },
+    {
+      "id": "rank",
+      "title": "偏好排序 · 2023/12",
+      "period": "2023/12/01–11",
+      "n": 1213,
+      "design": "菜市場政治學刊載的網路配額調查。以柯文哲為第一順位者的第二順位。高齡樣本偏少，未含澎金馬。",
+      "green": 42.41,
+      "blue": 57.59,
+      "unresolved": 0,
+      "note": "強制排序未提供棄投選項。2024/08/29 選後發表，僅供研究。",
+      "url": "https://whogovernstw.org/2024/08/29/nickchang2/",
+      "kind": "rank"
+    },
+    {
+      "id": "strategic",
+      "title": "聯合報 · 2023/12",
+      "period": "2023/12/13–17",
+      "n": 1250,
+      "design": "僅限可能策略性轉投的柯文哲支持者。",
+      "green": 24,
+      "blue": 49,
+      "unresolved": 27,
+      "note": "其餘 27% 為差額。此子群無法代表全體柯支持者，僅供對照。",
+      "url": "https://paper.udn.com/udnpaper/PID0001/390644/web/",
+      "kind": "subset"
+    }
+  ],
+  "alliance": {
+    "title": "聯合報",
+    "period": "2023/09/22–25",
+    "n": 1082,
+    "url": "https://paper.udn.com/udnpaper/PID0001/388601/web/",
+    "cases": [
+      {
+        "gouRuns": false,
+        "alliance": 47,
+        "lai": 32,
+        "gou": 0,
+        "undecided": 21
+      },
+      {
+        "gouRuns": true,
+        "alliance": 36,
+        "lai": 28,
+        "gou": 12,
+        "undecided": 24
+      }
+    ]
+  },
+  "regional": {
+    "title": "TVBS",
+    "period": "2023/05/17–18",
+    "n": 1444,
+    "url": "https://cc.tvbs.com.tw/portal/file/poll_center/2023/20230519/70224c5f35aab7eab5c9cda1b0f32021.pdf",
+    "fields": {
+      "three": [
+        "lai",
+        "hou",
+        "ko",
+        "undecided"
+      ],
+      "two": [
+        "lai",
+        "hou",
+        "undecided"
+      ]
+    },
+    "rows": [
+      {
+        "name": "全國",
+        "counties": [],
+        "three": [
+          27,
+          30,
+          23,
+          20
+        ],
+        "two": [
+          37,
+          48,
+          16
+        ]
+      },
+      {
+        "name": "北北基",
+        "counties": [
+          "臺北市",
+          "新北市",
+          "基隆市"
+        ],
+        "three": [
+          28,
+          31,
+          24,
+          16
+        ],
+        "two": [
+          39,
+          48,
+          13
+        ]
+      },
+      {
+        "name": "桃竹苗",
+        "counties": [
+          "桃園市",
+          "新竹市",
+          "新竹縣",
+          "苗栗縣"
+        ],
+        "three": [
+          25,
+          35,
+          23,
+          17
+        ],
+        "two": [
+          35,
+          52,
+          13
+        ]
+      },
+      {
+        "name": "中彰投",
+        "counties": [
+          "臺中市",
+          "彰化縣",
+          "南投縣"
+        ],
+        "three": [
+          20,
+          29,
+          24,
+          26
+        ],
+        "two": [
+          29,
+          51,
+          20
+        ]
+      },
+      {
+        "name": "雲嘉南",
+        "counties": [
+          "雲林縣",
+          "嘉義市",
+          "嘉義縣",
+          "臺南市"
+        ],
+        "three": [
+          30,
+          28,
+          23,
+          20
+        ],
+        "two": [
+          41,
+          46,
+          13
+        ]
+      },
+      {
+        "name": "高屏澎",
+        "counties": [
+          "高雄市",
+          "屏東縣",
+          "澎湖縣"
+        ],
+        "three": [
+          38,
+          20,
+          21,
+          20
+        ],
+        "two": [
+          45,
+          39,
+          16
+        ]
+      }
+    ]
+  },
+  "teds": [
+    {
+      "title": "D00257 · 選前電訪",
+      "period": "2023/12/22–2024/01/12",
+      "fields": "Q1 戶籍縣市、Q21a–c 好感度、Q22 投票意向。Q24 最不希望當選者無法直接當成第二選擇。",
+      "url": "https://srda.sinica.edu.tw/search/metadata/detail/D00257",
+      "pdf": "https://srda.sinica.edu.tw/file/3f9946d6-faa4-43fb-915e-f8139536df9a"
+    },
+    {
+      "title": "D00257 · 選後追訪",
+      "period": "2024/01/17–22",
+      "fields": "Q1 受訪者縣市及選區（訪員填寫）、Q4 實際投票、Q4a/b 原先偏好。須核對追訪配對、流失及權重。",
+      "url": "https://srda.sinica.edu.tw/search/metadata/detail/D00257",
+      "pdf": "https://srda.sinica.edu.tw/file/d11846d0-5ac9-4f41-a9e5-9183c0f08947"
+    },
+    {
+      "title": "D00260 · 選後面訪",
+      "period": "2024/01/15–05/31",
+      "fields": "獨立樣本 I2 實際投票、I2d/d1 原先偏好、Q18a/b 居住地相關跳題。另行分析。",
+      "url": "https://srda.sinica.edu.tw/search/metadata/detail/D00260",
+      "pdf": "https://srda.sinica.edu.tw/file/411a84f5-c25a-49c3-8c1f-872645fbf89d"
+    }
+  ]
+}

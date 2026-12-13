@@ -27,13 +27,13 @@ jobs:
           import hashlib, json, pathlib
           root = pathlib.Path("releases/v7")
           manifest = root / "review-manifest.json"
-          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == "7a979cd5c5a7f4633d07afdac22c7269e3333f12c2f57712ccb93cc408893b22"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == "bdc7aa1245ab1cc9be0eeb3ddc50d74193ddce6a7a1768d19db12769e18404f6"
           m = json.loads(manifest.read_bytes())
-          assert m["git_sha"] == "b948ae3c1e79ab6683c5b88decaa09694f5d33f6"
+          assert m["git_sha"] == "725a26d81fa3ab9828d58c54aa75dbc90ba7a7cc"
           assert m["election_lifecycle"] == "completed" and not m["dirty_worktree"]
           assert (m["results_counties"], m["historical_snapshots"]) == (22, 75)
           files = m["sha256"]
-          assert len(files) == 224 and "index.html" in files
+          assert len(files) == 233 and "index.html" in files
           assert {"portal-national.html", "national-base.json", "portal-view.mjs"} <= set(files)
           read = lambda n: json.loads((root / n).read_bytes())
           past = read("forecast-history.json")["snapshots"]
@@ -49,6 +49,13 @@ jobs:
           assert len(profiles) == 22 and sum(len(x["legislature"]) for x in profiles.values()) == 73
           registered = [c for p in profiles.values() for c in p["local"][-1]["candidates"]]
           assert len(registered) == 81 and sum(bool(c[4]) for c in registered) == 58
+          surveys = read("transfer-evidence.json")
+          assert surveys["scope"] == "historical_presidential_scenarios_only"
+          assert len(surveys["teds"]) == 3 and len(surveys["regional"]["rows"]) == 6
+          assert [s["kind"] for s in surveys["studies"]] == ["withdrawal", "withdrawal", "rank", "subset"]
+          for s in surveys["studies"]:
+              assert abs(sum(s[k] for k in ("green","blue","unresolved")) - 100) < 1e-8
+          assert len(read("office-pool.json")["records"]) == 1189
           assert not any(p.is_symlink() for p in root.rglob("*"))
           assert {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()} == set(files) | {manifest.name}
           for name, digest in files.items():
