@@ -1,0 +1,1 @@
+document.querySelector('.election-selector select').onchange=e=>location.assign(e.target.value)

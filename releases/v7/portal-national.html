@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2028 選舉推演｜台灣選舉預測</title><link rel="icon" href="data:,"><link rel="stylesheet" href="portal-ui.css">
+<script defer src="vendor/d3.min.js"></script><script defer src="vendor/topojson.min.js"></script><script type="module" src="portal-view.mjs"></script></head>
+<body class="national">
+<header><a href="index.html"><i></i>台灣選舉預測<small>TAIWAN ELECTION FORECAST</small></a><nav><a href="#map">選情地圖</a><a href="#ranking">競爭排序</a><a href="#method">模型方法</a><a id="audit" href="#history">歷史驗證 ↗</a></nav><button id="save">下載推演</button></header>
+<div class="portal-switch"><nav aria-label="選舉類型"><a href="index.html">地方選舉 <small>2026</small></a><a id="president" href="?race=president">總統選舉 <small>2028</small></a><a id="legislature" href="?race=legislature">立委選舉 <small>2028</small></a></nav><div><a href="post-election-audit.html">選後核驗</a><a href="post-election-map.html">結果 GIS</a><a href="research-v7.html">研究中心</a></div></div>
+<main>
+<section class="heading"><div><h1 id="title">載入選舉資料中…</h1><span>研究情境 · 以 2024 中選會票數為基準，未納入 2028 候選人及即時民調</span></div><b id="status"></b></section>
+<div class="dashboard">
+<section class="box summary"><div id="scores" aria-live="polite"></div><div id="band"></div><div id="caption"></div></section>
+<section class="box atlas" id="map"><div class="maphead"><b id="maptitle"></b><select id="layer" aria-label="切換圖層"><option>領先政黨</option><option>競爭程度</option></select></div>
+<svg id="taiwan" viewBox="0 0 590 520" aria-label="台灣縣市互動地圖"></svg>
+<div id="legend"></div><div class="zoom"><button aria-label="放大">＋</button><button aria-label="縮小">−</button><button aria-label="復位">◎</button></div></section>
+<section class="box controls"><div class="row"><h2>情境推演</h2><button id="reset">重設</button></div><p id="hint"></p><div id="sliders"></div></section>
+<section class="box detail"><div class="row"><h2>縣市焦點</h2><select id="county" aria-label="選擇縣市"></select></div><div id="focus"></div></section>
+</div>
+<section class="box bottom" id="history"></section>
+<section class="box bottom" id="ranking"><div class="row"><h2>競爭排序</h2><select id="sort" aria-label="排序"><option>差距由小到大</option><option>差距由大到小</option></select></div><div id="races"></div></section>
+<section class="box bottom" id="method"><h2>模型方法與限制</h2><p id="notes"></p><a href="national-base.json">查看 2024 基準資料 ↗</a></section>
+</main></body></html>
