@@ -1,0 +1,46 @@
+#constituency{position:fixed;inset:0;margin:auto;padding:0;width:min(548px,94vw);max-width:none;max-height:94dvh;border:0;border-radius:22px;background:#fff;color:#183047;box-shadow:0 28px 100px #061b346b;font:14px/1.5 system-ui,"Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums;overflow:hidden}
+#constituency::backdrop{background:#071a336b;backdrop-filter:blur(5px);animation:dimmer .3s ease both}
+#constituency.leaving::backdrop{animation:undim .21s ease both}
+html:has(#constituency[open]){overflow:hidden}
+#constituency *{box-sizing:border-box}
+#constituency .sheet{max-height:92dvh;display:flex;flex-direction:column}
+#constituency .crest{position:relative;isolation:isolate;overflow:hidden;color:#fff;padding:24px 28px;background:linear-gradient(120deg,#11283f,#194972);flex:none}
+#constituency .crest:before{content:"";position:absolute;inset:-95% -28% -105% 45%;background:repeating-radial-gradient(ellipse at center,transparent 0 10px,#78d5e932 11px,transparent 12px);transform:rotate(-28deg) scaleY(.64);z-index:-1}
+#constituency .eyebrow{font:600 12px/1.6 system-ui;letter-spacing:1.4px;color:#a6e1e4}
+#constituency button,#constituency select{cursor:pointer;font:inherit;min-height:0}
+#constituency [data-dismiss]{display:grid;place-items:center;position:absolute;right:18px;top:16px;width:35px;height:35px;border-radius:50%;background:#ffffff12;border:1px solid #ffffff38;color:white;font:23px/1 system-ui;padding:0}
+#constituency [data-dismiss]:hover{background:#ffffff3d}
+#constituency .district-name{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 17px}
+#constituency h2{font-size:26px;line-height:1.4;color:white;margin:0}
+#constituency #seat-picker{max-width:200px;background:#153953;color:white;border:1px solid #7193ad;font-size:13px;padding:5px;border-radius:7px}
+#constituency :is(.facts,.split){display:grid;grid-template-columns:repeat(3,1fr)}
+#constituency .facts>div+div{border-left:1px solid #ffffff36;padding-left:16px}
+#constituency small{font:12px/1.55 system-ui;color:#5a7084}
+#constituency .facts small{color:#bdd4e5}
+#constituency :is(.facts,.split) strong{font-size:21px;display:block;line-height:1.4;color:inherit}
+#constituency .choices{display:flex;border-bottom:1px solid #dde7ef;padding:0 26px;gap:26px}
+#constituency [data-tab]{background:none;padding:14px 0;border:0;border-radius:0;border-bottom:3px solid transparent;font-weight:700;color:#637689}
+#constituency [aria-pressed=true]{color:#145ab2;border-color:#246cd4}
+#constituency .scrollbody{padding:18px 28px 22px;overflow:auto;overscroll-behavior:contain;animation:body-enter .32s ease-out both}
+#constituency .area,#constituency aside{background:#f1f6fa;padding:11px 14px;border-radius:10px;color:#39566d;margin-bottom:18px;font-size:13px}
+#constituency summary{cursor:pointer;font-weight:650}
+#constituency h3{color:#1c354c;font-size:15px;letter-spacing:.4px;margin:0 0 11px}
+#constituency .segments{display:flex;height:12px;gap:1px;border-radius:6px;overflow:hidden;transform-origin:left;animation:grow-in .52s .1s cubic-bezier(.18,.86,.22,1) both}
+#constituency .segments i{border-radius:0;height:100%;display:block;margin:0}
+#constituency .split{margin:9px 0 22px}
+#constituency .winner{display:grid;grid-template-columns:56px 1fr 1.5fr auto;align-items:center;padding:9px 0;border-top:1px solid #e5ebf1;animation:body-enter .38s both}
+#constituency .winner:nth-of-type(even){animation-delay:.08s}
+#constituency time{color:#63778d;font-size:13px}
+#constituency p{font-size:12px;color:#627487;margin:10px 0 0;line-height:1.65}
+#constituency a{color:#1559ad;text-decoration:underline}
+#constituency article{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;border-top:1px solid #e5ebf1;padding:13px 0}
+#constituency article strong{text-align:right;font-size:16px}
+#constituency article strong small{display:block}
+#constituency article p{margin:2px 0}
+#constituency .badge{display:grid;place-items:center;color:var(--party);background:color-mix(in srgb,var(--party) 10%,white);width:40px;height:40px;border-radius:50%;font-weight:700}
+@keyframes grow-in{from{transform:scaleX(0)}}
+@keyframes body-enter{from{opacity:0;transform:translateY(9px)}}
+@keyframes dimmer{from{opacity:0}}
+@keyframes undim{to{opacity:0}}
+@media(max-width:600px){#constituency{width:100vw;margin:auto 0 0;border-radius:20px 20px 0 0}#constituency .scrollbody,#constituency .crest{padding:18px}#constituency .scrollbody{padding-bottom:calc(18px + env(safe-area-inset-bottom))}#constituency :is(.facts,.split) strong{font-size:17px}#constituency h2{font-size:20px}#constituency .facts>div+div{padding-left:8px}#constituency .winner{grid-template-columns:45px 1fr 1.5fr auto;font-size:13px}#constituency article{gap:7px}}
+@media(prefers-reduced-motion:reduce){#constituency::backdrop,#constituency.leaving::backdrop,#constituency *{animation:none!important;transition:none!important}}

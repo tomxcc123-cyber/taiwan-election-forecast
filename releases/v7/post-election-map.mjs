@@ -1,3 +1,4 @@
+import {showProfile} from './portal-profile.mjs'
 import {observedGeography,LAYERS,formatValue,normalize} from './post-election-map-core.mjs';
 const $=id=>document.getElementById(id), d3=window.d3;
 const node=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
@@ -16,7 +17,7 @@ function draw(){
   const projection=d3.geoMercator().fitExtent([[22,18],[460,682]],{type:'FeatureCollection',features:mainland});
   function drawPaths(g,fs,proj){
     const p=g.selectAll('path.county').data(fs).join('path').attr('class','county').attr('d',d3.geoPath(proj)).attr('tabindex',0).attr('role','button').attr('aria-label',f=>f.properties.name);
-    p.on('click',(event,f)=>select(f.properties.name)).on('keydown',(event,f)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();select(f.properties.name)}});
+    p.on('click',(event,f)=>{select(f.properties.name);showProfile(f.properties.name)}).on('keydown',(event,f)=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();select(f.properties.name);showProfile(f.properties.name)}});
     p.append('title');return p;
   }
   drawPaths(zoomGroup,mainland,projection);

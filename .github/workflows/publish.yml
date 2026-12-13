@@ -27,13 +27,13 @@ jobs:
           import hashlib, json, pathlib
           root = pathlib.Path("releases/v7")
           manifest = root / "review-manifest.json"
-          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == "bcf9832bd1758f5ec7d6e234ac479c2446ea653061fdafc431275a90b9181321"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == "7a979cd5c5a7f4633d07afdac22c7269e3333f12c2f57712ccb93cc408893b22"
           m = json.loads(manifest.read_bytes())
-          assert m["git_sha"] == "a5d8149e96211fe5fe1aa975f744eb59ab880be6"
+          assert m["git_sha"] == "b948ae3c1e79ab6683c5b88decaa09694f5d33f6"
           assert m["election_lifecycle"] == "completed" and not m["dirty_worktree"]
           assert (m["results_counties"], m["historical_snapshots"]) == (22, 75)
           files = m["sha256"]
-          assert len(files) == 221 and "index.html" in files
+          assert len(files) == 224 and "index.html" in files
           assert {"portal-national.html", "national-base.json", "portal-view.mjs"} <= set(files)
           read = lambda n: json.loads((root / n).read_bytes())
           past = read("forecast-history.json")["snapshots"]
@@ -45,6 +45,10 @@ jobs:
               return {(r["name"], c["candidate_id"]): (c["mean"], c["probability"]) for r in races for c in r["candidates"]}
           assert compact(model["counties"]) == compact(past[-1]["counties"])
           assert len(read("national-base.json")["districts"]) == 73
+          profiles = read("district-profiles.json")
+          assert len(profiles) == 22 and sum(len(x["legislature"]) for x in profiles.values()) == 73
+          registered = [c for p in profiles.values() for c in p["local"][-1]["candidates"]]
+          assert len(registered) == 81 and sum(bool(c[4]) for c in registered) == 58
           assert not any(p.is_symlink() for p in root.rglob("*"))
           assert {p.relative_to(root).as_posix() for p in root.rglob("*") if p.is_file()} == set(files) | {manifest.name}
           for name, digest in files.items():
