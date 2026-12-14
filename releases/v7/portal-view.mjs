@@ -17,7 +17,8 @@ async function main(){
  let withdrawals={},result,active='臺北市'
  let gis
  evidence(leg,load,$('history')).catch(()=>{$('history').textContent='歷史驗證資料暫時無法載入'})
- document.title=$('title').textContent=leg?'2028 立法委員席次推演':'2028 總統選舉推演'
+ document.title='曙光'
+ $('title').textContent=leg?'2028 立法委員席次推演':'2028 總統選舉推演'
  $('poolJump').onclick=()=>showProfile(active,'legislature','',2,true)
  const updatePres=leg?null:comparison(base,inspect,()=>$('reset').click())
  $('maptitle').textContent=leg?'區域立委 · 73 選區':'總統得票 · 22 縣市'

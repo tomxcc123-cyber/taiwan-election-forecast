@@ -27,13 +27,13 @@ jobs:
           import hashlib, json, pathlib
           root = pathlib.Path("releases/v7")
           manifest = root / "review-manifest.json"
-          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == "4f9935af3561a99d7c47fd016a519f4db3075d3fbd63695d8b689d89a9c6a895"
+          assert hashlib.sha256(manifest.read_bytes()).hexdigest() == "d01699526fd0623b5c47253c4c2227fb8f891bc490e01f54adbd6073c7706b80"
           m = json.loads(manifest.read_bytes())
-          assert m["git_sha"] == "ca65190fc3e6715e29cc94d91dbd37817f6e2c70"
+          assert m["git_sha"] == "352a6af9ec516b800f49a8bd7cf8c0ca5f8be2fe"
           assert m["election_lifecycle"] == "completed" and not m["dirty_worktree"]
           assert (m["results_counties"], m["historical_snapshots"]) == (22, 75)
           files = m["sha256"]
-          assert len(files) == 239 and "index.html" in files
+          assert len(files) == 240 and "index.html" in files
           assert {"portal-national.html", "national-base.json", "portal-view.mjs"} <= set(files)
           read = lambda n: json.loads((root / n).read_bytes())
           past = read("forecast-history.json")["snapshots"]
@@ -52,6 +52,10 @@ jobs:
           assert not {"transfer-evidence.json", "portal-surveys.mjs"}.intersection(files)
           assert {"portal-town-votes.mjs", "town-seats-2024.json", "portal-ballot-analysis.mjs"} <= set(files)
           assert all("switchElection" in (root/n).read_text() for n in ("index.html", "portal-national.html"))
+          assert "portal-eos.svg" in files
+          for page in ("index.html", "portal-national.html"):
+              markup = (root / page).read_text()
+              assert "<title>曙光</title>" in markup and 'property="og:title" content="曙光"' in markup
           results = read("town-results-2024.json")
           towns = results["towns"]
           assert int(results["year"]) == 2024 and len(towns) == 22 and sum(map(len, towns.values())) == 368

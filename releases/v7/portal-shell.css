@@ -62,3 +62,10 @@ body:not(.national):has(#raceDrawer) .topbar #share,.national header #save{backg
 body.national header>a small{white-space:nowrap}
 @media(max-width:960px){body.national header>a small{display:none}body.national header>a{display:flex;align-items:center}body.national header i{margin:0 10px 0 0}}
 @media(prefers-reduced-motion:no-preference){body .portal-switch #switchElection svg{transition:transform .32s var(--portal-ease)}body .portal-switch #switchElection[aria-expanded=true] svg{transform:rotate(-90deg)}}
+
+body:not(.national):has(#raceDrawer) .topbar .brand-mark,body.national header>a i{
+ width:36px;height:36px;flex:0 0 36px;background:url("portal-eos.svg") center/contain no-repeat;
+ transform:none;border-radius:0;box-shadow:none
+}
+body.national header>a,.topbar .brand-copy strong{letter-spacing:.14em}
+body.national header>a small,.topbar .brand-copy small{letter-spacing:.32em}

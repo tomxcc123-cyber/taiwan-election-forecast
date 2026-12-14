@@ -42,7 +42,7 @@ function methodsPage(){return head('模型與資料說明','公開哪些是資�
 function render(){
   document.querySelectorAll('[data-view]').forEach(a=>a.setAttribute('aria-current',a.dataset.view===view?'page':'false'));
   $('#page').innerHTML=({overview,counties:countiesPage,polls:pollsPage,scenario:scenarioPage,validation:validationPage,methods:methodsPage}[view])();
-  document.title=`${{overview:'總覽',counties:'縣市',polls:'民調',scenario:'情境',validation:'驗證',methods:'方法'}[view]} | 台灣選舉觀測`;
+  document.title=`${{overview:'總覽',counties:'縣市',polls:'民調',scenario:'情境',validation:'驗證',methods:'方法'}[view]} | 曙光`;
   renderMap();
 }
 function selectCounty(name){state.county=name;writeRoute();if(view==='counties'){$('#countyDetail').innerHTML=`<h2>${esc(name)}</h2>${intervalRows(current())}`;$('#historyPanel').innerHTML=historyPanel();$('#registrationSlot').innerHTML=registrationPanel(data.registration_roster,state.county);}else{if($('#mapCounty'))$('#mapCounty').value=name;if($('#inspector'))$('#inspector').innerHTML=inspector();renderMap();}}

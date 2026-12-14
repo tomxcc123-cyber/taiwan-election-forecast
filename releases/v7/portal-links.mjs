@@ -10,7 +10,7 @@ const bar=document.querySelector('.portal-switch')
 const drawer=document.createElement('dialog')
 drawer.id='raceDrawer'
 drawer.setAttribute('aria-labelledby','drawerTitle')
-drawer.innerHTML=`<div class="drawer-body"><div class="drawer-caption"><div><small>TAIWAN ELECTION FORECAST</small><h2 id="drawerTitle">切換選舉</h2></div><button type="button" aria-label="關閉選舉選單" autofocus>×</button></div>
+drawer.innerHTML=`<div class="drawer-body"><div class="drawer-caption"><div><small>曙光</small><h2 id="drawerTitle">切換選舉</h2></div><button type="button" aria-label="關閉選舉選單" autofocus>×</button></div>
  <nav aria-label="選舉類型">${types.map(([key,name,cycle,desc,href,path])=>`<a id="${key}" href="${href}" ${current===key?'aria-current="page"':''}>
  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg><span><b>${name} <em>${cycle}</em></b><small>${desc}</small></span><strong>${current===key?'目前':'›'}</strong></a>`).join('')}</nav>
  <div class="drawer-more"><b>資料與研究</b>${bar.querySelector('div').innerHTML}</div></div>`
