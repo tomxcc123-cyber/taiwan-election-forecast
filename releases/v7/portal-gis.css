@@ -1,0 +1,74 @@
+#map [hidden]{display:none!important}
+#map{overflow:hidden;position:relative}
+#geoTools,#geoTools>div{display:flex;align-items:center;gap:6px}
+#geoTools{justify-content:space-between;padding:9px 14px;flex-wrap:wrap;background:#f6fafc;border-bottom:1px solid #d5e2eb}
+#geoTools :is(button,select),#geoInfo button{font-size:13px;font-weight:600;padding:6px 10px}
+#geoTools [aria-pressed=true]{background:#123953;color:white}
+#geoStage{position:relative;isolation:isolate;flex:1;min-height:clamp(490px,60vh,660px);max-height:770px;overflow:hidden}
+#countyMap{position:absolute;inset:0}
+#countyMap .maplibregl-ctrl button{border:0;border-radius:3px;background:transparent;padding:0}
+#countyMap .maplibregl-ctrl button:hover{background:#e1ebf3}
+#countyMap .maplibregl-ctrl-group{padding:3px;border-radius:10px;box-shadow:0 2px 12px #143b5621}
+#countyMap .gis-map-label{color:#15324b;font:700 12px/1.2 system-ui;padding:3px 4px;border:none;background:transparent;border-radius:6px;white-space:nowrap;text-shadow:0 1px 2px white,0 -1px 2px white,1px 0 2px white,-1px 0 2px white;transition:opacity .24s,background .24s}
+#countyMap .gis-town-label{font-size:11px;background:#ffffffbc;border:1px solid #c1d2dc}
+#countyMap .gis-map-label:is(:hover,.is-selected){background:#112f47;color:white;text-shadow:none}
+#countyMap .is-scale-hidden,#countyMap .is-town-hidden{display:none}
+#countyMap[data-geographic-level=town] .county-path,#countyMap[data-geographic-level=village] .county-path{display:none}
+#countyMap .maplibregl-popup{pointer-events:none;z-index:5}
+#countyMap .maplibregl-popup-content{border-radius:11px;box-shadow:0 5px 18px #0f25362b;padding:11px}
+.gis-tooltip{display:grid;gap:3px;font-size:13px}
+.gis-tooltip small{color:#4d697e}
+#geoScale{position:absolute;bottom:10px;right:12px;font:600 11px/1.6 system-ui;background:#ffffffe0;padding:3px 8px;border-radius:10px;pointer-events:none}
+#gisInsets{position:absolute;top:13px;left:13px;display:grid;gap:6px}
+#gisInsets .gis-inset{font-size:11px;font-weight:600;display:grid;width:74px;gap:2px;padding:6px;background:#ffffffde;border-color:#afcbd7}
+#gisInsets .is-selected{border-color:#a75d00;box-shadow:0 0 0 1px #ecb344}
+#gisInsets svg{width:100%;height:33px}
+#gisInsets .gis-inset path{stroke:#38556e;stroke-width:.5;filter:none}
+#geoInfo{padding:13px 17px;background:#f7fafc;border-block:1px solid #d5e2eb;font-size:13px;line-height:1.6}
+#geoInfo p{margin:3px 0;color:#506780;font-size:12px}
+#geoInfo button{margin:5px 5px 3px 0;border-left:4px solid var(--seat);font-size:12px}
+#geoInfo small{display:block;color:#607b8c;font-size:10px;text-align:right}
+#map #legend{margin-top:auto}
+@media(max-width:650px){
+ #geoTools{gap:3px;padding:7px}
+ #geoTools :is(button,select){padding:7px 6px;font-size:12px}
+ #geoStage{flex:none;min-height:0;height:clamp(405px,112vw,525px)}
+ #gisInsets{top:8px;left:8px}
+ #gisInsets .gis-inset{width:52px;padding:4px}
+ #gisInsets svg{height:23px}
+ #geoInfo{padding:10px}
+ #map .maphead{gap:4px;flex-wrap:wrap;padding:12px}
+ #map .maphead b{font-size:15px}
+ #countyMap .gis-map-label{font-size:11px}
+}
+
+#countyMap .label-overlap:not(:focus-visible):not(.is-selected){opacity:0!important;pointer-events:none!important}
+#countyMap .gis-map-label:focus-visible{z-index:3;background:white;color:#102c43}
+@media(prefers-reduced-motion:reduce){#countyMap .gis-map-label{transition:none}}
+
+#countyMap .gis-town-label small{display:block;font:650 10px/1.4 system-ui;font-variant-numeric:tabular-nums}
+#townPanel{background:white;padding:14px 18px;font-variant-numeric:tabular-nums;border-top:1px solid #d7e5ea}
+.town-head,.town-vote{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.town-head strong,.town-head small{display:block}
+.town-head strong{color:#0d4357;font-size:15px}
+.town-head small,#townBreakdown p{color:#526b7c;font-size:12px;line-height:1.7;margin-top:4px}
+#townPicker{font-size:13px;max-width:100%;background:#f3f8fb}
+#townBreakdown section{margin-top:12px}
+.town-sub{color:#315471;font-size:13px;padding:6px 10px;background:#f1f6fa;border-radius:6px;font-weight:650}
+.town-vote{display:grid;grid-template-columns:minmax(68px,1fr) 1.4fr auto 68px;position:relative;font-size:13px;padding:9px 2px;margin-top:3px;overflow-wrap:anywhere}
+.town-vote:before,.town-vote:after{content:'';height:4px;bottom:0;position:absolute;left:0;border-radius:3px}
+.town-vote:before{width:100%;background:#eef3f6}
+.town-vote:after{width:var(--rate);background:var(--party)}
+.town-vote span:first-child,.town-vote span:last-child{font-weight:700}
+.town-vote span:nth-child(2),.town-vote span:nth-child(3){font-size:12px;color:#52687a}
+.town-vote span:nth-child(n+3){text-align:right;white-space:nowrap}
+@media(max-width:560px){
+ #townPanel{padding:12px}
+ .town-vote{grid-template-columns:minmax(0,1fr) auto 55px;gap:0 6px}
+ .town-vote span:nth-child(2){grid-row:2;grid-column:1/-1}
+ .town-vote span:nth-child(3){grid-column:2;grid-row:1}
+}
+@media(prefers-reduced-motion:no-preference){.town-vote:after{animation:town-grow .43s var(--portal-ease);transform-origin:left}}
+@keyframes town-grow{from{transform:scaleX(0)}}
+#townYear{position:absolute;top:12px;left:50%;transform:translateX(-50%);padding:6px 11px;border-radius:18px;background:#102e45ed;box-shadow:0 2px 8px #08294021;color:#fff;font:600 12px system-ui;white-space:nowrap;pointer-events:none}
+@media(max-width:480px){#townYear{top:9px;font-size:11px;padding:5px 8px}}

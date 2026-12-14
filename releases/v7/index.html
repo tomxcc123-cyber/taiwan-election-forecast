@@ -35,8 +35,8 @@
   <script type="module" src="motion-v3.mjs?v=20260912-56"></script>
   <script type="module" src="motion-v4.mjs?v=20260912-56"></script>
   <link rel="stylesheet" href="portal-ui.css">
-  <script type="module" src="portal-links.mjs"></script>
-</head>
+
+<link rel="stylesheet" href="portal-shell.css"><script type="module" src="portal-links.mjs?v=1214"></script></head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
   <header class="topbar">
@@ -52,10 +52,9 @@
       <a href="?view=validation" data-view="validation">模型驗證</a>
       <a href="?view=methods" data-view="methods">方法</a>
     </nav>
-    <label class="election-selector"><span class="offscreen">選擇選舉</span><select aria-label="選擇選舉"><option value="index.html">2026 縣市長選舉</option><option value="portal-national.html?race=president">2028 總統選舉</option><option value="portal-national.html?race=legislature">2028 立委選舉</option></select></label>
-    <button id="share" class="share-control">分享</button>
+      <button id="share" class="share-control">分享</button>
   </header>
-  <div class="portal-switch"><nav aria-label="選舉類型"><a aria-current="page" href="index.html">地方選舉 <small>2026</small></a><a href="portal-national.html?race=president">總統選舉 <small>2028</small></a><a href="portal-national.html?race=legislature">立委選舉 <small>2028</small></a></nav><div><a href="post-election-audit.html">選後核驗</a><a href="post-election-map.html">結果 GIS</a><a href="research-v7.html">研究中心</a></div></div>
+  <div class="portal-switch"><button id="switchElection" type="button" aria-controls="raceDrawer" aria-haspopup="dialog" aria-expanded="false" title="切換選舉"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h13M3 19h18"/></svg><span>切換選舉</span><small></small></button><div><a href="post-election-audit.html">選後核驗</a><a href="post-election-map.html">結果 GIS</a><a href="research-v7.html">研究中心</a></div></div>
   <div class="release-strip" role="note" data-command-center="true"><strong>2026 縣市長｜選前存檔</strong><span>11/17 15:53 選前資料復現 · 22 縣市得票率與勝率已比對原快照 · 完整指紋不同 · 勝率未校準</span><a href="MODEL_CARD_V5_PUBLIC_BETA.md">方法與限制</a></div>
   <main id="main" tabindex="-1">
     <div id="loading" role="status">正在讀取選前預測存檔、GIS 與民調資料…</div>

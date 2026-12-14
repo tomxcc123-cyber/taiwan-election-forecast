@@ -1,0 +1,64 @@
+:root{--portal-ease:cubic-bezier(.18,.86,.22,1);--portal-exit:cubic-bezier(.5,0,.85,.6)}
+body:has(#raceDrawer[open]){overflow:hidden}
+body .portal-switch{justify-content:space-between;min-height:50px;gap:10px;background:#102c43;padding-inline:max(3%,calc(50% - 704px));position:relative;z-index:3;color:white}
+body .portal-switch #switchElection{display:flex;align-items:center;gap:10px;cursor:pointer;border:none;background:transparent;color:white;padding:9px 10px;margin:0 0 0 -10px;line-height:1.4;font:650 15px system-ui;border-radius:9px}
+#switchElection svg{width:20px;stroke:#83dece;stroke-width:1.8;stroke-linecap:round;fill:none}
+#switchElection small{color:#9be1d6;font:650 13px system-ui;letter-spacing:1px}
+#switchElection:after{content:"";border:solid #b8d3e5;border-width:0 1.5px 1.5px 0;width:6px;height:6px;transform:rotate(45deg);margin:-4px 3px 0}
+body .portal-switch #switchElection:hover{background:#ffffff18}
+.portal-switch a{color:#c5d7e5}
+#raceDrawer{box-sizing:border-box;position:fixed;inset:0 auto 0 0;width:min(395px,94vw);height:100dvh;max-width:100vw;max-height:100dvh;margin:0;padding:0;border:0;border-radius:0 24px 24px 0;color:#102c43;background:#f7fafc;box-shadow:0 20px 84px #071f3740;font:14px/1.5 system-ui,"Microsoft JhengHei",sans-serif;overflow:auto}
+#raceDrawer:not([open]){display:none}
+#raceDrawer::backdrop{background:#071d37a6;backdrop-filter:blur(5px)}
+#raceDrawer *{box-sizing:border-box}
+#raceDrawer .drawer-body{min-height:100%;padding-bottom:30px}
+#raceDrawer .drawer-caption{background:radial-gradient(ellipse at top right,#236567,transparent 85%),#102c43;color:white;display:flex;align-items:center;justify-content:space-between;padding:40px 24px 30px}
+#raceDrawer .drawer-caption small{font-size:10px;letter-spacing:1.7px;color:#b8e5e2}
+#raceDrawer h2{font:700 26px/1.35 system-ui;color:white;margin:5px 0 0}
+#raceDrawer button{padding:0;background:#ffffff14;color:white;width:38px;height:38px;font:25px/1 system-ui;border:1px solid #ffffff52;border-radius:50%;cursor:pointer}
+#raceDrawer nav{padding:22px 16px;display:grid;gap:10px}
+#raceDrawer a{color:inherit;text-decoration:none;display:flex;align-items:center;gap:13px;padding:19px 14px;font-size:14px;border-radius:14px;transition:background .2s,border-color .2s}
+#raceDrawer nav a{background:white;border:1px solid #dce5ec}
+#raceDrawer nav a[aria-current]{background:#e4f5f1;border-color:#77bdb0;color:#075b55}
+#raceDrawer a:hover{background:#e4eef6;border-color:#91adc4}
+#raceDrawer svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round;width:28px}
+#raceDrawer b{font-size:17px;display:block}
+#raceDrawer em{font:600 12px system-ui;opacity:.8}
+#raceDrawer nav small{display:block;color:#50687c;font-size:12px;margin:4px 0 0}
+#raceDrawer strong{margin-left:auto;font-size:21px}
+#raceDrawer [aria-current] strong{font-size:12px}
+#raceDrawer .drawer-more{border-top:1px solid #dce5ec;padding:21px 16px 0;margin:0 10px}
+#raceDrawer .drawer-more b{font-size:12px;color:#5c7289;margin:0 12px 8px}
+#raceDrawer .drawer-more a{padding:10px 12px}
+#raceDrawer .drawer-more a:after{content:"↗";margin-left:auto}
+@keyframes drawer-in{from{transform:translateX(-100%)}}
+@keyframes drawer-out{to{transform:translateX(-100%)}}
+@keyframes portal-arrive{from{opacity:0;transform:translateY(10px)}}
+@keyframes portal-shade{from{opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+ #raceDrawer[open]{animation:drawer-in .43s var(--portal-ease)}
+ #raceDrawer[open]::backdrop{animation:portal-shade .26s}
+ #raceDrawer[open].departing{animation:drawer-out .21s var(--portal-exit) forwards}
+ #raceDrawer[open].departing::backdrop{animation:portal-shade .21s reverse forwards}
+ #raceDrawer:not(.departing) nav a{animation:portal-arrive .4s var(--portal-ease) backwards}
+ #raceDrawer nav a:nth-child(2){animation-delay:45ms}
+ #raceDrawer nav a:nth-child(3){animation-delay:90ms}
+ body.national main>.heading,body.national #nationalScore,body.national .dashboard>.box,body:not(.national) #page> :first-child{animation:portal-arrive .43s var(--portal-ease) backwards}
+}
+@media(prefers-reduced-motion:reduce){#raceDrawer *,body .portal-switch *{transition:none!important}}
+@media(max-width:950px){body .portal-switch{min-height:46px;padding-inline:16px}body .portal-switch>div{display:flex;gap:0}body .portal-switch>div>a:not(:last-child){display:none}}
+
+body:not(.national):has(#raceDrawer) .topbar .brand-mark,.national header>a i{width:19px;height:34px;transform:rotate(9deg);border-radius:72% 29% 63% 36%;background:#2468d5;box-shadow:inset -4px -5px 0 #174caa}
+body:not(.national):has(#raceDrawer) .topbar .brand-mark::after,body:not(.national):has(#raceDrawer) .topbar .brand-mark::before{display:none}
+body:has(#raceDrawer){background-color:#f3f6f8}
+body:not(.national):has(#raceDrawer) .topbar #share,.national header #save{background:#13354c;color:white;border:1px solid #13354c;padding:9px 14px;border-radius:10px;font:600 13px system-ui}
+@media(max-width:960px){
+ body.national header{display:flex;flex-wrap:wrap;gap:3px;padding:8px 12px 0}
+ body.national header nav{display:flex;order:3;align-items:center;gap:20px;justify-content:start;flex:0 0 100%;height:41px;overflow-x:auto;white-space:nowrap}
+ body.national header nav a{font:600 12px system-ui}
+ body.national header>a{min-width:0;font-size:16px}
+ body.national header #save{padding:8px 9px;font-size:12px}
+}
+body.national header>a small{white-space:nowrap}
+@media(max-width:960px){body.national header>a small{display:none}body.national header>a{display:flex;align-items:center}body.national header i{margin:0 10px 0 0}}
+@media(prefers-reduced-motion:no-preference){body .portal-switch #switchElection svg{transition:transform .32s var(--portal-ease)}body .portal-switch #switchElection[aria-expanded=true] svg{transform:rotate(-90deg)}}
