@@ -242,6 +242,11 @@ function toFeatureCollection(topology, results, rawCounties, baselineResults, mo
   const features = collection.features.map((feature, index) => {
     const name = normalize(feature.properties?.name);
     const race = resultByName.get(name);
+    // National scenarios supply complete render properties without local forecast metrics.
+    if (!race && overrides[name]) return {
+      ...feature, id: feature.properties.id || index,
+      properties: {...feature.properties, name, ...overrides[name]},
+    };
     if (!race) return {...feature, id: feature.properties?.id || index};
     const metrics = mapMetrics(race, rawByName.get(name), baseByName.get(name), Number(deltas?.[name] || 0));
     const override = overrides?.[name];
@@ -304,12 +309,14 @@ function toTownFeatureCollection(topology, history = {}) {
         properties: {
           ...feature.properties,
           name,
-          fill: COLORS[winner] || COLORS.IND,
+          fill: record?.mapFill || COLORS[winner] || COLORS.IND,
           party: winner,
           hasResult: Boolean(record),
+          context: record?.context || '',
+          resultLabel: record?.resultLabel || '',
           margin: Number(record?.margin || 0),
-          elevation: record ? 220 + Math.round(Number(record.margin || 0) * 92) : 0,
-          value: record ? `2022 ${winner} +${Number(record.margin || 0).toFixed(1)}` : '行政邊界 · 此年份無鄉鎮結果',
+          elevation: record?.context ? 0 : record ? 220 + Math.round(Number(record.margin || 0) * 92) : 0,
+          value: record?.context || (record ? `2022 ${winner} +${Number(record.margin || 0).toFixed(1)}` : '行政邊界 · 此年份無鄉鎮結果'),
           validVotes: Number(record?.valid_votes || 0),
         },
       };
@@ -345,7 +352,7 @@ function tooltipNode(properties) {
   const value = document.createElement('span');
   value.textContent = properties.value;
   const meta = document.createElement('small');
-  meta.textContent = `Evidence ${properties.evidence} · 點擊進入地區檔案`;
+  meta.textContent = properties.hint || `Evidence ${properties.evidence} · 點擊進入地區檔案`;
   node.append(title, value, meta);
   return node;
 }
@@ -370,7 +377,7 @@ function townTooltipNode(properties) {
   const value = document.createElement('span');
   value.textContent = properties.value;
   const meta = document.createElement('small');
-  meta.textContent = properties.validVotes ? `有效票 ${Number(properties.validVotes).toLocaleString('zh-TW')} · 點擊查看` : '邊界可下鑽 · 不推算缺失年份';
+  meta.textContent = properties.resultLabel ? '2024 實績 · 點選查看各候選人' : properties.context ? '依 2024 選區範圍對照' : properties.validVotes ? `有效票 ${Number(properties.validVotes).toLocaleString('zh-TW')} · 點擊查看` : '邊界可下鑽 · 不推算缺失年份';
   node.append(title, value, meta);
   return node;
 }
@@ -490,6 +497,22 @@ function renderOffshoreInsets(features, onSelect) {
   }
 }
 
+// Keep the selected place visible first. Hidden labels leave polygons clickable.
+function separateMapLabels(map) {
+  const detailed = map.getZoom() >= TOWN_LEVEL_ZOOM;
+  const markers = detailed ? activeTownMarkers : activeMarkers;
+  const taken = [];
+  const priority = marker => marker.getElement().classList.contains('is-selected') ? 1 : 0;
+  const width = detailed ? 49 : 37;
+  for (const marker of [...markers].sort((a, b) => priority(b) - priority(a))) {
+    const element = marker.getElement();
+    const point = map.project(marker.getLngLat());
+    const overlap = taken.some(p => Math.abs(p.x - point.x) < width && Math.abs(p.y - point.y) < (detailed ? 37 : 21));
+    element.classList.toggle('label-overlap', overlap);
+    if (!overlap) taken.push(point);
+  }
+}
+
 function syncGeographicLevel(map) {
   const zoom = map.getZoom();
   map.getContainer().dataset.mapZoom = zoom.toFixed(2);
@@ -551,7 +574,7 @@ function addLabels(map, features, onSelect) {
 function selectTownFeature(map, feature, lngLat) {
   const name = normalize(feature.properties?.name);
   if (!name) return;
-  if (activeGeography?.town === name && map.getZoom() >= VILLAGE_LEVEL_ZOOM - 0.5) {
+  if (!map.getContainer().hasAttribute('data-national') && activeGeography?.town === name && map.getZoom() >= VILLAGE_LEVEL_ZOOM - 0.5) {
     drillAtPoint(map, {lngLat});
     return;
   }
@@ -590,7 +613,12 @@ function addTownLabels(map, features) {
     element.className = 'gis-map-label gis-town-label';
     element.dataset.town = feature.properties.name;
     element.textContent = feature.properties.name;
-    element.setAttribute('aria-label', `查看${activeSelected}${feature.properties.name}歷史結果`);
+    if (feature.properties.resultLabel) {
+      const rate = document.createElement('small');
+      rate.textContent = feature.properties.resultLabel;
+      element.append(rate);
+    }
+    element.setAttribute('aria-label', `查看${activeSelected}${feature.properties.name}${feature.properties.context || '歷史結果'}`);
     element.addEventListener('click', event => {
       event.stopPropagation();
       const [lng, lat] = window.d3.geoCentroid(feature);
@@ -604,20 +632,19 @@ function addTownLabels(map, features) {
 
 function townFillOpacity(mode) {
   const resultOpacity = mode === 'baseline' ? [0.8, 0.68] : [0.48, 0.34];
-  return ['case', ['boolean', ['get', 'hasResult'], false],
-    ['interpolate', ['linear'], ['zoom'], 6.7, 0, 7.2, resultOpacity[0], 10.5, resultOpacity[1]],
-    ['interpolate', ['linear'], ['zoom'], 6.7, 0, 7.2, 0.045, 10.5, 0.02],
+  // MapLibre permits a single top-level zoom interpolation per paint expression.
+  const opacity = (filled, outline) => ['case', ['boolean', ['get', 'hasResult'], false], filled, outline];
+  return ['interpolate', ['linear'], ['zoom'],
+    6.7, 0, 7.2, opacity(resultOpacity[0], 0.045), 10.5, opacity(resultOpacity[1], 0.02),
   ];
 }
 
-async function addTownVectors(map, element, url, history, mode) {
+async function addTownVectors(map, element, url, history, mode, load = activeTownLoad, prepared = null) {
   if (!url) return;
   element.dataset.townVectorReady = 'false';
   try {
-    const response = await fetch(url, {cache: 'force-cache'});
-    if (!response.ok) throw new Error('鄉鎮向量資料無法讀取');
-    const geojson = toTownFeatureCollection(await response.json(), history);
-    if (map !== activeMap) return;
+    const geojson = prepared || await loadTowns(url, history);
+    if (map !== activeMap || load !== activeTownLoad) return;
     map.addSource('town-vectors', {type: 'geojson', data: geojson, promoteId: 'id'});
     map.addLayer({
       id: 'town-fill',
@@ -702,6 +729,23 @@ async function addTownVectors(map, element, url, history, mode) {
   }
 }
 
+export function clearTownContext() {
+  activeTownLoad += 1;
+  activeMap?.getSource('town-vectors')?.setData({type:'FeatureCollection',features:[]});
+  activeTownMarkers.forEach(marker => marker.remove());
+  activeTownMarkers = [];
+  if (activeMap) {
+    activeMap.getContainer().dataset.townVectorReady = 'false';
+    activeMap.getContainer().dataset.townVectorCount = '0';
+  }
+}
+
+async function loadTowns(url, history) {
+  const response = await fetch(url, {cache: 'force-cache'});
+  if (!response.ok) throw new Error('鄉鎮向量資料無法讀取');
+  return toTownFeatureCollection(await response.json(), history);
+}
+
 export async function updateElectionTownLayer(url, history = {}, mode = 'context') {
   const map = activeMap;
   const element = map?.getContainer();
@@ -709,18 +753,16 @@ export async function updateElectionTownLayer(url, history = {}, mode = 'context
   const load = ++activeTownLoad;
   element.dataset.townVectorReady = 'false';
   try {
-    const response = await fetch(url, {cache: 'force-cache'});
-    if (!response.ok) throw new Error('鄉鎮向量資料無法讀取');
-    const geojson = toTownFeatureCollection(await response.json(), history);
+    const geojson = await loadTowns(url, history);
     if (map !== activeMap || load !== activeTownLoad) return false;
     const source = map.getSource('town-vectors');
     if (!source) {
-      await addTownVectors(map, element, url, history, mode);
-      return true;
+      await addTownVectors(map, element, url, history, mode, load, geojson);
+      return map === activeMap && load === activeTownLoad && element.dataset.townVectorReady === 'true';
     }
     source.setData(geojson);
     if (map.getLayer('town-fill')) map.setPaintProperty('town-fill', 'fill-opacity', townFillOpacity(mode));
-    if (map.getLayer('town-selected')) map.setFilter('town-selected', ['==', ['get', 'name'], '']);
+    if (map.getLayer('town-selected')) map.setFilter('town-selected', ['==', ['get', 'name'], activeGeography?.town || '']);
     addTownLabels(map, geojson.features);
     element.dataset.townVectorCount = String(geojson.features.length);
     element.dataset.townVectorReady = 'true';
@@ -760,7 +802,7 @@ export function focusElectionCounty(name, animate = true) {
     syncTerrain(activeMap, 9.1);
     activeMap.fitBounds(bounds, {
     padding: {top: 86, right: 72, bottom: 86, left: 72},
-    maxZoom: 9.45,
+    maxZoom: activeMap.getContainer().hasAttribute('data-national') ? 11 : 9.45,
     ...perspectiveCamera(9.1),
     duration: animate ? cameraDuration(1120) : 0,
     easing: cameraEase,
@@ -896,7 +938,7 @@ export function drawElectionMap(element, topology, results, rawCounties, baselin
   map.on('error', () => {});
   map.once('load', async () => {
     addOfficialBasemap(map, basemap);
-    addTerrainModel(map, element);
+    if (basemap !== 'simple' || !element.hasAttribute('data-national')) addTerrainModel(map, element);
     map.addSource('counties', {type: 'geojson', data: geojson, promoteId: 'id'});
     map.addLayer({
       id: 'county-shadow',
@@ -1041,6 +1083,10 @@ export function drawElectionMap(element, topology, results, rawCounties, baselin
     syncGeographicLevel(map);
     revealLoadedOfficialLayers(map, element, basemap);
   });
+  if (element.hasAttribute('data-national')) {
+    map.on('moveend', () => separateMapLabels(map));
+    map.on('idle', () => separateMapLabels(map));
+  }
   map.on('zoom', () => syncGeographicLevel(map));
   map.on('zoomend', () => syncTerrain(map));
   map.on('movestart', () => {
@@ -1061,6 +1107,10 @@ export function drawElectionMap(element, topology, results, rawCounties, baselin
   map.on('mousemove', 'county-fill', event => {
     const feature = event.features?.[0];
     if (!feature) return;
+    if (map.getLayer('town-fill') && map.queryRenderedFeatures(event.point, {layers:['town-fill']}).length) {
+      popup.remove();
+      return;
+    }
     if (hoveredId !== null) map.setFeatureState({source: 'counties', id: hoveredId}, {hover: false});
     hoveredId = feature.id;
     map.setFeatureState({source: 'counties', id: hoveredId}, {hover: true});
@@ -1082,7 +1132,8 @@ export function drawElectionMap(element, topology, results, rawCounties, baselin
       onSelect(name);
       return;
     }
-    drillAtPoint(map, event);
+    if (element.hasAttribute('data-national')) onSelect(name);
+    else drillAtPoint(map, event);
   });
   return map;
 }
