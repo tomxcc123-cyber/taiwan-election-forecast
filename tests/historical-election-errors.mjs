@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {historicalErrors} from '../scripts/historical-election-errors.mjs';
+const read=n=>JSON.parse(readFileSync(new URL('../data/'+n,import.meta.url),'utf8'));
+const a=read('forecast-history.json'),o=read('cec-2026-observed.json'),r=read('cec-2026-roster-audit.json'),p=read('polls.json'),saved=read('cec-2026-historical-errors.json');
+const actual=historicalErrors(a,o,r,p);
+assert.deepEqual(actual,saved);
+assert.equal(actual.summary.counties,22);assert.equal(actual.summary.candidates,81);assert.equal(actual.summary.top_matches,18);assert.equal(actual.summary.poll_ids_matched,28);
+const corrupt=structuredClone(o);corrupt.counties[0].candidates[0].votes++;assert.throws(()=>historicalErrors(a,corrupt,r,p));
+const missing=structuredClone(r);missing.snapshot.fingerprint='missing';assert.throws(()=>historicalErrors(a,o,missing,p));
+console.log('Historical error report independently recomputed from pinned archive');

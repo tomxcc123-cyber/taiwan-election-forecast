@@ -1,0 +1,727 @@
+{
+  "schema_version": 1,
+  "election": "2026-local",
+  "year": 2026,
+  "office": "local_executive",
+  "county": "新北市",
+  "county_code": "65000",
+  "level": "district",
+  "verification": "official_table_reconciled_to_county",
+  "source": {
+    "url": "https://web.cec.gov.tw/api/file/26d9e38c-3ef8-4fda-bafb-7b6860d2ccc0.pdf",
+    "title": "縣表2-1 115年新北市市長選舉候選人在各鄉(鎮、市、區)得票數一覽表",
+    "pages": [
+      1,
+      2
+    ],
+    "method": "manual transcription checked against PDF images and county sums"
+  },
+  "boundary": {
+    "file": "vendor/towns/towns-65000.json",
+    "status": "name_match_only_boundary_vintage_unverified"
+  },
+  "totals": {
+    "valid_votes": 2188018,
+    "invalid_votes": 20638,
+    "ballots_cast": 2208656,
+    "electorate": 3434625
+  },
+  "records": [
+    {
+      "district": "石門區",
+      "geometry_id": "65000220",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 2655
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 55
+        },
+        {
+          "name": "李四川",
+          "votes": 2962
+        }
+      ],
+      "valid_votes": 5672,
+      "invalid_votes": 77,
+      "ballots_cast": 5749,
+      "electorate": 8881,
+      "reported_turnout": 64.73
+    },
+    {
+      "district": "三芝區",
+      "geometry_id": "65000210",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 5184
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 75
+        },
+        {
+          "name": "李四川",
+          "votes": 6380
+        }
+      ],
+      "valid_votes": 11639,
+      "invalid_votes": 153,
+      "ballots_cast": 11792,
+      "electorate": 19622,
+      "reported_turnout": 60.1
+    },
+    {
+      "district": "淡水區",
+      "geometry_id": "65000100",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 50779
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 512
+        },
+        {
+          "name": "李四川",
+          "votes": 59757
+        }
+      ],
+      "valid_votes": 111048,
+      "invalid_votes": 913,
+      "ballots_cast": 111961,
+      "electorate": 181062,
+      "reported_turnout": 61.84
+    },
+    {
+      "district": "八里區",
+      "geometry_id": "65000230",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 10878
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 130
+        },
+        {
+          "name": "李四川",
+          "votes": 11683
+        }
+      ],
+      "valid_votes": 22691,
+      "invalid_votes": 195,
+      "ballots_cast": 22886,
+      "electorate": 37553,
+      "reported_turnout": 60.94
+    },
+    {
+      "district": "林口區",
+      "geometry_id": "65000170",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 31869
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 279
+        },
+        {
+          "name": "李四川",
+          "votes": 34825
+        }
+      ],
+      "valid_votes": 66973,
+      "invalid_votes": 544,
+      "ballots_cast": 67517,
+      "electorate": 108561,
+      "reported_turnout": 62.19
+    },
+    {
+      "district": "五股區",
+      "geometry_id": "65000150",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 25401
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 313
+        },
+        {
+          "name": "李四川",
+          "votes": 23724
+        }
+      ],
+      "valid_votes": 49438,
+      "invalid_votes": 580,
+      "ballots_cast": 50018,
+      "electorate": 81056,
+      "reported_turnout": 61.71
+    },
+    {
+      "district": "泰山區",
+      "geometry_id": "65000160",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 20623
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 208
+        },
+        {
+          "name": "李四川",
+          "votes": 20451
+        }
+      ],
+      "valid_votes": 41282,
+      "invalid_votes": 322,
+      "ballots_cast": 41604,
+      "electorate": 65442,
+      "reported_turnout": 63.57
+    },
+    {
+      "district": "新莊區",
+      "geometry_id": "65000050",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 116770
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 1389
+        },
+        {
+          "name": "李四川",
+          "votes": 104943
+        }
+      ],
+      "valid_votes": 223102,
+      "invalid_votes": 2204,
+      "ballots_cast": 225306,
+      "electorate": 348451,
+      "reported_turnout": 64.66
+    },
+    {
+      "district": "蘆洲區",
+      "geometry_id": "65000140",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 57543
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 582
+        },
+        {
+          "name": "李四川",
+          "votes": 45094
+        }
+      ],
+      "valid_votes": 103219,
+      "invalid_votes": 1058,
+      "ballots_cast": 104277,
+      "electorate": 164763,
+      "reported_turnout": 63.29
+    },
+    {
+      "district": "三重區",
+      "geometry_id": "65000020",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 114040
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 1330
+        },
+        {
+          "name": "李四川",
+          "votes": 95525
+        }
+      ],
+      "valid_votes": 210895,
+      "invalid_votes": 2248,
+      "ballots_cast": 213143,
+      "electorate": 329038,
+      "reported_turnout": 64.78
+    },
+    {
+      "district": "板橋區",
+      "geometry_id": "65000010",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 152057
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 1591
+        },
+        {
+          "name": "李四川",
+          "votes": 148015
+        }
+      ],
+      "valid_votes": 301663,
+      "invalid_votes": 2608,
+      "ballots_cast": 304271,
+      "electorate": 460142,
+      "reported_turnout": 66.13
+    },
+    {
+      "district": "中和區",
+      "geometry_id": "65000030",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 97849
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 1195
+        },
+        {
+          "name": "李四川",
+          "votes": 131581
+        }
+      ],
+      "valid_votes": 230625,
+      "invalid_votes": 2147,
+      "ballots_cast": 232772,
+      "electorate": 350228,
+      "reported_turnout": 66.46
+    },
+    {
+      "district": "永和區",
+      "geometry_id": "65000040",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 46397
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 575
+        },
+        {
+          "name": "李四川",
+          "votes": 69920
+        }
+      ],
+      "valid_votes": 116892,
+      "invalid_votes": 925,
+      "ballots_cast": 117817,
+      "electorate": 177889,
+      "reported_turnout": 66.23
+    },
+    {
+      "district": "樹林區",
+      "geometry_id": "65000070",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 49969
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 459
+        },
+        {
+          "name": "李四川",
+          "votes": 43273
+        }
+      ],
+      "valid_votes": 93701,
+      "invalid_votes": 848,
+      "ballots_cast": 94549,
+      "electorate": 147819,
+      "reported_turnout": 63.96
+    },
+    {
+      "district": "鶯歌區",
+      "geometry_id": "65000080",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 25754
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 280
+        },
+        {
+          "name": "李四川",
+          "votes": 20990
+        }
+      ],
+      "valid_votes": 47024,
+      "invalid_votes": 481,
+      "ballots_cast": 47505,
+      "electorate": 74903,
+      "reported_turnout": 63.42
+    },
+    {
+      "district": "土城區",
+      "geometry_id": "65000130",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 63763
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 631
+        },
+        {
+          "name": "李四川",
+          "votes": 64458
+        }
+      ],
+      "valid_votes": 128852,
+      "invalid_votes": 1192,
+      "ballots_cast": 130044,
+      "electorate": 205891,
+      "reported_turnout": 63.16
+    },
+    {
+      "district": "三峽區",
+      "geometry_id": "65000090",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 28611
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 341
+        },
+        {
+          "name": "李四川",
+          "votes": 29674
+        }
+      ],
+      "valid_votes": 58626,
+      "invalid_votes": 576,
+      "ballots_cast": 59202,
+      "electorate": 95717,
+      "reported_turnout": 61.85
+    },
+    {
+      "district": "新店區",
+      "geometry_id": "65000060",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 65722
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 741
+        },
+        {
+          "name": "李四川",
+          "votes": 105056
+        }
+      ],
+      "valid_votes": 171519,
+      "invalid_votes": 1449,
+      "ballots_cast": 172968,
+      "electorate": 268288,
+      "reported_turnout": 64.47
+    },
+    {
+      "district": "深坑區",
+      "geometry_id": "65000180",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 6165
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 81
+        },
+        {
+          "name": "李四川",
+          "votes": 7288
+        }
+      ],
+      "valid_votes": 13534,
+      "invalid_votes": 122,
+      "ballots_cast": 13656,
+      "electorate": 20827,
+      "reported_turnout": 65.57
+    },
+    {
+      "district": "石碇區",
+      "geometry_id": "65000190",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 2302
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 32
+        },
+        {
+          "name": "李四川",
+          "votes": 1910
+        }
+      ],
+      "valid_votes": 4244,
+      "invalid_votes": 82,
+      "ballots_cast": 4326,
+      "electorate": 6271,
+      "reported_turnout": 68.98
+    },
+    {
+      "district": "坪林區",
+      "geometry_id": "65000200",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 2109
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 25
+        },
+        {
+          "name": "李四川",
+          "votes": 1525
+        }
+      ],
+      "valid_votes": 3659,
+      "invalid_votes": 54,
+      "ballots_cast": 3713,
+      "electorate": 5580,
+      "reported_turnout": 66.54
+    },
+    {
+      "district": "烏來區",
+      "geometry_id": "65000290",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 1457
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 31
+        },
+        {
+          "name": "李四川",
+          "votes": 2133
+        }
+      ],
+      "valid_votes": 3621,
+      "invalid_votes": 55,
+      "ballots_cast": 3676,
+      "electorate": 5032,
+      "reported_turnout": 73.05
+    },
+    {
+      "district": "平溪區",
+      "geometry_id": "65000240",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 1173
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 10
+        },
+        {
+          "name": "李四川",
+          "votes": 1279
+        }
+      ],
+      "valid_votes": 2462,
+      "invalid_votes": 41,
+      "ballots_cast": 2503,
+      "electorate": 3649,
+      "reported_turnout": 68.59
+    },
+    {
+      "district": "瑞芳區",
+      "geometry_id": "65000120",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 7970
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 146
+        },
+        {
+          "name": "李四川",
+          "votes": 10234
+        }
+      ],
+      "valid_votes": 18350,
+      "invalid_votes": 332,
+      "ballots_cast": 18682,
+      "electorate": 31336,
+      "reported_turnout": 59.62
+    },
+    {
+      "district": "雙溪區",
+      "geometry_id": "65000250",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 2016
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 36
+        },
+        {
+          "name": "李四川",
+          "votes": 2217
+        }
+      ],
+      "valid_votes": 4269,
+      "invalid_votes": 63,
+      "ballots_cast": 4332,
+      "electorate": 6771,
+      "reported_turnout": 63.98
+    },
+    {
+      "district": "貢寮區",
+      "geometry_id": "65000260",
+      "source_page": 1,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 3524
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 48
+        },
+        {
+          "name": "李四川",
+          "votes": 2266
+        }
+      ],
+      "valid_votes": 5838,
+      "invalid_votes": 86,
+      "ballots_cast": 5924,
+      "electorate": 9586,
+      "reported_turnout": 61.8
+    },
+    {
+      "district": "金山區",
+      "geometry_id": "65000270",
+      "source_page": 2,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 5708
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 74
+        },
+        {
+          "name": "李四川",
+          "votes": 5153
+        }
+      ],
+      "valid_votes": 10935,
+      "invalid_votes": 129,
+      "ballots_cast": 11064,
+      "electorate": 17451,
+      "reported_turnout": 63.4
+    },
+    {
+      "district": "萬里區",
+      "geometry_id": "65000280",
+      "source_page": 2,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 4988
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 60
+        },
+        {
+          "name": "李四川",
+          "votes": 5238
+        }
+      ],
+      "valid_votes": 10286,
+      "invalid_votes": 112,
+      "ballots_cast": 10398,
+      "electorate": 17965,
+      "reported_turnout": 57.88
+    },
+    {
+      "district": "汐止區",
+      "geometry_id": "65000110",
+      "source_page": 2,
+      "candidates": [
+        {
+          "name": "蘇巧慧",
+          "votes": 52354
+        },
+        {
+          "name": "蘇輝湟",
+          "votes": 604
+        },
+        {
+          "name": "李四川",
+          "votes": 63001
+        }
+      ],
+      "valid_votes": 115959,
+      "invalid_votes": 1042,
+      "ballots_cast": 117001,
+      "electorate": 184851,
+      "reported_turnout": 63.29
+    }
+  ]
+}
